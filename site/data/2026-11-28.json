@@ -1,0 +1,318 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T20:42:55+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "sol1560/Captae",
+        "title": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "stars": 577,
+        "language": "Rust",
+        "topics": [
+          "browser-extension",
+          "downloader",
+          "mcp",
+          "media-library",
+          "rust",
+          "tauri",
+          "video-downloader",
+          "yt-dlp"
+        ],
+        "created_at": "2026-11-26T17:28:47Z",
+        "score": 10.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "thakordipak8347/antigravity-skills-engine",
+        "title": "thakordipak8347/antigravity-skills-engine",
+        "url": "https://github.com/thakordipak8347/antigravity-skills-engine",
+        "description": ": Claude library with 16+ professional tracks for AI agents",
+        "stars": 212,
+        "language": "HTML",
+        "topics": [
+          "ai-agent-skills",
+          "antigravity",
+          "antigravity-skills",
+          "workflow-engine"
+        ],
+        "created_at": "2026-11-26T19:51:23Z",
+        "score": 9.73,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "kamalnandana/viruagent-automation-cli",
+        "title": "kamalnandana/viruagent-automation-cli",
+        "url": "https://github.com/kamalnandana/viruagent-automation-cli",
+        "description": "ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow automation a",
+        "stars": 211,
+        "language": "HTML",
+        "topics": [
+          "blog-automation",
+          "cafe-automation",
+          "naver",
+          "naver-blog",
+          "naver-cafe",
+          "publishing",
+          "reddit",
+          "tistory"
+        ],
+        "created_at": "2026-11-27T00:52:18Z",
+        "score": 9.73,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "CodeGeek04/agent-desktop-fleet",
+        "title": "CodeGeek04/agent-desktop-fleet",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "stars": 117,
+        "language": "Go",
+        "topics": [
+          "ai-agents",
+          "computer-use",
+          "mcp",
+          "microvm",
+          "model-context-protocol",
+          "sandbox"
+        ],
+        "created_at": "2026-11-27T12:19:13Z",
+        "score": 8.88,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "abenalisrandolph/riverse-ai-agent",
+        "title": "abenalisrandolph/riverse-ai-agent",
+        "url": "https://github.com/abenalisrandolph/riverse-ai-agent",
+        "description": "Riverse AI Agent: On-Device Personal AI with Persistent Memory and Offline Cognition",
+        "stars": 210,
+        "language": "HTML",
+        "topics": [
+          "circuit-breaker",
+          "huggingface-transformers",
+          "personal-ai",
+          "price-monitoring",
+          "price-tracker",
+          "river-algorithm",
+          "serper-dev"
+        ],
+        "created_at": "2026-11-26T23:39:26Z",
+        "score": 8.72,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "vikramkathole23/exasol-agent-skills",
+        "title": "vikramkathole23/exasol-agent-skills",
+        "url": "https://github.com/vikramkathole23/exasol-agent-skills",
+        "description": "Exasol Agent Skills: AI Agent Utilities for Database Operations",
+        "stars": 210,
+        "language": "HTML",
+        "topics": [
+          "abogado",
+          "abogados",
+          "chile",
+          "chilean",
+          "codex-skills",
+          "derecho",
+          "derecho-laboral",
+          "exasol"
+        ],
+        "created_at": "2026-11-26T21:32:50Z",
+        "score": 8.72,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "Sensrey/windows-computer-use-pro",
+        "title": "Sensrey/windows-computer-use-pro",
+        "url": "https://github.com/Sensrey/windows-computer-use-pro",
+        "description": "High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UIA, Win11 word-level zh-Hans OCR, 0%-occlusion outer ruler, atomic private clipboard)",
+        "stars": 26,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-25T20:02:13Z",
+        "score": 7.75,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "lumtekvn/lumreels",
+        "title": "lumtekvn/lumreels",
+        "url": "https://github.com/lumtekvn/lumreels",
+        "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+        "stars": 92,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "claude",
+          "mcp",
+          "reels",
+          "short-video",
+          "text-to-video",
+          "video-generation",
+          "vietnamese"
+        ],
+        "created_at": "2026-11-27T17:34:40Z",
+        "score": 7.54,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "JanieBodde6309/coregold-usdt-vcc-autonomous-agents-web-security-spend-caps-guide",
+        "title": "JanieBodde6309/coregold-usdt-vcc-autonomous-agents-web-security-spend-caps-guide",
+        "url": "https://github.com/JanieBodde6309/coregold-usdt-vcc-autonomous-agents-web-security-spend-caps-guide",
+        "description": "With Cloudflare projecting AI agents to surpass human web traffic by 2030 and new web-poisoning security benchmarks spotlighting agent risks on November 25, 2026, setting strict card-level spend boundaries is essential for anyone running automated tools.",
+        "stars": 40,
+        "language": null,
+        "topics": [
+          "apple",
+          "applepay",
+          "coregold",
+          "googlepay",
+          "vcc",
+          "visa"
+        ],
+        "created_at": "2026-11-26T05:59:53Z",
+        "score": 7.36,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:autonomous"
+        ]
+      },
+      {
+        "id": "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+        "title": "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+        "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+        "description": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Scaled tier billing—here is how developers configure clean, capped payment rails for Google Cloud and agent workflows.",
+        "stars": 25,
+        "language": null,
+        "topics": [
+          "ai",
+          "api",
+          "apple",
+          "coregold",
+          "ustd"
+        ],
+        "created_at": "2026-11-27T06:27:08Z",
+        "score": 6.7,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "xsj0413abc-ui/gemini-task-bridge",
+        "title": "xsj0413abc-ui/gemini-task-bridge",
+        "url": "https://github.com/xsj0413abc-ui/gemini-task-bridge",
+        "description": "Unofficial macOS bridge that lets Claude Code, Codex, Antigravity and T3 Code create and use Gemini Desktop Task chats (zero-dependency MCP server + CLI)",
+        "stars": 16,
+        "language": "Python",
+        "topics": [
+          "accessibility",
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "gemini",
+          "macos",
+          "mcp",
+          "t3-code"
+        ],
+        "created_at": "2026-11-21T15:41:04Z",
+        "score": 6.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "bortburrito-cyber/coregold-usdt-vcc-cloudflare-ai-agents-internet-spend-control-guide",
+        "title": "bortburrito-cyber/coregold-usdt-vcc-cloudflare-ai-agents-internet-spend-control-guide",
+        "url": "https://github.com/bortburrito-cyber/coregold-usdt-vcc-cloudflare-ai-agents-internet-spend-control-guide",
+        "description": "11 月 25 日最新报告显示 Cloudflare 预测 2030 年 AI 智能体将超越人类成为互联网主要用户，WebSec 安全基准也警示网页投毒风险——当智能体开始自主联网办事，怎么用 CoreGold 虚拟卡 锁死资金边界？",
+        "stars": 48,
+        "language": null,
+        "topics": [
+          "apple",
+          "applepay",
+          "coregold",
+          "googlepay",
+          "ustd"
+        ],
+        "created_at": "2026-11-25T09:29:54Z",
+        "score": 5.61,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+        "title": "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+        "url": "https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+        "description": "As MCP servers and terminal-first AI coding tools take center stage in late November 2026, indie developers subscribing to hosted MCP gateways, CLI assistants, and developer utilities can simplify all international billing with CoreGold.",
+        "stars": 22,
+        "language": null,
+        "topics": [
+          "ai",
+          "apple",
+          "appleapi",
+          "coregold",
+          "tiktok"
+        ],
+        "created_at": "2026-11-27T07:43:08Z",
+        "score": 5.52,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "cyberlynxxx/aegismcp",
+        "title": "cyberlynxxx/aegismcp",
+        "url": "https://github.com/cyberlynxxx/aegismcp",
+        "description": "Security scanner active pentest engine and runtime taint firewall proxy for Model Context Protocol (MCP) servers and AI agents.",
+        "stars": 15,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-22T19:48:51Z",
+        "score": 5.0,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
