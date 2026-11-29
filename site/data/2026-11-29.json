@@ -1,0 +1,274 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T21:07:20+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "emirmrkaljevic/usb-rea",
+        "title": "emirmrkaljevic/usb-rea",
+        "url": "https://github.com/emirmrkaljevic/usb-rea",
+        "description": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.",
+        "stars": 449,
+        "language": "Python",
+        "topics": [
+          "cli",
+          "drivers",
+          "libusb",
+          "linux",
+          "mcp",
+          "mcp-server",
+          "python",
+          "pyusb"
+        ],
+        "created_at": "2026-10-13T22:37:01Z",
+        "score": 9.81,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "caishi490-pixel/hello-3dneko",
+        "title": "caishi490-pixel/hello-3dneko",
+        "url": "https://github.com/caishi490-pixel/hello-3dneko",
+        "description": "AI Agent-driven stylized 3D character orchestration & closed-loop autonomous retopology workflow (Open-Source Core up to Agent Retopology).",
+        "stars": 29,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-24T04:57:24Z",
+        "score": 8.91,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow",
+          "keyword:autonomous",
+          "keyword:orchestration"
+        ]
+      },
+      {
+        "id": "meka-im/google-trends-for-agent",
+        "title": "meka-im/google-trends-for-agent",
+        "url": "https://github.com/meka-im/google-trends-for-agent",
+        "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+        "stars": 60,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "apify",
+          "cli",
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "dsh-plugin",
+          "google-trends",
+          "mcp"
+        ],
+        "created_at": "2026-11-25T12:20:21Z",
+        "score": 7.93,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kendallwashington77/MCP-Server-Aster-DEX",
+        "title": "kendallwashington77/MCP-Server-Aster-DEX",
+        "url": "https://github.com/kendallwashington77/MCP-Server-Aster-DEX",
+        "description": "MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only — public endpoints only, no keys. Unofficial community project, not affiliated with Lighter.",
+        "stars": 46,
+        "language": "Python",
+        "topics": [
+          "ai-agent-aster-dex",
+          "ai-trade",
+          "api-aster-dex",
+          "aster",
+          "aster-dex",
+          "aster-dex-api",
+          "aster-perpetual-trading",
+          "aster-points-farming"
+        ],
+        "created_at": "2026-11-28T17:31:42Z",
+        "score": 7.55,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "pierridotite/reponebula",
+        "title": "pierridotite/reponebula",
+        "url": "https://github.com/pierridotite/reponebula",
+        "description": "A 3D map of useful repos, agent skills and MCP servers, rebuilt every 3 days, that you can browse or let an AI dive into for your project.",
+        "stars": 18,
+        "language": "Python",
+        "topics": [
+          "3d-visualization",
+          "agent-skills",
+          "ai-agents",
+          "awesome-list",
+          "claude-code",
+          "claude-skills",
+          "developer-tools",
+          "github-actions"
+        ],
+        "created_at": "2026-11-28T15:36:37Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "oil-oil/oil-showcase",
+        "title": "oil-oil/oil-showcase",
+        "url": "https://github.com/oil-oil/oil-showcase",
+        "description": "Product showcase & screenshot mockup skill for Claude Code, Codex and AI agents. 把产品截图变成高清晰度产品演示与功能拆解展示图。",
+        "stars": 31,
+        "language": "Python",
+        "topics": [
+          "agent-skill",
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "demo",
+          "design",
+          "html",
+          "launch"
+        ],
+        "created_at": "2026-11-24T11:45:24Z",
+        "score": 7.0,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "qduijvh04/MCP-Server-Lighter",
+        "title": "qduijvh04/MCP-Server-Lighter",
+        "url": "https://github.com/qduijvh04/MCP-Server-Lighter",
+        "description": "MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only — public endpoints only, no keys. Unofficial community project, not affiliated with Lighter.",
+        "stars": 29,
+        "language": "Python",
+        "topics": [
+          "ai-trade",
+          "ai-trading-polymarket",
+          "airdrop-score-lighter",
+          "aster-dex",
+          "defi-bot",
+          "defi-bots",
+          "dex-agent",
+          "dexscreener"
+        ],
+        "created_at": "2026-11-28T17:36:10Z",
+        "score": 6.91,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "gokayfem/anyvfx",
+        "title": "gokayfem/anyvfx",
+        "url": "https://github.com/gokayfem/anyvfx",
+        "description": "Effect clips rebuilt as single-pass Shadertoy shaders by an AI agent: measured from the GIF, scene painted from traced landmarks, error reported against the reference.",
+        "stars": 40,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-26T08:54:53Z",
+        "score": 6.36,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "McFlurry76/ai-security-gate",
+        "title": "McFlurry76/ai-security-gate",
+        "url": "https://github.com/McFlurry76/ai-security-gate",
+        "description": "Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP",
+        "stars": 38,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-11-28T03:14:00Z",
+        "score": 6.29,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "aiwatchdogsindia/aiwatchdogs.in",
+        "title": "aiwatchdogsindia/aiwatchdogs.in",
+        "url": "https://github.com/aiwatchdogsindia/aiwatchdogs.in",
+        "description": "AI Watchdogs India (aiwatchdogs.in) — Open-source MIT distributed AI agent swarm auditing Government of India public spending with deterministic verification and RTI Act 2005 drafts.",
+        "stars": 34,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "civic-tech",
+          "fastapi",
+          "india",
+          "mit-license",
+          "open-data",
+          "public-finance",
+          "transparency"
+        ],
+        "created_at": "2026-11-24T06:47:19Z",
+        "score": 6.13,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "Adjureee/mcp-bench",
+        "title": "Adjureee/mcp-bench",
+        "url": "https://github.com/Adjureee/mcp-bench",
+        "description": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
+        "stars": 29,
+        "language": "TypeScript",
+        "topics": [
+          "benchmark",
+          "cli",
+          "mcp",
+          "model-context-protocol",
+          "security",
+          "tool-poisoning",
+          "typescript"
+        ],
+        "created_at": "2026-11-28T15:11:31Z",
+        "score": 5.91,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "eersnington/rivet-claptrap",
+        "title": "eersnington/rivet-claptrap",
+        "url": "https://github.com/eersnington/rivet-claptrap",
+        "description": "Claptraps: background AI agents with Effect Cluster on Rivet Actors and Effect UI",
+        "stars": 29,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "effect-ts",
+          "rivet"
+        ],
+        "created_at": "2026-11-28T02:35:00Z",
+        "score": 4.91,
+        "signals": [
+          "new"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
