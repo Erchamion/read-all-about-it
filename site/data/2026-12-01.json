@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T03:29:43+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/business/customer-stories/netomi-2026",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "openai",
+        "published": "2026-11-30T08:00:00+00:00",
+        "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "openai",
+        "published": "2026-11-30T00:00:00+00:00",
+        "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "source": "openai",
+        "published": "2026-11-30T00:00:00+00:00",
+        "snippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "title": "How agents are reshaping software engineering",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "source": "google-ai",
+        "published": "2026-11-30T17:00:00+00:00",
+        "snippet": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "source": "google-ai",
+        "published": "2026-11-30T15:00:00+00:00",
+        "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "huggingface",
+        "published": "2026-11-30T22:15:02+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/allenai/olmicro",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "huggingface",
+        "published": "2026-11-30T16:17:39+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "huggingface",
+        "published": "2026-11-30T15:10:01+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/nvidia/autofa",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "huggingface",
+        "published": "2026-11-30T13:56:10+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "title": "Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "huggingface",
+        "published": "2026-11-30T11:16:32+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "source": "mistral",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      }
+    ],
+    "github": [
+      {
+        "id": "ClickHouse/loom",
+        "title": "ClickHouse/loom",
+        "url": "https://github.com/ClickHouse/loom",
+        "description": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
+        "stars": 258,
+        "language": "Python",
+        "topics": [
+          "agent-memory",
+          "agentic-memory",
+          "ai-agents",
+          "claude-code",
+          "claude-code-plugin",
+          "clickhouse",
+          "code-intelligence",
+          "code-search"
+        ],
+        "created_at": "2026-10-08T12:50:03Z",
+        "score": 11.02,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "saffron-tundra/n8n-ai-workflow-local",
+        "title": "saffron-tundra/n8n-ai-workflow-local",
+        "url": "https://github.com/saffron-tundra/n8n-ai-workflow-local",
+        "description": "N8N Ai Workflow Local, N8N Ai Workflow Local Windows, N8N Ai Workflow Local, N8N AI Workflow",
+        "stars": 162,
+        "language": "Python",
+        "topics": [
+          "n8n",
+          "n8n-ai",
+          "n8n-ai-2026",
+          "n8n-ai-portable",
+          "n8n-ai-windows",
+          "n8n-ai-workflow",
+          "n8n-ai-workflow-installer",
+          "n8n-ai-workflow-local"
+        ],
+        "created_at": "2026-11-30T03:33:21Z",
+        "score": 8.35,
+        "signals": [
+          "new",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "mvplab-ai/agentdream",
+        "title": "mvplab-ai/agentdream",
+        "url": "https://github.com/mvplab-ai/agentdream",
+        "description": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.",
+        "stars": 33,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "anthropic",
+          "artificial-intelligence",
+          "claude",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "memory"
+        ],
+        "created_at": "2026-11-24T16:44:01Z",
+        "score": 8.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "seekskyworld/open-browser",
+        "title": "seekskyworld/open-browser",
+        "url": "https://github.com/seekskyworld/open-browser",
+        "description": "A local Chromium browser for AI agents on macOS, Windows, and Linux. Run tasks in parallel tabs, hand an agent a signed-in page, and take it back mid-task. Includes a CLI, JavaScript SDK, agent skill, and MCP server.",
+        "stars": 30,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "browser-automation",
+          "chromium",
+          "human-in-the-loop",
+          "mcp-server",
+          "model-context-protocol",
+          "multi-agent"
+        ],
+        "created_at": "2026-11-26T08:38:05Z",
+        "score": 7.95,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "YildizDikme/ai-savepoint",
+        "title": "YildizDikme/ai-savepoint",
+        "url": "https://github.com/YildizDikme/ai-savepoint",
+        "description": "AI Savepoint: where you left off in every Claude Code project and every Codex chat. New chats already know, a Mac app shows it all and hands a Codex chat to Claude in one click. No MCP server, no API key, any language.",
+        "stars": 17,
+        "language": "HTML",
+        "topics": [
+          "ai-coding",
+          "ai-memory",
+          "anthropic",
+          "claude",
+          "claude-artifacts",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-plugin"
+        ],
+        "created_at": "2026-11-29T10:24:43Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "suki052/unspoken-heart",
+        "title": "suki052/unspoken-heart",
+        "url": "https://github.com/suki052/unspoken-heart",
+        "description": "A lightweight emotion and desire state engine for conversational AI agents.",
+        "stars": 139,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-30T12:57:16Z",
+        "score": 7.13,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "JZzzzStudio/CosmicPhantom",
+        "title": "JZzzzStudio/CosmicPhantom",
+        "url": "https://github.com/JZzzzStudio/CosmicPhantom",
+        "description": "本地优先、可回放、可审计的 AI Agent 记忆引擎 · Local-first, replayable, auditable memory engine for AI agents",
+        "stars": 27,
+        "language": "JavaScript",
+        "topics": [
+          "agent-memory",
+          "ai-agents",
+          "llm-memory",
+          "local-first",
+          "memory",
+          "sqlite"
+        ],
+        "created_at": "2026-11-27T07:39:39Z",
+        "score": 6.81,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "seunggabi/agent-kakao",
+        "title": "seunggabi/agent-kakao",
+        "url": "https://github.com/seunggabi/agent-kakao",
+        "description": "KakaoTalk for AI agents: read and send KakaoTalk messages through the Windows or macOS desktop app, as a CLI and MCP server with allowlisted rooms and send limits",
+        "stars": 24,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "cli",
+          "kakaotalk",
+          "macos",
+          "mcp",
+          "windows"
+        ],
+        "created_at": "2026-11-28T15:23:56Z",
+        "score": 6.64,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "yizhiyanhua-ai/fireworks-branch-killer",
+        "title": "yizhiyanhua-ai/fireworks-branch-killer",
+        "url": "https://github.com/yizhiyanhua-ai/fireworks-branch-killer",
+        "description": "Zero-dependency deterministic Git worktree & feature-branch hygiene engine and 7-harness AI Agent Skill.",
+        "stars": 22,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "antigravity",
+          "branch-cleanup",
+          "claude-code",
+          "cli",
+          "codex",
+          "developer-tools"
+        ],
+        "created_at": "2026-11-26T16:12:24Z",
+        "score": 6.52,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "jmmana/sqlguardllm",
+        "title": "jmmana/sqlguardllm",
+        "url": "https://github.com/jmmana/sqlguardllm",
+        "description": "Policy-based SQL firewall for LLM agents and Text-to-SQL. Validates and rewrites generated SQL before execution. Includes a read-only MCP server.",
+        "stars": 16,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "ai-safety",
+          "ai-security",
+          "database",
+          "guardrails",
+          "llm",
+          "llm-security",
+          "mcp"
+        ],
+        "created_at": "2026-11-25T20:40:00Z",
+        "score": 6.09,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "hkl1x/minihunt",
+        "title": "hkl1x/minihunt",
+        "url": "https://github.com/hkl1x/minihunt",
+        "description": "微信小程序 AI 自动化渗透测试平台：Frida + CDP 驱动真实操控，AI Agent 全流程测试并产出漏洞报告",
+        "stars": 24,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-26T05:46:12Z",
+        "score": 5.64,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "augenthere/Rea-Android",
+        "title": "augenthere/Rea-Android",
+        "url": "https://github.com/augenthere/Rea-Android",
+        "description": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
+        "stars": 18,
+        "language": "TypeScript",
+        "topics": [
+          "android",
+          "apk-analysis",
+          "ghidra",
+          "jadx",
+          "mcp",
+          "reverse-engineering",
+          "rizin",
+          "security"
+        ],
+        "created_at": "2026-11-27T14:47:22Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "poliucode/antigravity-codex-mcp",
+        "title": "poliucode/antigravity-codex-mcp",
+        "url": "https://github.com/poliucode/antigravity-codex-mcp",
+        "description": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
+        "stars": 16,
+        "language": "Python",
+        "topics": [
+          "antigravity",
+          "mcp",
+          "mcp-apps",
+          "mcp-server",
+          "openai-codex",
+          "orchestrator",
+          "python"
+        ],
+        "created_at": "2026-11-29T05:48:06Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "deenukhan/desi-superhero-director",
+        "title": "deenukhan/desi-superhero-director",
+        "url": "https://github.com/deenukhan/desi-superhero-director",
+        "description": "Claude skill: cinematic desi superhero films from a one-line idea (Seedance 2.5, Director + Critic agents)",
+        "stars": 16,
+        "language": "Shell",
+        "topics": [],
+        "created_at": "2026-11-26T08:48:41Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "facebookresearch/agentbox",
+        "title": "facebookresearch/agentbox",
+        "url": "https://github.com/facebookresearch/agentbox",
+        "description": "AgentBox is a distributed container orchestrator for AI agents.",
+        "stars": 24,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-11-24T22:39:03Z",
+        "score": 4.64,
+        "signals": [
+          "new"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
