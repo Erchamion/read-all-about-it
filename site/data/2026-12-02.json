@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:31:39+00:00",
+  "errors": [
+    {
+      "source": "arxiv",
+      "message": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending"
+    }
+  ],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/openai-aws-reinvent-2026",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": "openai",
+        "published": "2026-12-01T16:30:00+00:00",
+        "snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "source": "deepmind",
+        "published": "2026-12-01T17:01:46+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "source": "deepmind",
+        "published": "2026-12-01T16:58:29+00:00",
+        "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+        "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+        "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+        "source": "microsoft-ai",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      },
+      {
+        "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "source": "huggingface",
+        "published": "2026-12-01T15:56:55+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "source": "huggingface",
+        "published": "2026-12-01T15:50:26+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "title": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience. December 1, 2026 By Mistral",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "source": "mistral",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      }
+    ],
+    "github": [
+      {
+        "id": "voyager-so/vork",
+        "title": "voyager-so/vork",
+        "url": "https://github.com/voyager-so/vork",
+        "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+        "stars": 2199,
+        "language": "Rust",
+        "topics": [
+          "3d",
+          "3d-graphics",
+          "3d-rendering",
+          "agent-skills",
+          "ai-agents",
+          "animation",
+          "blender",
+          "claude-code"
+        ],
+        "created_at": "2026-11-05T22:37:07Z",
+        "score": 12.1,
+        "signals": [
+          "rising",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "mocasus/unprompted",
+        "title": "mocasus/unprompted",
+        "url": "https://github.com/mocasus/unprompted",
+        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+        "stars": 516,
+        "language": "JavaScript",
+        "topics": [
+          "accessibility",
+          "agent-skills",
+          "ai-agents",
+          "anti-slop",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "cursor"
+        ],
+        "created_at": "2026-11-29T15:09:21Z",
+        "score": 11.01,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "HamSanders/soundbox",
+        "title": "HamSanders/soundbox",
+        "url": "https://github.com/HamSanders/soundbox",
+        "description": "Free, open-source, local alternative to ElevenLabs and Suno. AI sound effects, music with lyrics, text-to-speech and voice cloning on your own GPU (Stable Audio, ACE-Step and more). No account, no credits, offline. Windows/macOS app, HTTP API and a 24-tool MCP server for Claude Code and Cursor.",
+        "stars": 282,
+        "language": "TypeScript",
+        "topics": [
+          "ai-music",
+          "ai-sound-effects",
+          "ai-voice",
+          "audio-generation",
+          "claude-code",
+          "elevenlabs-alternative",
+          "game-audio",
+          "local-ai"
+        ],
+        "created_at": "2026-10-13T20:54:04Z",
+        "score": 9.14,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "xuliang2024/wechat-notify-agent",
+        "title": "xuliang2024/wechat-notify-agent",
+        "url": "https://github.com/xuliang2024/wechat-notify-agent",
+        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "stars": 235,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "claude-code",
+          "codex",
+          "cursor",
+          "docker",
+          "notifications",
+          "push-notification",
+          "pushplus"
+        ],
+        "created_at": "2026-11-30T09:07:21Z",
+        "score": 8.88,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "cloudmail-hq/cloudmail",
+        "title": "cloudmail-hq/cloudmail",
+        "url": "https://github.com/cloudmail-hq/cloudmail",
+        "description": "Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.",
+        "stars": 69,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "cli",
+          "cloudflare-workers",
+          "email",
+          "email-client",
+          "mcp",
+          "self-hosted"
+        ],
+        "created_at": "2026-11-25T14:21:07Z",
+        "score": 8.13,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "igrigorik/casita",
+        "title": "igrigorik/casita",
+        "url": "https://github.com/igrigorik/casita",
+        "description": "The missing Home Assistant CLI for AI agents: structured answers, built-in and custom views.",
+        "stars": 26,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "cli",
+          "hermes-agent",
+          "home-assistant",
+          "mcp",
+          "openclaw",
+          "smart-home"
+        ],
+        "created_at": "2026-11-30T05:24:51Z",
+        "score": 7.75,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:assistant"
+        ]
+      },
+      {
+        "id": "gee-fox/geefox",
+        "title": "gee-fox/geefox",
+        "url": "https://github.com/gee-fox/geefox",
+        "description": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
+        "stars": 47,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "browser-automation",
+          "crawler",
+          "desktop-app",
+          "no-code",
+          "playwright",
+          "rpa",
+          "scraper"
+        ],
+        "created_at": "2026-11-30T11:25:02Z",
+        "score": 7.58,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "WoYun520/codefilm-studio",
+        "title": "WoYun520/codefilm-studio",
+        "url": "https://github.com/WoYun520/codefilm-studio",
+        "description": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)",
+        "stars": 46,
+        "language": "HTML",
+        "topics": [
+          "ai-agent-skill",
+          "claude-code",
+          "codex",
+          "motion-graphics",
+          "video-generation",
+          "webgl2"
+        ],
+        "created_at": "2026-12-01T05:58:03Z",
+        "score": 7.55,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "cosmosomo/WebAI2PC",
+        "title": "cosmosomo/WebAI2PC",
+        "url": "https://github.com/cosmosomo/WebAI2PC",
+        "description": "Open-source self-hosted remote MCP server connecting Gemini Web, Tasks & ChatGPT to your local Windows, macOS & Linux PC for local files, shell, Python & Office automation over Streamable HTTP OAuth 2.1.",
+        "stars": 43,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "chatgpt",
+          "computer-use",
+          "desktop-automation",
+          "gemini",
+          "gemini-tasks",
+          "google-gemini",
+          "linux"
+        ],
+        "created_at": "2026-11-27T07:27:51Z",
+        "score": 7.46,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "vladduucckk/shadow-agent",
+        "title": "vladduucckk/shadow-agent",
+        "url": "https://github.com/vladduucckk/shadow-agent",
+        "description": "Shadow-mode comparison for AI agents: run a candidate preset beside production without side effects and diff how they decide.",
+        "stars": 37,
+        "language": "Python",
+        "topics": [
+          "llm",
+          "llm-agents",
+          "llm-evaluation",
+          "llm-tools"
+        ],
+        "created_at": "2026-12-01T16:30:43Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "Wangtielong/cad-to-3d",
+        "title": "Wangtielong/cad-to-3d",
+        "url": "https://github.com/Wangtielong/cad-to-3d",
+        "description": "CAD 平面图直出可交互 3D 建筑白模的 AI Agent Skill（支持平层 / 跃层 / 别墅 · 浏览器直开 · 原图 1:1 核对 · 自动截图验收）",
+        "stars": 36,
+        "language": "JavaScript",
+        "topics": [
+          "3d-model",
+          "ai-agent",
+          "architecture",
+          "cad",
+          "claude-skill",
+          "interior-design",
+          "threejs"
+        ],
+        "created_at": "2026-11-28T16:40:24Z",
+        "score": 7.21,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "percyff-go/ai4fpv",
+        "title": "percyff-go/ai4fpv",
+        "url": "https://github.com/percyff-go/ai4fpv",
+        "description": "MCP server and agent skill for RTL formal verification with the OSS CAD Suite",
+        "stars": 16,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-01T02:12:29Z",
+        "score": 7.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+        "title": "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+        "url": "https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+        "description": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+        "stars": 24,
+        "language": "Python",
+        "topics": [
+          "antimicrobial-stewardship",
+          "benchmark",
+          "causal-inference",
+          "cox-regression",
+          "difference-in-differences",
+          "gemini",
+          "lifelines",
+          "llm-evaluation"
+        ],
+        "created_at": "2026-12-01T10:53:13Z",
+        "score": 6.64,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "eragritchiegg15-beep/coregold-usdt-vcc-geospatial-ai-agents-multi-api-billing-guide",
+        "title": "eragritchiegg15-beep/coregold-usdt-vcc-geospatial-ai-agents-multi-api-billing-guide",
+        "url": "https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-geospatial-ai-agents-multi-api-billing-guide",
+        "description": "With location intelligence platforms like Esri's ArcGIS rolling out developer tools for location-aware agentic workflows in November 2026, builders chaining mapping, data, and LLM APIs need clean multi-service billing isolation.",
+        "stars": 32,
+        "language": null,
+        "topics": [
+          "api",
+          "apple",
+          "applepay",
+          "coregold",
+          "google",
+          "googlepay",
+          "us",
+          "vcc"
+        ],
+        "created_at": "2026-11-30T10:42:17Z",
+        "score": 6.04,
+        "signals": [
+          "new",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide",
+        "title": "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide",
+        "url": "https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide",
+        "description": "With platforms like AccountsIQ rolling out AI agents for manual finance tasks in late November 2026, clean upstream payment structuring—using USDT (TRC20) funding and per-project CoreGold virtual cards—makes expense reconciliation effortless.",
+        "stars": 31,
+        "language": null,
+        "topics": [
+          "ai",
+          "coregold",
+          "usdt",
+          "vcc",
+          "visa"
+        ],
+        "created_at": "2026-11-30T10:28:20Z",
+        "score": 6.0,
+        "signals": [
+          "new",
+          "keyword:autonomous"
+        ]
+      },
+      {
+        "id": "alphadl/mesh-repair-mcp",
+        "title": "alphadl/mesh-repair-mcp",
+        "url": "https://github.com/alphadl/mesh-repair-mcp",
+        "description": "Local MCP server for 3D mesh repair. Inspect Blender, STL and OBJ meshes, preview fixes, and undo edits.",
+        "stars": 19,
+        "language": "Python",
+        "topics": [
+          "blender",
+          "geometry-processing",
+          "mcp-server",
+          "mesh-repair",
+          "python",
+          "triangle-mesh"
+        ],
+        "created_at": "2026-11-28T12:56:37Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
