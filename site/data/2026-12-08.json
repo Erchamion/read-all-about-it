@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:45:12+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "source": "google-ai",
+        "published": "2026-12-07T18:00:00+00:00",
+        "snippet": "Abstract intersecting boxes",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+        "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+        "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+        "source": "microsoft-ai",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      },
+      {
+        "id": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+        "title": "Rubrics as Privileged Information for Open-Ended Generation",
+        "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+        "source": "apple-ml",
+        "published": "2026-12-07T00:00:00+00:00",
+        "snippet": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/harness-adapters-for-all",
+        "title": "Harness Adapters for All, Now!",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "source": "huggingface",
+        "published": "2026-12-07T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      }
+    ],
+    "github": [
+      {
+        "id": "wrong-nebula/sculta",
+        "title": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 12864,
+        "language": "Rust",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ],
+        "created_at": "2026-12-02T18:09:07Z",
+        "score": 14.65,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "infinitary-labs/infinitary-apps",
+        "title": "infinitary-labs/infinitary-apps",
+        "url": "https://github.com/infinitary-labs/infinitary-apps",
+        "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+        "stars": 824,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "claude",
+          "codex",
+          "desktop-app",
+          "multi-agent",
+          "open-source"
+        ],
+        "created_at": "2026-11-19T16:28:22Z",
+        "score": 11.69,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:orchestration"
+        ]
+      },
+      {
+        "id": "sai2fast/zword",
+        "title": "sai2fast/zword",
+        "url": "https://github.com/sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stars": 407,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-07T06:58:03Z",
+        "score": 8.67,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "QwinkleTee/fastsh",
+        "title": "QwinkleTee/fastsh",
+        "url": "https://github.com/QwinkleTee/fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "stars": 176,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-06T10:15:16Z",
+        "score": 8.47,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "IbnuEffendi/clean-axi",
+        "title": "IbnuEffendi/clean-axi",
+        "url": "https://github.com/IbnuEffendi/clean-axi",
+        "description": "Transparent Windows PC optimization CLI & AI agent skill (storage hygiene, WizTree-free disk map, RAM/startup/bloatware audit)",
+        "stars": 47,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-03T16:55:53Z",
+        "score": 7.58,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Justin-sky/experience-engine-skill",
+        "title": "Justin-sky/experience-engine-skill",
+        "url": "https://github.com/Justin-sky/experience-engine-skill",
+        "description": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
+        "stars": 44,
+        "language": "PowerShell",
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "cursor",
+          "designing-games",
+          "game-design",
+          "gemini-cli"
+        ],
+        "created_at": "2026-12-07T02:05:16Z",
+        "score": 7.49,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "dominikmaye5/gh-star-audit",
+        "title": "dominikmaye5/gh-star-audit",
+        "url": "https://github.com/dominikmaye5/gh-star-audit",
+        "description": "Open-source GitHub star credibility, fork-to-star skew, and velocity anomaly auditor (CLI, GitHub Action, Go module, and stdio MCP server)",
+        "stars": 80,
+        "language": "TypeScript",
+        "topics": [
+          "developer-tools",
+          "fake-github-stars",
+          "fake-star-detector",
+          "fork-ratio",
+          "github-action",
+          "github-stars",
+          "how-to-get-github-stars",
+          "mcp"
+        ],
+        "created_at": "2026-12-06T23:01:10Z",
+        "score": 7.34,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "uni-medical/Sage-Med-Harness",
+        "title": "uni-medical/Sage-Med-Harness",
+        "url": "https://github.com/uni-medical/Sage-Med-Harness",
+        "description": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
+        "stars": 60,
+        "language": "JavaScript",
+        "topics": [
+          "agents",
+          "dsh-plugin",
+          "harness",
+          "mcp",
+          "medical-ai",
+          "skills"
+        ],
+        "created_at": "2026-12-02T07:37:50Z",
+        "score": 6.93,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "moritzfuch1/gh-trending-calc",
+        "title": "moritzfuch1/gh-trending-calc",
+        "url": "https://github.com/moritzfuch1/gh-trending-calc",
+        "description": "2026 GitHub Trending daily/weekly velocity thresholds, fork-ratio skew checker, stdio MCP server, and MIT benchmark dataset",
+        "stars": 54,
+        "language": "TypeScript",
+        "topics": [
+          "benchmark",
+          "cli",
+          "github-star-tracker",
+          "github-stars-guide",
+          "github-trending",
+          "how-to-get-github-stars",
+          "mcp-server",
+          "open-source"
+        ],
+        "created_at": "2026-12-06T20:14:26Z",
+        "score": 6.78,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "theandroidlord/Android-Workspace",
+        "title": "theandroidlord/Android-Workspace",
+        "url": "https://github.com/theandroidlord/Android-Workspace",
+        "description": "Android Workspace brings Antigravity to your Android device. Run the Antigravity engine natively on your phone with a touch-friendly Material 3 interface—complete with AI agent chat, voice mode, code & diff viewing, and an integrated Alpine Linux terminal.",
+        "stars": 41,
+        "language": "Kotlin",
+        "topics": [],
+        "created_at": "2026-12-04T13:34:15Z",
+        "score": 6.39,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "shihaanhussain/odysseus",
+        "title": "shihaanhussain/odysseus",
+        "url": "https://github.com/shihaanhussain/odysseus",
+        "description": "4,325 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+        "stars": 38,
+        "language": "JavaScript",
+        "topics": [
+          "ai-art",
+          "ai-video",
+          "animation",
+          "animation-styles",
+          "art-styles",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skill"
+        ],
+        "created_at": "2026-12-03T03:53:33Z",
+        "score": 6.29,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "LucasLuchetta/GeoMeshy",
+        "title": "LucasLuchetta/GeoMeshy",
+        "url": "https://github.com/LucasLuchetta/GeoMeshy",
+        "description": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+        "stars": 64,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-06T11:59:50Z",
+        "score": 6.02,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "GTAI-1/vids-mcp",
+        "title": "GTAI-1/vids-mcp",
+        "url": "https://github.com/GTAI-1/vids-mcp",
+        "description": "Make videos in Google Vids by talking to Claude: AI clips, long continuous shots, talking avatars, voiceovers, music and editing. Free MCP server, runs on your computer. No API key.",
+        "stars": 24,
+        "language": "TypeScript",
+        "topics": [
+          "ai-video",
+          "claude",
+          "codex",
+          "google-vids",
+          "mcp",
+          "model-context-protocol"
+        ],
+        "created_at": "2026-12-03T21:33:52Z",
+        "score": 5.64,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "egoist/gostash",
+        "title": "egoist/gostash",
+        "url": "https://github.com/egoist/gostash",
+        "description": "A self-cleaning, size-capped Go build cache for git worktrees and AI agents",
+        "stars": 44,
+        "language": "Go",
+        "topics": [],
+        "created_at": "2026-12-07T09:50:35Z",
+        "score": 5.49,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "WoYun520/grok-bot-orca-plugin",
+        "title": "WoYun520/grok-bot-orca-plugin",
+        "url": "https://github.com/WoYun520/grok-bot-orca-plugin",
+        "description": "Dual-engine (grok-bot-sdk direct + GBA fallback) Grok Bot sidebar panel, full-width workbench, Orca dispatch, and built-in MCP server for Orca.",
+        "stars": 21,
+        "language": "HTML",
+        "topics": [
+          "grok-bot",
+          "mcp",
+          "orca-plugin"
+        ],
+        "created_at": "2026-12-07T06:34:15Z",
+        "score": 5.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "OuterSpacee/claykit",
+        "title": "OuterSpacee/claykit",
+        "url": "https://github.com/OuterSpacee/claykit",
+        "description": "Headless 3D modeling for scripts and AI agents: exact solid booleans, previews, STL/OBJ/GLB/3MF/STEP export. One small Rust binary, also WebAssembly and an MCP server.",
+        "stars": 18,
+        "language": "Rust",
+        "topics": [
+          "3d-modeling",
+          "ai-agents",
+          "cad",
+          "cli",
+          "mcp",
+          "rust",
+          "webassembly"
+        ],
+        "created_at": "2026-12-04T21:44:18Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "algonacci/mcp-whatsapp",
+        "title": "algonacci/mcp-whatsapp",
+        "url": "https://github.com/algonacci/mcp-whatsapp",
+        "description": "MCP server to give client the ability to access WhatsApp",
+        "stars": 16,
+        "language": "Go",
+        "topics": [],
+        "created_at": "2026-12-03T12:08:21Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Beerwerd/ricks-clips-checker",
+        "title": "Beerwerd/ricks-clips-checker",
+        "url": "https://github.com/Beerwerd/ricks-clips-checker",
+        "description": "Claude skill to check your video agains Ricks Clips style",
+        "stars": 16,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-05T23:18:59Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Componentopierce/redec",
+        "title": "Componentopierce/redec",
+        "url": "https://github.com/Componentopierce/redec",
+        "description": "Fast multithreaded x86/x64 decompiler in Rust. Headless CLI and MCP server for Claude, a quick helper next to headless IDA and Ghidra.",
+        "stars": 15,
+        "language": "Rust",
+        "topics": [
+          "claude",
+          "decompiler",
+          "disassembler",
+          "ghidra",
+          "ida-pro",
+          "mcp",
+          "model-context-protocol",
+          "reverse-engineering"
+        ],
+        "created_at": "2026-12-05T01:08:52Z",
+        "score": 5.0,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
