@@ -1,0 +1,1351 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:22:00+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/investing-in-san-francisco-housing",
+        "title": "Investing in San Francisco",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "source": "openai",
+        "published": "2026-12-10T15:00:00+00:00",
+        "snippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/honoring-human-rights-defenders",
+        "title": "Honoring human rights defenders",
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "source": "openai",
+        "published": "2026-12-10T14:00:00+00:00",
+        "snippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/policies/au-privacy-information",
+        "title": "Additional privacy information for Australian users",
+        "url": "https://openai.com/policies/au-privacy-information",
+        "source": "openai",
+        "published": "2026-12-10T12:00:00+00:00",
+        "snippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "title": "Reconstructing molecular structures with AI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "source": "openai",
+        "published": "2026-12-10T08:00:00+00:00",
+        "snippet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "title": "New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "source": "google-ai",
+        "published": "2026-12-10T17:00:00+00:00",
+        "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "title": "Playground is expanding to more countries and languages around the world.",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "source": "google-ai",
+        "published": "2026-12-10T17:00:00+00:00",
+        "snippet": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "title": "Search Live adds new visual responses for your voice conversations.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "source": "google-ai",
+        "published": "2026-12-10T17:00:00+00:00",
+        "snippet": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+        "source": "google-ai",
+        "published": "2026-12-10T16:00:00+00:00",
+        "snippet": "A barn in a grass field",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "title": "Accurate, robust transcription for real-world audio",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "deepmind",
+        "published": "2026-12-10T17:06:40+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "source": "deepmind",
+        "published": "2026-12-10T13:59:25+00:00",
+        "snippet": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+        "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+        "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+        "source": "microsoft-ai",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      },
+      {
+        "id": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+        "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+        "source": "apple-ml",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This f",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+        "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+        "source": "apple-ml",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and ",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://machinelearning.apple.com/research/astra-bench",
+        "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+        "url": "https://machinelearning.apple.com/research/astra-bench",
+        "source": "apple-ml",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context wi",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "source": "huggingface",
+        "published": "2026-12-10T19:15:09+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "huggingface",
+        "published": "2026-12-10T15:05:52+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "huggingface",
+        "published": "2026-12-10T09:18:08+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/phonon-15-languages",
+        "title": "Phonon TTS now speaks 15 languages",
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "source": "huggingface",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/color-speech",
+        "title": "Accelerating Color’s beta development with open models",
+        "url": "https://huggingface.co/blog/color-speech",
+        "source": "huggingface",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "huggingface",
+        "published": "2026-12-10T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://www.anthropic.com/news/risk-report-updates",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "source": "anthropic",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      }
+    ],
+    "github": [
+      {
+        "id": "komako-workshop/stringers",
+        "title": "komako-workshop/stringers",
+        "url": "https://github.com/komako-workshop/stringers",
+        "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+        "stars": 857,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "app-store",
+          "app-store-review",
+          "claude-code",
+          "codex",
+          "cursor",
+          "design-md",
+          "developer-tools"
+        ],
+        "created_at": "2026-11-04T11:48:14Z",
+        "score": 11.74,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "mifsopo1/MifBlender",
+        "title": "mifsopo1/MifBlender",
+        "url": "https://github.com/mifsopo1/MifBlender",
+        "description": "Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.",
+        "stars": 321,
+        "language": "Python",
+        "topics": [
+          "3d-modeling",
+          "3d-printing",
+          "ai",
+          "ai-agents",
+          "blender",
+          "blender-addon",
+          "blender-mcp",
+          "claude"
+        ],
+        "created_at": "2026-11-09T15:43:59Z",
+        "score": 9.33,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "mirli-ai/soundbox",
+        "title": "mirli-ai/soundbox",
+        "url": "https://github.com/mirli-ai/soundbox",
+        "description": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 27-tool MCP server with skills for Claude Code.",
+        "stars": 320,
+        "language": "TypeScript",
+        "topics": [
+          "ai-music",
+          "ai-sound-effects",
+          "ai-voice",
+          "audio-generation",
+          "claude-code",
+          "elevenlabs-alternative",
+          "game-audio",
+          "local-ai"
+        ],
+        "created_at": "2026-10-13T20:54:04Z",
+        "score": 9.33,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "iamaanahmad/everything-muse",
+        "title": "iamaanahmad/everything-muse",
+        "url": "https://github.com/iamaanahmad/everything-muse",
+        "description": "Guide to Meta Muse AI agent: how to use Muse, Muse Code CLI, Meta Model API (Muse Spark, Wonder, Image), connectors, MCP, Chrome extension, Poppy protocol, prompts, skills and examples.",
+        "stars": 54,
+        "language": null,
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "ai-agents",
+          "awesome-list",
+          "chrome-extension",
+          "connectors",
+          "documentation",
+          "guide"
+        ],
+        "created_at": "2026-12-08T13:32:10Z",
+        "score": 8.78,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "lusor-ai/skills",
+        "title": "lusor-ai/skills",
+        "url": "https://github.com/lusor-ai/skills",
+        "description": "Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.",
+        "stars": 61,
+        "language": null,
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "android",
+          "claude-code",
+          "codex",
+          "cursor",
+          "iphone",
+          "lusor"
+        ],
+        "created_at": "2026-12-08T07:02:17Z",
+        "score": 7.95,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Jonnyhlkw/muse-xkit",
+        "title": "Jonnyhlkw/muse-xkit",
+        "url": "https://github.com/Jonnyhlkw/muse-xkit",
+        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+        "stars": 82,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "claude",
+          "cli",
+          "mit",
+          "nitter",
+          "python",
+          "searxng"
+        ],
+        "created_at": "2026-12-10T06:37:54Z",
+        "score": 7.38,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "mattward5500/fusion-modeling-agent",
+        "title": "mattward5500/fusion-modeling-agent",
+        "url": "https://github.com/mattward5500/fusion-modeling-agent",
+        "description": "Claude skill and Autodesk Fusion assembly reference workflow",
+        "stars": 18,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-04T18:50:47Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "LF3551/awesome-agent-identity",
+        "title": "LF3551/awesome-agent-identity",
+        "url": "https://github.com/LF3551/awesome-agent-identity",
+        "description": "Curated map of AI agent and non-human identity: standards, a live IETF draft tracker, cloud workload identity, open-source tools and platforms. Checked weekly.",
+        "stars": 35,
+        "language": "CSS",
+        "topics": [
+          "agent-identity",
+          "ai-agents",
+          "authorization",
+          "awesome",
+          "awesome-list",
+          "identity-security",
+          "ietf",
+          "mcp"
+        ],
+        "created_at": "2026-12-08T15:37:01Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "CentipedeIntrigue/opencode-coding-agent-toolkit",
+        "title": "CentipedeIntrigue/opencode-coding-agent-toolkit",
+        "url": "https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit",
+        "description": "OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.",
+        "stars": 17,
+        "language": "Go",
+        "topics": [
+          "antigravity-skills",
+          "business-knowledge",
+          "claude-code",
+          "claude-skills",
+          "codebase-analysis",
+          "codex",
+          "codex-skills",
+          "developer-tools-ai-agent"
+        ],
+        "created_at": "2026-12-10T16:56:10Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "adam0307a/freemux",
+        "title": "adam0307a/freemux",
+        "url": "https://github.com/adam0307a/freemux",
+        "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
+        "stars": 64,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "claude-desktop",
+          "codex",
+          "gemini-cli",
+          "kilocode",
+          "mcp",
+          "mcp-server",
+          "opencode"
+        ],
+        "created_at": "2026-12-07T22:17:10Z",
+        "score": 7.02,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "vitormenoli/agent-office-3d",
+        "title": "vitormenoli/agent-office-3d",
+        "url": "https://github.com/vitormenoli/agent-office-3d",
+        "description": "🏢 An open-source, interactive 3D office for AI agents. Visualize Claude Code agents, monitor their activities in real time, and bring your AI workforce to life. Free, local-first, and customizable.",
+        "stars": 57,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-05T05:31:38Z",
+        "score": 6.86,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "riseandignite/minimail",
+        "title": "riseandignite/minimail",
+        "url": "https://github.com/riseandignite/minimail",
+        "description": "gmail client for multiple accounts and ai agents",
+        "stars": 88,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-04T09:37:48Z",
+        "score": 6.48,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "listill/Tunesync",
+        "title": "listill/Tunesync",
+        "url": "https://github.com/listill/Tunesync",
+        "description": "Self-hosted cross-platform music & video-music sync hub across 13 platforms (Spotify, Apple, QQ, NetEase, Bilibili, YouTube, YouTube Music, Tidal, Deezer, Qobuz, Navidrome, Jellyfin, Plex) with Live/Studio/MV AI matching, library audit & MCP server.",
+        "stars": 43,
+        "language": "TypeScript",
+        "topics": [
+          "apple-music",
+          "bilibili",
+          "deezer",
+          "docker",
+          "jellyfin",
+          "music-sync",
+          "navidrome",
+          "netease-cloud-music"
+        ],
+        "created_at": "2026-12-08T09:54:33Z",
+        "score": 6.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Git-on-my-level/agent-condom",
+        "title": "Git-on-my-level/agent-condom",
+        "url": "https://github.com/Git-on-my-level/agent-condom",
+        "description": "A self-hostable human firewall for AI agent fleets",
+        "stars": 42,
+        "language": "Go",
+        "topics": [],
+        "created_at": "2026-12-05T19:12:00Z",
+        "score": 6.43,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide",
+        "title": "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide",
+        "url": "https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide",
+        "description": "ACI Worldwide's December 7 report forecasts 25% of global online shoppers will authorize AI agents to auto-purchase by 2027—discover how global shoppers, personal buyers, and e-commerce operators enforce strict spend caps and instant freeze controls with CoreGold.",
+        "stars": 35,
+        "language": null,
+        "topics": [
+          "ai",
+          "coregold",
+          "shoshopping",
+          "token",
+          "usdt",
+          "vcc",
+          "visa"
+        ],
+        "created_at": "2026-12-08T08:54:55Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "onehouseinc/SpurDB",
+        "title": "onehouseinc/SpurDB",
+        "url": "https://github.com/onehouseinc/SpurDB",
+        "description": "SpurDB: An open-source database on object storage for AI agents",
+        "stars": 62,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-10T06:47:11Z",
+        "score": 5.98,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Jakeschincariol/ecom-skill",
+        "title": "Jakeschincariol/ecom-skill",
+        "url": "https://github.com/Jakeschincariol/ecom-skill",
+        "description": "11 Claude skills that find a viral store, reverse engineer it and launch your own version.",
+        "stars": 17,
+        "language": "Python",
+        "topics": [
+          "claude",
+          "claude-skills",
+          "dropshipping",
+          "ecommerce",
+          "posthog",
+          "shopify-alternative"
+        ],
+        "created_at": "2026-12-06T16:27:49Z",
+        "score": 5.17,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "subbieworld/launch-film-skill",
+        "title": "subbieworld/launch-film-skill",
+        "url": "https://github.com/subbieworld/launch-film-skill",
+        "description": "A Claude skill for making a product launch film: script, voices, music, photoreal shots, motion and sound, with the tools.",
+        "stars": 16,
+        "language": "HTML",
+        "topics": [
+          "ai-video",
+          "claude-code",
+          "claude-skill",
+          "launch-video",
+          "video"
+        ],
+        "created_at": "2026-12-09T15:50:06Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Stupi9/snx-style-skills",
+        "title": "Stupi9/snx-style-skills",
+        "url": "https://github.com/Stupi9/snx-style-skills",
+        "description": "Free Claude skills for Roblox-look \"In this town\" story shorts in Blender: style, camera movement and 3D bug check.",
+        "stars": 15,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-04T03:31:19Z",
+        "score": 4.0,
+        "signals": [
+          "new"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.17347v1",
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "url": "https://arxiv.org/abs/2612.17347v1",
+        "authors": [
+          "Kartik Narayan",
+          "Tian Cao",
+          "Zhen Yang",
+          "Peng Zhou",
+          "Vishal M. Patel",
+          "Lunbo Xu"
+        ],
+        "snippet": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "published": "2026-12-10T18:59:59+00:00",
+        "score": 6.0,
+        "signals": [
+          "keyword:agentic",
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:multimodal",
+          "keyword:retrieval",
+          "keyword:tool use"
+        ]
+      },
+      {
+        "id": "2612.17333v1",
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "url": "https://arxiv.org/abs/2612.17333v1",
+        "authors": [
+          "Jiacheng Zhu",
+          "Yuxiang Wei",
+          "Fred Zhang",
+          "Kilian Lieret",
+          "John Yang",
+          "Yichuan Wang"
+        ],
+        "snippet": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T18:59:30+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:rlhf"
+        ]
+      },
+      {
+        "id": "2612.17241v1",
+        "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+        "url": "https://arxiv.org/abs/2612.17241v1",
+        "authors": [
+          "Yi-Chia Chen",
+          "Kha Vu Chan",
+          "Manh Nguyen",
+          "Geremie Yeo",
+          "Jacob Morrison",
+          "Anna Genevaux"
+        ],
+        "snippet": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T18:21:41+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.16954v1",
+        "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+        "url": "https://arxiv.org/abs/2612.16954v1",
+        "authors": [
+          "Wuyang Zhang",
+          "Xiaoning Yu",
+          "Jiahui Huang",
+          "Qi Wang",
+          "Hongwei Zhao",
+          "Lei Liu"
+        ],
+        "snippet": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weig",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T15:41:02+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.16953v1",
+        "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+        "url": "https://arxiv.org/abs/2612.16953v1",
+        "authors": [
+          "Vishesh Narayan",
+          "Faizan Wajid",
+          "Ashok Agrawala"
+        ],
+        "snippet": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semanti",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.DL",
+          "cs.ET",
+          "cs.LG",
+          "cs.SE"
+        ],
+        "published": "2026-12-10T15:40:47+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:code generation"
+        ]
+      },
+      {
+        "id": "2612.16826v1",
+        "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+        "url": "https://arxiv.org/abs/2612.16826v1",
+        "authors": [
+          "Nicholas Kluge Corrêa",
+          "Anna Höpfner",
+          "Aniket Sen"
+        ],
+        "snippet": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in ",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-10T14:25:45+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.16751v1",
+        "title": "The Knowledge-Context Protocol for Chemistry",
+        "url": "https://arxiv.org/abs/2612.16751v1",
+        "authors": [
+          "Matthew Hart",
+          "Théo A. Neukomm",
+          "Philippe Schwaller"
+        ],
+        "snippet": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Know",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T13:28:01+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:retrieval",
+          "keyword:tool use"
+        ]
+      },
+      {
+        "id": "2612.16676v1",
+        "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
+        "url": "https://arxiv.org/abs/2612.16676v1",
+        "authors": [
+          "Xintong Wang",
+          "Haihan Nan",
+          "Ruidong Li"
+        ],
+        "snippet": "Capacity planners that do not own the underlying network, such as operators sharing base stations and virtual operators, must forecast traffic from aggregated histories, while topology, routing relationships, and base-station metadata are withheld. Under this topology-agnostic regime, a forecaster must capture multi-scale variation and periodic structure from topology-free inputs. Existing forecas",
+        "categories": [
+          "cs.LG",
+          "cs.NI"
+        ],
+        "published": "2026-12-10T12:46:53+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:alignment",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.17336v1",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "url": "https://arxiv.org/abs/2612.17336v1",
+        "authors": [
+          "Cheng-De Fan",
+          "Mian-Heng Shan",
+          "Ming-Lun Lee",
+          "Kun-Ru Wu",
+          "Yu-Chee Tseng",
+          "Yao-Chih Lee"
+        ],
+        "snippet": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven vi",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T18:59:33+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.17228v1",
+        "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+        "url": "https://arxiv.org/abs/2612.17228v1",
+        "authors": [
+          "Yueli He",
+          "Haotai Weng",
+          "Aavyan Kapoor",
+          "Eugene Wu",
+          "Nairen Cao",
+          "Qian Xie"
+        ],
+        "snippet": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate mod",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.MA",
+          "cs.SE"
+        ],
+        "published": "2026-12-10T18:12:47+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.17179v1",
+        "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+        "url": "https://arxiv.org/abs/2612.17179v1",
+        "authors": [
+          "Cristian Gutierrez-Gomez",
+          "Arnau Ayguade",
+          "Bernat Homs",
+          "Emanuele Parisi",
+          "Razine Moundir Ghorab",
+          "Gokcen Kestor"
+        ],
+        "snippet": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golde",
+        "categories": [
+          "cs.AR",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-10T17:41:48+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agentic",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.17124v1",
+        "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+        "url": "https://arxiv.org/abs/2612.17124v1",
+        "authors": [
+          "Yuanyuan Liu",
+          "Zhenbo Fu",
+          "Chaoyi Chen",
+          "Qiange Wang",
+          "Yanfeng Zhang"
+        ],
+        "snippet": "LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T17:09:35+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.17051v1",
+        "title": "Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model",
+        "url": "https://arxiv.org/abs/2612.17051v1",
+        "authors": [
+          "Jibin Joseph"
+        ],
+        "snippet": "An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm r",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T16:32:12+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:large language model",
+          "keyword:benchmark",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.17029v1",
+        "title": "LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11",
+        "url": "https://arxiv.org/abs/2612.17029v1",
+        "authors": [
+          "Hongli Li",
+          "Che-Han Chen",
+          "Chiho Young-Johnson",
+          "Soyoung Lim",
+          "Yali Feng",
+          "Kevin Fan"
+        ],
+        "snippet": "Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadr",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T16:18:07+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.17026v1",
+        "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+        "url": "https://arxiv.org/abs/2612.17026v1",
+        "authors": [
+          "Sai Yashwant",
+          "Siddhartha Jain",
+          "Lori Srivastava",
+          "Samaroha Chatterjee",
+          "Shubham"
+        ],
+        "snippet": "We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic job-resume positives generated by GPT-5-mini (temperature $0$) from sampled ESCO occupation and skill attr",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-10T16:17:08+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:fine-tuning",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.16984v1",
+        "title": "Can Coding Agents Build Search Engines?",
+        "url": "https://arxiv.org/abs/2612.16984v1",
+        "authors": [
+          "Jianlyu Chen",
+          "Bingyu Yan",
+          "Haoran Jin",
+          "Niklas Muennighoff",
+          "Jianjin Zhang",
+          "Nan Wang"
+        ],
+        "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and opti",
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-10T15:59:56+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.16976v1",
+        "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+        "url": "https://arxiv.org/abs/2612.16976v1",
+        "authors": [
+          "Xinheng Lyu",
+          "Wenting Chen",
+          "Junjie Zhou",
+          "Meidan Ding",
+          "Le Lu",
+          "Sen Yang"
+        ],
+        "snippet": "Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal patholog",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T15:53:53+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agentic",
+          "keyword:benchmark",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.16947v1",
+        "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+        "url": "https://arxiv.org/abs/2612.16947v1",
+        "authors": [
+          "Mengchen Zhao",
+          "Shuoran Jiang",
+          "Yang Yang",
+          "Xiangping Wu",
+          "Mushi Liu",
+          "Huiyuan Guo"
+        ],
+        "snippet": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into thr",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T15:38:44+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:instruction tuning"
+        ]
+      },
+      {
+        "id": "2612.16914v1",
+        "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+        "url": "https://arxiv.org/abs/2612.16914v1",
+        "authors": [
+          "Haoyu Zheng",
+          "Zhengyu Chen",
+          "Huaisheng Zhu",
+          "Teng Xiao",
+          "Jingang Wang",
+          "Wenqiao Zhang"
+        ],
+        "snippet": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coo",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-10T15:18:43+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.16907v1",
+        "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+        "url": "https://arxiv.org/abs/2612.16907v1",
+        "authors": [
+          "Ehsan Qader",
+          "Mikhail Lazarev",
+          "Denis Derkach"
+        ],
+        "snippet": "We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and tw",
+        "categories": [
+          "cs.IR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-10T15:15:16+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.16865v1",
+        "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+        "url": "https://arxiv.org/abs/2612.16865v1",
+        "authors": [
+          "Ziting Wang",
+          "Mengying Xu",
+          "Zheng Wang",
+          "Yunyang Liu",
+          "Zuhao Yang",
+          "Yanyu Chen"
+        ],
+        "snippet": "Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data space. These workloads often contain queries that share procedures, depend on domain knowledge specific to the data space, and are affected by changes in it. Without learning capabilities, data agents may repeat costly exploration for each query, miss knowledge th",
+        "categories": [
+          "cs.AI",
+          "cs.DB"
+        ],
+        "published": "2026-12-10T14:50:23+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.16742v1",
+        "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+        "url": "https://arxiv.org/abs/2612.16742v1",
+        "authors": [
+          "Jiawei Xin",
+          "Minjie Chen"
+        ],
+        "snippet": "In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production multi-document audit agent and its post-training stack, where initial conclusions reversed once the evaluation instrument was audited. (1) Scoring-criterion artifacts: relaxing str",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-10T13:19:36+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:fine-tuning",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.16726v1",
+        "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+        "url": "https://arxiv.org/abs/2612.16726v1",
+        "authors": [
+          "Yaying Chen",
+          "Kelu Yao",
+          "Junxiao Xue",
+          "Zenan Chen",
+          "Shanji Liu",
+          "Yekai Huang"
+        ],
+        "snippet": "Recent evaluation work provides vision-language model (VLM) judges with both an evaluated model's final answer and its accompanying reasoning chain, aiming to help judges detect errors that are hard to identify from the answer alone. However, when the reasoning appears plausible but is incorrect, it remains unclear whether a VLM judge will detect the conflict with visual evidence and make the corr",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-10T13:11:43+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.17324v1",
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "url": "https://arxiv.org/abs/2612.17324v1",
+        "authors": [
+          "Jieneng Chen",
+          "Ruihong Shen",
+          "Chengxin Qian",
+          "Evans Han",
+          "Haowen Zhou",
+          "Sean Wu"
+        ],
+        "snippet": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written proce",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T18:58:45+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.17287v1",
+        "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+        "url": "https://arxiv.org/abs/2612.17287v1",
+        "authors": [
+          "Masao Someki",
+          "Samuele Cornell",
+          "Kuang-Da Wang",
+          "Shinji Watanabe"
+        ],
+        "snippet": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\t",
+        "categories": [
+          "cs.CL",
+          "eess.AS"
+        ],
+        "published": "2026-12-10T18:47:10+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.17231v1",
+        "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+        "url": "https://arxiv.org/abs/2612.17231v1",
+        "authors": [
+          "Akshat Pandey",
+          "Aryan Jain",
+          "Sarwari Mallela",
+          "Mohith Kotiya"
+        ],
+        "snippet": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call,",
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.MA"
+        ],
+        "published": "2026-12-10T18:13:41+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.17223v1",
+        "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.17223v1",
+        "authors": [
+          "Fred Defokue",
+          "Clément Hongler"
+        ],
+        "snippet": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate a",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-10T18:05:50+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.17201v1",
+        "title": "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration",
+        "url": "https://arxiv.org/abs/2612.17201v1",
+        "authors": [
+          "Huiguo He",
+          "Ruixiang Ji",
+          "Jiantao Zhang",
+          "Cheng Da",
+          "Changqian Yu",
+          "Lianwen Jin"
+        ],
+        "snippet": "Color historical document restoration aims to recover legible content while preserving the original appearance of aged manuscripts. Progress faces two obstacles. On the data side, paired clean and degraded images do not exist, and rule-based synthesis cannot reproduce the diverse color degradations of real documents. On the model side, existing methods fail to exploit the radical-level structure o",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-10T17:53:41+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.17185v1",
+        "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+        "url": "https://arxiv.org/abs/2612.17185v1",
+        "authors": [
+          "Amro Eid"
+        ],
+        "snippet": "End-of-turn detectors decide when a caller has finished speaking. We train one architecture, a fine-tuned Whisper-tiny encoder fused with the Smart Turn v3.2 score, on seven sources (eot-bench's own calls in other languages, task-call, casual, meeting and synthetic corpora), which also differ in labels and channel. We test on eot-bench and on 4,303 customer turns from independent, role-played call",
+        "categories": [
+          "eess.AS",
+          "cs.CL",
+          "cs.SD"
+        ],
+        "published": "2026-12-10T17:44:33+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.17171v1",
+        "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+        "url": "https://arxiv.org/abs/2612.17171v1",
+        "authors": [
+          "Yang Meng",
+          "Jiachun Li",
+          "Qizheng Zhang",
+          "Zhenya Liu",
+          "Zhuokai Zhao",
+          "Yuxin Chen"
+        ],
+        "snippet": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the episode; nor does a pass say the edit helped, ",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-10T17:37:56+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      }
+    ]
+  }
+}
