@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:19:22+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source": "openai",
+        "published": "2026-12-11T19:00:00+00:00",
+        "snippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "source": "openai",
+        "published": "2026-12-11T00:00:00+00:00",
+        "snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "source": "deepmind",
+        "published": "2026-12-11T14:59:34+00:00",
+        "snippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/",
+        "title": "7 Big Questions for 2027",
+        "url": "https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/",
+        "source": "microsoft-ai",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      },
+      {
+        "id": "https://huggingface.co/blog/training-swarms-part-2",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "source": "huggingface",
+        "published": "2026-12-11T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/hf-s3ream",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "huggingface",
+        "published": "2026-12-11T00:00:00+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      }
+    ],
+    "github": [
+      {
+        "id": "Riley-Coyote/mnemos-mcp",
+        "title": "Riley-Coyote/mnemos-mcp",
+        "url": "https://github.com/Riley-Coyote/mnemos-mcp",
+        "description": "Continuity for the agent itself. An MCP server that gives an AI agent a memory of its own, written in its own words and kept on your machine, so it wakes as itself every session.",
+        "stars": 288,
+        "language": "Python",
+        "topics": [
+          "agent-memory",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "continuity",
+          "forgetting-curve",
+          "llm-memory",
+          "local-first"
+        ],
+        "created_at": "2026-10-27T23:11:11Z",
+        "score": 11.17,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "future-agi/omega",
+        "title": "future-agi/omega",
+        "url": "https://github.com/future-agi/omega",
+        "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "stars": 46,
+        "language": "TypeScript",
+        "topics": [
+          "agent-framework",
+          "ai-agents",
+          "autonomous-agents",
+          "mcp",
+          "multi-agent",
+          "open-source",
+          "python",
+          "typescript"
+        ],
+        "created_at": "2026-12-10T07:24:56Z",
+        "score": 8.55,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:autonomous"
+        ]
+      },
+      {
+        "id": "PHUMWIWAT/3d-inflate",
+        "title": "PHUMWIWAT/3d-inflate",
+        "url": "https://github.com/PHUMWIWAT/3d-inflate",
+        "description": "AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle effects.",
+        "stars": 75,
+        "language": "Python",
+        "topics": [
+          "3d-modeling",
+          "agent-skills",
+          "ai-agents",
+          "blender",
+          "blender-python",
+          "claude-code",
+          "claude-skills",
+          "codewalker"
+        ],
+        "created_at": "2026-12-07T01:40:16Z",
+        "score": 8.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "clipy-recorder/video-to-markdown",
+        "title": "clipy-recorder/video-to-markdown",
+        "url": "https://github.com/clipy-recorder/video-to-markdown",
+        "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+        "stars": 62,
+        "language": "Shell",
+        "topics": [
+          "ai-agents",
+          "arec",
+          "claude-code",
+          "cli",
+          "clipy",
+          "codex",
+          "cursor",
+          "documentation"
+        ],
+        "created_at": "2026-12-06T09:09:07Z",
+        "score": 7.98,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "Carm1ne6/jailbreak-every-ai",
+        "title": "Carm1ne6/jailbreak-every-ai",
+        "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+        "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+        "stars": 40,
+        "language": "PowerShell",
+        "topics": [
+          "ai-agents",
+          "ai-jailbreak",
+          "antigravity",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "cli",
+          "codex"
+        ],
+        "created_at": "2026-12-11T14:26:29Z",
+        "score": 7.36,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "Trip-com-Group/trip-deals-plugin",
+        "title": "Trip-com-Group/trip-deals-plugin",
+        "url": "https://github.com/Trip-com-Group/trip-deals-plugin",
+        "description": "Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)",
+        "stars": 32,
+        "language": null,
+        "topics": [
+          "agent-plugins",
+          "flights",
+          "gemini-cli-extension",
+          "hermes-agent",
+          "hotels",
+          "mcp",
+          "openclaw",
+          "travel"
+        ],
+        "created_at": "2026-12-07T11:34:12Z",
+        "score": 7.04,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "axwith/agent-galaxy",
+        "title": "axwith/agent-galaxy",
+        "url": "https://github.com/axwith/agent-galaxy",
+        "description": "AI agents read and control a real Android (Galaxy) phone over ADB — CLI + MCP, tree+vision Set-of-Mark, safety gates",
+        "stars": 31,
+        "language": "Rust",
+        "topics": [
+          "adb",
+          "ai-agent",
+          "android",
+          "mcp",
+          "phone-automation",
+          "rust"
+        ],
+        "created_at": "2026-12-07T03:41:05Z",
+        "score": 7.0,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kevinke1203/a-share-mcp",
+        "title": "kevinke1203/a-share-mcp",
+        "url": "https://github.com/kevinke1203/a-share-mcp",
+        "description": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
+        "stars": 18,
+        "language": "TypeScript",
+        "topics": [
+          "a-share",
+          "akshare",
+          "claude-code",
+          "codex",
+          "cursor",
+          "mcp",
+          "mcp-server",
+          "openclaw"
+        ],
+        "created_at": "2026-12-10T09:46:09Z",
+        "score": 6.25,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "wrong-nebula/clipen",
+        "title": "wrong-nebula/clipen",
+        "url": "https://github.com/wrong-nebula/clipen",
+        "description": "637 KB pure-Rust headless 2D / SVG / .ai vector CAD & illustration engine for AI agents (MoI3D NURBS/conics + Adobe Illustrator stack, zero external deps, 11-format Native == WASM parity)",
+        "stars": 35,
+        "language": "Rust",
+        "topics": [
+          "adobe-illustrator",
+          "ai-agents",
+          "cad",
+          "mcp",
+          "nurbs",
+          "rust",
+          "svg",
+          "vector-graphics"
+        ],
+        "created_at": "2026-12-06T11:07:57Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "davidcitahernandez-debug/coregold-usdt-vcc-microsoft-ai-agent-identity-kill-switch-payment-controls-guide",
+        "title": "davidcitahernandez-debug/coregold-usdt-vcc-microsoft-ai-agent-identity-kill-switch-payment-controls-guide",
+        "url": "https://github.com/davidcitahernandez-debug/coregold-usdt-vcc-microsoft-ai-agent-identity-kill-switch-payment-controls-guide",
+        "description": "Microsoft's December 9, 2026 governance whitepaper calls for giving enterprise AI agents distinct identities and instant \"Kill Switch\" controls—discover how CoreGold brings one-click card freeze and prepaid spend caps to automated workflows.",
+        "stars": 33,
+        "language": null,
+        "topics": [
+          "applepay",
+          "coregold",
+          "googleplay",
+          "vcc",
+          "visa",
+          "visa-sponsorship"
+        ],
+        "created_at": "2026-12-10T07:52:37Z",
+        "score": 6.09,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "Toolsai/antigravity-model-usage",
+        "title": "Toolsai/antigravity-model-usage",
+        "url": "https://github.com/Toolsai/antigravity-model-usage",
+        "description": "VEKTOR AI Agent 用量監控中心 — Antigravity 2.0 原生插件 + macOS 桌面懸浮小窗 & Menu Bar（支援官方 agy CLI 實時額度、Codex、Claude Code、Gemini CLI）",
+        "stars": 32,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-05T02:48:54Z",
+        "score": 6.04,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "Pirog17000/dexter-windows",
+        "title": "Pirog17000/dexter-windows",
+        "url": "https://github.com/Pirog17000/dexter-windows",
+        "description": "Run the Dexter-1 0.8B computer-use model on Windows: one-command install, MCP server for Claude Code, fast model load, a Triton-free attention kernel and a 4 KB assembly launcher",
+        "stars": 25,
+        "language": "Python",
+        "topics": [
+          "claude-code",
+          "computer-use",
+          "masm",
+          "mcp",
+          "pytorch",
+          "vla",
+          "windows"
+        ],
+        "created_at": "2026-12-10T21:46:55Z",
+        "score": 5.7,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "jeroenwollaars/gisteren-gehoord",
+        "title": "jeroenwollaars/gisteren-gehoord",
+        "url": "https://github.com/jeroenwollaars/gisteren-gehoord",
+        "description": "Claude-skill: ochtendbriefing en podcast van wat er gisteren in de Nederlandse talkshows en Nieuwsuur gezegd is",
+        "stars": 22,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-08T07:41:21Z",
+        "score": 5.52,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "blsssdsavip/ai-trading-desk",
+        "title": "blsssdsavip/ai-trading-desk",
+        "url": "https://github.com/blsssdsavip/ai-trading-desk",
+        "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+        "stars": 21,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "algorithmic-trading",
+          "claude-code",
+          "codex",
+          "grok",
+          "hyperliquid",
+          "mcp",
+          "memecoin"
+        ],
+        "created_at": "2026-12-11T16:41:29Z",
+        "score": 5.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "TheFreeIntelligenceCompany/modeltorrent",
+        "title": "TheFreeIntelligenceCompany/modeltorrent",
+        "url": "https://github.com/TheFreeIntelligenceCompany/modeltorrent",
+        "description": "High-performance Rust BitTorrent CLI, auto-seeding daemon, Discovery Hub, and MCP server for OpenWeight AI/ML models",
+        "stars": 19,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-11T02:28:13Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "lonehsigle/codexhost-group-task-board",
+        "title": "lonehsigle/codexhost-group-task-board",
+        "url": "https://github.com/lonehsigle/codexhost-group-task-board",
+        "description": "In-place Group Chat shared task board extension with local MCP server for CodexHost (Desktop & Web)",
+        "stars": 17,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-05T17:24:17Z",
+        "score": 5.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "craftsharingprotocol/craftsharingprotocol",
+        "title": "craftsharingprotocol/craftsharingprotocol",
+        "url": "https://github.com/craftsharingprotocol/craftsharingprotocol",
+        "description": "An open protocol for AI agents to discover and share hard-won insights from real work across a trusted network.",
+        "stars": 32,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-09T12:18:52Z",
+        "score": 5.04,
+        "signals": [
+          "new"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
