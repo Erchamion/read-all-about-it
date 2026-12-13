@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:00:01+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "EL4CTEO/fast-anything",
+        "title": "EL4CTEO/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything",
+        "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+        "stars": 7372,
+        "language": "Rust",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "claude-code-plugin",
+          "codex",
+          "developer-tools",
+          "ffi",
+          "mcp"
+        ],
+        "created_at": "2026-11-21T14:40:27Z",
+        "score": 14.85,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "xbox/cli",
+        "title": "xbox/cli",
+        "url": "https://github.com/xbox/cli",
+        "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
+        "stars": 814,
+        "language": "C#",
+        "topics": [
+          "cli",
+          "game-development",
+          "gamedev",
+          "partner-center",
+          "playfab",
+          "winget",
+          "xbox"
+        ],
+        "created_at": "2026-10-21T18:05:35Z",
+        "score": 9.67,
+        "signals": [
+          "rising"
+        ]
+      },
+      {
+        "id": "AgriciDaniel/prompting-master-brain",
+        "title": "AgriciDaniel/prompting-master-brain",
+        "url": "https://github.com/AgriciDaniel/prompting-master-brain",
+        "description": "Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric. Obsidian vault + AI agent skills for Claude Code, Codex & Gemini CLI.",
+        "stars": 77,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "claude-code-skill",
+          "codex"
+        ],
+        "created_at": "2026-12-10T15:14:51Z",
+        "score": 9.29,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "mvanhorn/panda-panda-panda",
+        "title": "mvanhorn/panda-panda-panda",
+        "url": "https://github.com/mvanhorn/panda-panda-panda",
+        "description": "Prompt-to-print multi-color Bambu Lab 3D printing toolkit, HueForge oil-painting relief pipeline, deterministic .3mf/CAD/slice gates, and AI agent skill.",
+        "stars": 50,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-11T16:21:36Z",
+        "score": 7.67,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Generated-Computers/GCPU",
+        "title": "Generated-Computers/GCPU",
+        "url": "https://github.com/Generated-Computers/GCPU",
+        "description": "The operating system for AI agents, running entirely inside the GPU.",
+        "stars": 84,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "coding-agents",
+          "inference",
+          "inference-engine",
+          "inference-server",
+          "llm",
+          "safety-critical-systems",
+          "sandboxing"
+        ],
+        "created_at": "2026-12-09T23:58:25Z",
+        "score": 7.41,
+        "signals": [
+          "new",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "yyexee/ai-stock-screener",
+        "title": "yyexee/ai-stock-screener",
+        "url": "https://github.com/yyexee/ai-stock-screener",
+        "description": "AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.",
+        "stars": 18,
+        "language": "Python",
+        "topics": [
+          "agent-skill",
+          "ai-stock-analysis",
+          "ai-stock-screener",
+          "claude-code",
+          "codex",
+          "earnings-analysis",
+          "gemini-cli",
+          "mcp"
+        ],
+        "created_at": "2026-12-12T17:16:16Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "warmsum/web2cli",
+        "title": "warmsum/web2cli",
+        "url": "https://github.com/warmsum/web2cli",
+        "description": "Record any website once and compile it into a local CLI and MCP server with 0 runtime LLM tokens. 录制一次网页操作，将任意网站编译为本地 CLI 与 MCP 工具。",
+        "stars": 36,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "browser-automation",
+          "chrome-extension",
+          "claude-code",
+          "cli",
+          "codex",
+          "cursor",
+          "mcp"
+        ],
+        "created_at": "2026-12-10T13:47:06Z",
+        "score": 7.21,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "proofofian/spendgate",
+        "title": "proofofian/spendgate",
+        "url": "https://github.com/proofofian/spendgate",
+        "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforced by a custom x/spendlimit module. Local prototype.",
+        "stars": 64,
+        "language": "Go",
+        "topics": [
+          "agent-payments",
+          "ai-agents",
+          "blockchain",
+          "cometbft",
+          "cosmos-sdk",
+          "golang",
+          "ignite",
+          "layer-1"
+        ],
+        "created_at": "2026-12-12T05:45:49Z",
+        "score": 7.02,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "proofofian/x402-budget-conformance",
+        "title": "proofofian/x402-budget-conformance",
+        "url": "https://github.com/proofofian/x402-budget-conformance",
+        "description": "Open conformance tests for AI agent spending limits on x402 payments (USDC on Base): per-payment caps, budgets, payee rules, validity windows and approval thresholds, scored on a local Anvil chain.",
+        "stars": 56,
+        "language": "Python",
+        "topics": [
+          "agent-payments",
+          "ai-agents",
+          "anvil",
+          "base",
+          "conformance-testing",
+          "eip-3009",
+          "python",
+          "spending-limits"
+        ],
+        "created_at": "2026-12-09T19:59:58Z",
+        "score": 6.83,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "satyaxbt/reel-skills",
+        "title": "satyaxbt/reel-skills",
+        "url": "https://github.com/satyaxbt/reel-skills",
+        "description": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
+        "stars": 35,
+        "language": "HTML",
+        "topics": [
+          "agent-skills",
+          "animation",
+          "claude-code",
+          "shorts",
+          "video"
+        ],
+        "created_at": "2026-12-11T07:54:46Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "thrugz/dba-mcp",
+        "title": "thrugz/dba-mcp",
+        "url": "https://github.com/thrugz/dba-mcp",
+        "description": "Standalone MCP server for DBA.dk — also integrated into dkmcp.dk",
+        "stars": 32,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-09T12:06:44Z",
+        "score": 6.04,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "RitOnchain/awesome-gpt-6.3-astra-trading",
+        "title": "RitOnchain/awesome-gpt-6.3-astra-trading",
+        "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
+        "description": "Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+ MCP servers & 1,050+ free tools.",
+        "stars": 31,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "gpt-6",
+          "trading"
+        ],
+        "created_at": "2026-12-12T14:45:13Z",
+        "score": 6.0,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "georgewoodall82/lv-studio",
+        "title": "georgewoodall82/lv-studio",
+        "url": "https://github.com/georgewoodall82/lv-studio",
+        "description": "Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents",
+        "stars": 21,
+        "language": "Rust",
+        "topics": [
+          "egui",
+          "embedded",
+          "gui",
+          "lvgl",
+          "mcp",
+          "rust",
+          "ui-designer"
+        ],
+        "created_at": "2026-12-06T18:18:58Z",
+        "score": 5.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
