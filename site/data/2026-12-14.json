@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:05:47+00:00",
+  "errors": [
+    {
+      "source": "arxiv",
+      "message": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending"
+    }
+  ],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "HyunSeob/droidpod",
+        "title": "HyunSeob/droidpod",
+        "url": "https://github.com/HyunSeob/droidpod",
+        "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+        "stars": 190,
+        "language": "Java",
+        "topics": [
+          "accessibility",
+          "ai-agent",
+          "ai-agents",
+          "android",
+          "android-automation",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol"
+        ],
+        "created_at": "2026-12-10T03:10:12Z",
+        "score": 9.58,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "CoyStan/lean-mexican-law",
+        "title": "CoyStan/lean-mexican-law",
+        "url": "https://github.com/CoyStan/lean-mexican-law",
+        "description": "Machine-checked Mexican federal & state law in Lean 4: 824 statutes, 175 audited theorems, SCJN invalidations, carbon taxes, EU AI Act bridge, SKILL.md & read-only MCP server",
+        "stars": 92,
+        "language": "Lean",
+        "topics": [
+          "computational-law",
+          "formal-verification",
+          "lean4",
+          "legal-tech",
+          "mcp-server",
+          "mexican-law"
+        ],
+        "created_at": "2026-12-09T01:24:55Z",
+        "score": 8.54,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "duozokker/zack",
+        "title": "duozokker/zack",
+        "url": "https://github.com/duozokker/zack",
+        "description": "Tasks, wiki and time tracking for a small team and its AI agents, in one place every agent can read.",
+        "stars": 69,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "desktop-app",
+          "mcp",
+          "self-hosted",
+          "task-management",
+          "time-tracking",
+          "wiki"
+        ],
+        "created_at": "2026-12-11T06:10:32Z",
+        "score": 8.13,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "crispens/fanqiecli",
+        "title": "crispens/fanqiecli",
+        "url": "https://github.com/crispens/fanqiecli",
+        "description": "番茄CLI（fanqiecli）：番茄小说全平台阅读与批量下载工具 — 在线书城阅读器 + 免依赖单文件跨平台 CLI + AI Agent Skill（Claude Code / Codex / Cursor / Antigravity）。无需模拟器与 App，打开网页或一行命令搜书、看目录、并发导出 TXT。",
+        "stars": 60,
+        "language": "Shell",
+        "topics": [
+          "agent-skill",
+          "ai-agent",
+          "chinese-novel",
+          "claude-code",
+          "cli",
+          "codex",
+          "cross-platform",
+          "cursor"
+        ],
+        "created_at": "2026-12-13T13:25:49Z",
+        "score": 7.93,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "zk19177/cursor-ai-windows",
+        "title": "zk19177/cursor-ai-windows",
+        "url": "https://github.com/zk19177/cursor-ai-windows",
+        "description": "Cursor AI code editor for Windows x64. Agent-first coding, codebase context, inline edits and integrated AI workflows.",
+        "stars": 103,
+        "language": null,
+        "topics": [
+          "ai-code-editor",
+          "coding-agent",
+          "cursor",
+          "developer-tools",
+          "windows"
+        ],
+        "created_at": "2026-12-13T17:03:43Z",
+        "score": 7.7,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "blackpaw-studio/appwright",
+        "title": "blackpaw-studio/appwright",
+        "url": "https://github.com/blackpaw-studio/appwright",
+        "description": "Build SwiftUI apps on your iPhone, with an optional AI agent. Install via SideStore.",
+        "stars": 57,
+        "language": "Swift",
+        "topics": [],
+        "created_at": "2026-12-10T23:59:44Z",
+        "score": 6.86,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "InstantCore-Store/instantcore-mcp",
+        "title": "InstantCore-Store/instantcore-mcp",
+        "url": "https://github.com/InstantCore-Store/instantcore-mcp",
+        "description": "Official MCP server manifest (https://api.instantcore.store/mcp) & Wholesale Volume/Partner API docs for InstantCore Store (800+ digital plans, 0%-fee multi-chain USDT/USDC).",
+        "stars": 47,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-14T00:33:30Z",
+        "score": 6.58,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "agent0ai/a0lite",
+        "title": "agent0ai/a0lite",
+        "url": "https://github.com/agent0ai/a0lite",
+        "description": "Agent Zero Lite - the most efficient AI agent.",
+        "stars": 40,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "artificial-intelligence",
+          "development"
+        ],
+        "created_at": "2026-12-09T15:43:28Z",
+        "score": 6.36,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "pedrambuilds/linkedin-agent-skill",
+        "title": "pedrambuilds/linkedin-agent-skill",
+        "url": "https://github.com/pedrambuilds/linkedin-agent-skill",
+        "description": "Eleven Claude skills that run your LinkedIn with you, plus the humanizer that strips AI tells and scores every draft. Nothing posts without your yes.",
+        "stars": 17,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-11T17:59:58Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "matiasbarrios/magical-mixing-mcp",
+        "title": "matiasbarrios/magical-mixing-mcp",
+        "url": "https://github.com/matiasbarrios/magical-mixing-mcp",
+        "description": "MCP server for Behringer X32 and X Air (XR18, XR16, XR12) and Midas M32 and M Air mixers: an AI agent sets up the desk before the show",
+        "stars": 15,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agent",
+          "audio-mixer",
+          "behringer",
+          "claude",
+          "live-sound",
+          "m32",
+          "mcp",
+          "mcp-server"
+        ],
+        "created_at": "2026-12-08T17:20:51Z",
+        "score": 6.0,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "M0tasy/gemini-web-bot",
+        "title": "M0tasy/gemini-web-bot",
+        "url": "https://github.com/M0tasy/gemini-web-bot",
+        "description": "Zero-dependency local MCP server & CLI bridging Mira, Claude Code & Cursor to Gemini Web via loopback Chrome CDP (no tunnel, no Developer Mode) | 零依赖本地 Gemini 网页端 MCP 桥接工具",
+        "stars": 17,
+        "language": "JavaScript",
+        "topics": [
+          "chrome-cdp",
+          "claude-code",
+          "cursor",
+          "gemini",
+          "mcp",
+          "mirasim",
+          "nodejs",
+          "orca"
+        ],
+        "created_at": "2026-12-11T02:28:14Z",
+        "score": 5.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
