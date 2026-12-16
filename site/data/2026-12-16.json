@@ -1,16 +1,26 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:18:19+00:00",
+  "generated_at": "2026-12-16T21:29:43+00:00",
   "errors": [],
   "categories": {
     "announcements": [
       {
-        "id": "https://openai.com/index/the-judgement-bubble",
-        "title": "The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble",
+        "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
         "source": "openai",
-        "published": "2026-12-15T18:00:00+00:00",
-        "snippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "published": "2026-12-16T00:00:00+00:00",
+        "snippet": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "title": "How Brex is testing Daybreak to speed up security reviews",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "source": "openai",
+        "published": "2026-12-16T00:00:00+00:00",
+        "snippet": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
         "score": 1.0,
         "signals": []
       },
@@ -21,6 +31,16 @@
         "source": "openai",
         "published": "2026-12-15T18:00:00+00:00",
         "snippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/the-judgement-bubble",
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "source": "openai",
+        "published": "2026-12-15T18:00:00+00:00",
+        "snippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
         "score": 1.0,
         "signals": []
       },
@@ -41,6 +61,16 @@
         "source": "openai",
         "published": "2026-12-15T08:00:00+00:00",
         "snippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "google-ai",
+        "published": "2026-12-16T16:00:00+00:00",
+        "snippet": "Gemini Titanium logo on a metallic blue background",
         "score": 1.0,
         "signals": []
       },
@@ -85,6 +115,26 @@
         "signals": []
       },
       {
+        "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "source": "deepmind",
+        "published": "2026-12-16T20:03:38+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "source": "deepmind",
+        "published": "2026-12-16T16:00:35+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
         "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
         "title": "Lyria 4: Evolving music generation into co-production",
         "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -110,6 +160,26 @@
         "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
         "source": "deepmind",
         "published": "2026-12-15T09:55:26+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "title": "Hugging Face Memo Series",
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "source": "huggingface",
+        "published": "2026-12-16T12:20:44+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "source": "huggingface",
+        "published": "2026-12-16T00:00:00+00:00",
         "snippet": "",
         "score": 1.0,
         "signals": []
@@ -165,6 +235,18 @@
         "signals": []
       },
       {
+        "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "source": "anthropic",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      },
+      {
         "id": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
         "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
         "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -195,7 +277,7 @@
         "title": "TubeLabHQ/youtube-research-skills",
         "url": "https://github.com/TubeLabHQ/youtube-research-skills",
         "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
-        "stars": 1456,
+        "stars": 1525,
         "language": "JavaScript",
         "topics": [
           "agent-skills",
@@ -208,7 +290,7 @@
           "content-marketing"
         ],
         "created_at": "2026-11-04T20:44:33Z",
-        "score": 13.51,
+        "score": 13.58,
         "signals": [
           "rising",
           "keyword:agent",
@@ -217,63 +299,11 @@
         ]
       },
       {
-        "id": "StanislavV01/pdfctx",
-        "title": "StanislavV01/pdfctx",
-        "url": "https://github.com/StanislavV01/pdfctx",
-        "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-        "stars": 516,
-        "language": "Python",
-        "topics": [
-          "agents",
-          "ai-agents",
-          "claude",
-          "document-retrieval",
-          "fastapi",
-          "financebench",
-          "llm",
-          "mcp"
-        ],
-        "created_at": "2026-11-27T01:20:32Z",
-        "score": 12.01,
-        "signals": [
-          "rising",
-          "keyword:llm",
-          "keyword:mcp",
-          "keyword:rag"
-        ]
-      },
-      {
-        "id": "ShawTim/gemini-app2api",
-        "title": "ShawTim/gemini-app2api",
-        "url": "https://github.com/ShawTim/gemini-app2api",
-        "description": "Zero-dependency native Gemini App HTTP/2 gateway, Antigravity plugin, MCP server, CLI & coding-agent extensions (Pi, OpenClaw, OpenCode) — Gemini 4 Neon/Carbon/Hydrogen, native Search, Nano Banana images, Lyria music, Veo video/GIF & multimodal PDF/media.",
-        "stars": 465,
-        "language": "JavaScript",
-        "topics": [
-          "antigravity",
-          "claude-code",
-          "codex",
-          "dsh",
-          "gemini",
-          "gemini-carbon",
-          "gemini-hydrogen",
-          "gemini-neon"
-        ],
-        "created_at": "2026-11-12T08:41:18Z",
-        "score": 11.86,
-        "signals": [
-          "rising",
-          "keyword:agent",
-          "keyword:llm",
-          "keyword:mcp"
-        ]
-      },
-      {
         "id": "PopostAI/popost",
         "title": "PopostAI/popost",
         "url": "https://github.com/PopostAI/popost",
         "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-        "stars": 1544,
+        "stars": 2697,
         "language": "HTML",
         "topics": [
           "agent-skills",
@@ -286,36 +316,165 @@
           "content-repurposing"
         ],
         "created_at": "2026-11-19T07:20:33Z",
-        "score": 11.59,
+        "score": 12.4,
         "signals": [
           "rising",
           "keyword:agent"
         ]
       },
       {
-        "id": "Mengv0320/muse-hub",
-        "title": "Mengv0320/muse-hub",
-        "url": "https://github.com/Mengv0320/muse-hub",
-        "description": "Self-hosted, multi-agent workspace for a team of AI agents: group chat, shared task board, live VM takeover, native SOUL files. Built on Meta Muse.",
-        "stars": 43,
+        "id": "StanislavV01/pdfctx",
+        "title": "StanislavV01/pdfctx",
+        "url": "https://github.com/StanislavV01/pdfctx",
+        "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+        "stars": 660,
         "language": "Python",
         "topics": [
-          "agent-orchestration",
-          "agentic-ai",
+          "agents",
           "ai-agents",
-          "docker",
+          "claude",
+          "document-retrieval",
           "fastapi",
+          "financebench",
           "llm",
-          "multi-agent-systems",
-          "muse"
+          "mcp"
         ],
-        "created_at": "2026-12-12T05:55:30Z",
-        "score": 8.46,
+        "created_at": "2026-11-27T01:20:32Z",
+        "score": 12.37,
+        "signals": [
+          "rising",
+          "keyword:llm",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "pibotspace/PiBot",
+        "title": "pibotspace/PiBot",
+        "url": "https://github.com/pibotspace/PiBot",
+        "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+        "stars": 994,
+        "language": "TypeScript",
+        "topics": [
+          "acp",
+          "agent-client-protocol",
+          "ai-agent",
+          "ai-team",
+          "antigravity",
+          "browser-automation",
+          "claude-code",
+          "codex"
+        ],
+        "created_at": "2026-11-21T06:54:24Z",
+        "score": 11.96,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "ShawTim/gemini-app2api",
+        "title": "ShawTim/gemini-app2api",
+        "url": "https://github.com/ShawTim/gemini-app2api",
+        "description": "Zero-dependency native Gemini App HTTP/2 gateway, Antigravity plugin, MCP server, CLI & coding-agent extensions (Pi, OpenClaw, OpenCode) — Gemini 4 Neon/Carbon/Hydrogen, native Search, Nano Banana images, Lyria music, Veo video/GIF & multimodal PDF/media.",
+        "stars": 493,
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "claude-code",
+          "codex",
+          "dsh",
+          "gemini",
+          "gemini-carbon",
+          "gemini-hydrogen",
+          "gemini-neon"
+        ],
+        "created_at": "2026-11-12T08:41:18Z",
+        "score": 11.95,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "huizhi-ai/AI-IAM",
+        "title": "huizhi-ai/AI-IAM",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+        "stars": 213,
+        "language": "Java",
+        "topics": [
+          "ai-agent",
+          "apisix",
+          "iam",
+          "litellm",
+          "mcp",
+          "oauth2",
+          "oidc",
+          "rbac"
+        ],
+        "created_at": "2026-12-16T08:59:17Z",
+        "score": 9.74,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "melih-unsal/nightskill",
+        "title": "melih-unsal/nightskill",
+        "url": "https://github.com/melih-unsal/nightskill",
+        "description": "Open-source agent that learns any desktop or web app overnight. It explores the app through accessibility APIs with a vision fallback, then writes SKILL.md files and MCP servers your agents can use.",
+        "stars": 19,
+        "language": "Python",
+        "topics": [
+          "accessibility",
+          "ai-agents",
+          "automation",
+          "claude",
+          "computer-use",
+          "langgraph",
+          "llm",
+          "mcp"
+        ],
+        "created_at": "2026-12-10T21:18:06Z",
+        "score": 8.32,
         "signals": [
           "new",
           "keyword:agent",
           "keyword:llm",
-          "keyword:orchestration"
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "tonyzedginidze/svgdiagram",
+        "title": "tonyzedginidze/svgdiagram",
+        "url": "https://github.com/tonyzedginidze/svgdiagram",
+        "description": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
+        "stars": 30,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "antigravity",
+          "architecture-diagrams",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "diagram-as-code",
+          "diagrams"
+        ],
+        "created_at": "2026-12-14T22:35:15Z",
+        "score": 7.95,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
         ]
       },
       {
@@ -323,7 +482,7 @@
         "title": "zackruce/fxckmcp",
         "url": "https://github.com/zackruce/fxckmcp",
         "description": "Rust-accelerated, zero-npm-dependency local PC MCP server for Claude Web, ChatGPT, Gemini Web & local AI clients — 36 tools, native images/PDF/DOCX/XLSX, interactive REPL, dark-mode dashboard & 24x7 headless auto-start.",
-        "stars": 38,
+        "stars": 52,
         "language": "JavaScript",
         "topics": [
           "ai-agent",
@@ -336,11 +495,84 @@
           "gemini"
         ],
         "created_at": "2026-12-13T17:46:23Z",
-        "score": 7.29,
+        "score": 7.73,
         "signals": [
           "new",
           "keyword:agent",
           "keyword:mcp"
+        ]
+      },
+      {
+        "id": "LambdaTest/embody",
+        "title": "LambdaTest/embody",
+        "url": "https://github.com/LambdaTest/embody",
+        "description": "TestMu Embody: give your AI agent its own machine. Real iPhones and Android phones, Android emulators, Macs with the iOS Simulator, Linux desktops and cloud browsers (Chrome over CDP), through one hosted MCP server. Docs, agent skills and the issue tracker.",
+        "stars": 39,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "android",
+          "android-emulator",
+          "browser-automation",
+          "claude-code",
+          "codex",
+          "cursor"
+        ],
+        "created_at": "2026-12-14T10:20:03Z",
+        "score": 7.32,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Renakoni/Lowerleaf",
+        "title": "Renakoni/Lowerleaf",
+        "url": "https://github.com/Renakoni/Lowerleaf",
+        "description": "Fast, local-first Rust LaTeX desktop editor: zero-divergence early previews for stock pdfLaTeX/XeLaTeX/LuaLaTeX, in-place proof editing, paragraph review & AI-agent co-editing | 轻量本地 Rust LaTeX 编辑器：三大原生引擎零误差提前预览、排版页原位编辑、段落审阅，无缝协作本地 AI Agent",
+        "stars": 70,
+        "language": "Rust",
+        "topics": [
+          "academic-writing",
+          "desktop-app",
+          "egui",
+          "latex",
+          "lualatex",
+          "pdflatex",
+          "realtime-preview",
+          "rust"
+        ],
+        "created_at": "2026-12-10T05:08:19Z",
+        "score": 7.15,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "justrach/firelang",
+        "title": "justrach/firelang",
+        "url": "https://github.com/justrach/firelang",
+        "description": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other’s optimizations.",
+        "stars": 59,
+        "language": "Shell",
+        "topics": [
+          "ai-agents",
+          "coding-agent",
+          "compiler",
+          "design-by-contract",
+          "evolutionary-computation",
+          "firelang",
+          "formal-verification",
+          "hill-climbing"
+        ],
+        "created_at": "2026-12-15T03:51:01Z",
+        "score": 6.91,
+        "signals": [
+          "new",
+          "keyword:agent"
         ]
       },
       {
@@ -362,36 +594,13 @@
         "title": "gongnyang/awesome-ai-infographics",
         "url": "https://github.com/gongnyang/awesome-ai-infographics",
         "description": "AI 에이전트가 덱·대시보드를 만들 때 가져다 쓰는 시각화 조각 모음 · Visualization pieces for AI agents building decks and dashboards",
-        "stars": 82,
+        "stars": 92,
         "language": "HTML",
         "topics": [],
         "created_at": "2026-12-15T06:57:40Z",
-        "score": 6.38,
+        "score": 6.54,
         "signals": [
           "new"
-        ]
-      },
-      {
-        "id": "abbayankale-blip/coregold-usdt-vcc-reonic-series-b-climate-tech-ai-agents-field-ops-billing-guide",
-        "title": "abbayankale-blip/coregold-usdt-vcc-reonic-series-b-climate-tech-ai-agents-field-ops-billing-guide",
-        "url": "https://github.com/abbayankale-blip/coregold-usdt-vcc-reonic-series-b-climate-tech-ai-agents-field-ops-billing-guide",
-        "description": "Climate-tech startup Reonic raised a Series B round to scale AI agents that automate solar and energy installer workflows—see how vertical SaaS builders and field-service operators isolate cloud, mapping, and software budgets with CoreGold.",
-        "stars": 38,
-        "language": null,
-        "topics": [
-          "agent",
-          "agent-skills",
-          "coregold",
-          "saas",
-          "usdt",
-          "usdt-checkout",
-          "vcc"
-        ],
-        "created_at": "2026-12-11T11:15:51Z",
-        "score": 6.29,
-        "signals": [
-          "new",
-          "keyword:agent"
         ]
       },
       {
@@ -399,13 +608,76 @@
         "title": "berlified/video-skills",
         "url": "https://github.com/berlified/video-skills",
         "description": "A collection of three production-ready Claude Skills for creating vertical (9:16) explainer videos in distinct visual styles. Each skill captures the visual grammar, editing rhythm, and production-ready output format that make each style distinctive.",
-        "stars": 38,
+        "stars": 39,
         "language": "Python",
         "topics": [],
         "created_at": "2026-12-10T07:10:02Z",
-        "score": 6.29,
+        "score": 6.32,
         "signals": [
           "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "witnesstodark/broken-sky",
+        "title": "witnesstodark/broken-sky",
+        "url": "https://github.com/witnesstodark/broken-sky",
+        "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+        "stars": 78,
+        "language": "C++",
+        "topics": [
+          "ai-agents",
+          "claude",
+          "game-development",
+          "mmorpg",
+          "multiplayer",
+          "open-source-game",
+          "unreal-engine",
+          "unreal-engine-5"
+        ],
+        "created_at": "2026-12-16T10:57:10Z",
+        "score": 6.3,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "asugan/aseprite-mcp-rust",
+        "title": "asugan/aseprite-mcp-rust",
+        "url": "https://github.com/asugan/aseprite-mcp-rust",
+        "description": "MCP server that lets AI agents draw, animate and export pixel art with Aseprite: 144 tools in a single Rust executable.",
+        "stars": 37,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "animation",
+          "aseprite",
+          "gamedev",
+          "lua",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol"
+        ],
+        "created_at": "2026-12-14T15:03:45Z",
+        "score": 6.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kenichiota0711/plain-sheet",
+        "title": "kenichiota0711/plain-sheet",
+        "url": "https://github.com/kenichiota0711/plain-sheet",
+        "description": "A Claude skill that turns a project or workflow into a one-page HTML sheet — diagrams, tables and charts in a quiet, paper-like style. / プロジェクトを1枚の HTML シートにまとめる Claude の skill",
+        "stars": 18,
+        "language": "HTML",
+        "topics": [],
+        "created_at": "2026-12-13T22:38:14Z",
+        "score": 6.25,
+        "signals": [
+          "new",
+          "keyword:workflow",
           "keyword:skill"
         ]
       },
@@ -429,7 +701,7 @@
         "title": "ScottDuncanAI/AI-PID-Generator",
         "url": "https://github.com/ScottDuncanAI/AI-PID-Generator",
         "description": "A Claude skill that turns a plain-English process description or a PFD into a checked, multi-sheet P&ID set, with the reason behind every judgment call written down.",
-        "stars": 19,
+        "stars": 24,
         "language": "Python",
         "topics": [
           "chemical-engineering",
@@ -439,7 +711,7 @@
           "process-engineering"
         ],
         "created_at": "2026-12-10T18:41:40Z",
-        "score": 5.32,
+        "score": 5.64,
         "signals": [
           "new",
           "keyword:skill"
@@ -450,38 +722,14 @@
         "title": "ranahaani/dream-house",
         "url": "https://github.com/ranahaani/dream-house",
         "description": "Claude skill: turn a house sketch or a room list into a fully furnished 3D home in Blender",
-        "stars": 17,
+        "stars": 19,
         "language": "Python",
         "topics": [],
         "created_at": "2026-12-10T12:55:10Z",
-        "score": 5.17,
+        "score": 5.32,
         "signals": [
           "new",
           "keyword:skill"
-        ]
-      },
-      {
-        "id": "asugan/aseprite-mcp-rust",
-        "title": "asugan/aseprite-mcp-rust",
-        "url": "https://github.com/asugan/aseprite-mcp-rust",
-        "description": "MCP server that lets AI agents draw, animate and export pixel art with Aseprite: 144 tools in a single Rust executable.",
-        "stars": 16,
-        "language": "Rust",
-        "topics": [
-          "ai-agents",
-          "animation",
-          "aseprite",
-          "gamedev",
-          "lua",
-          "mcp",
-          "mcp-server",
-          "model-context-protocol"
-        ],
-        "created_at": "2026-12-14T15:03:45Z",
-        "score": 5.09,
-        "signals": [
-          "new",
-          "keyword:mcp"
         ]
       },
       {
@@ -489,7 +737,7 @@
         "title": "NHTanvir/mcp-security-scan",
         "url": "https://github.com/NHTanvir/mcp-security-scan",
         "description": "mcp-security-scan is a Python CLI that finds prompt injection, broad permissions and hardcoded secrets in MCP server configs and tools.",
-        "stars": 15,
+        "stars": 16,
         "language": "Python",
         "topics": [
           "ai-agents",
@@ -502,7 +750,7 @@
           "security-scanner"
         ],
         "created_at": "2026-12-13T02:04:43Z",
-        "score": 5.0,
+        "score": 5.09,
         "signals": [
           "new",
           "keyword:mcp"
@@ -513,7 +761,7 @@
         "title": "thrugz/dk-mcp",
         "url": "https://github.com/thrugz/dk-mcp",
         "description": "One MCP server for everyday life in Denmark (23 modules): DBA, Boligsiden, Motorregister, Tilbudsaviser, Retsinformation, Bank, Aula, Holdsport, Nemlig, Elpriser, CVR, DMI & more",
-        "stars": 15,
+        "stars": 16,
         "language": "TypeScript",
         "topics": [
           "ai-agents",
@@ -526,7 +774,7 @@
           "denmark"
         ],
         "created_at": "2026-12-11T20:59:05Z",
-        "score": 5.0,
+        "score": 5.09,
         "signals": [
           "new",
           "keyword:mcp"
