@@ -1,0 +1,881 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:26:22+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/human-oversight-of-ai-research",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "source": "openai",
+        "published": "2026-12-18T11:30:00+00:00",
+        "snippet": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "source": "openai",
+        "published": "2026-12-18T00:00:00+00:00",
+        "snippet": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/business/customer-stories/qodo",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "source": "openai",
+        "published": "2026-12-18T00:00:00+00:00",
+        "snippet": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/faster-inference-with-etched",
+        "title": "From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "source": "openai",
+        "published": "2026-12-18T00:00:00+00:00",
+        "snippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "source": "google-ai",
+        "published": "2026-12-18T16:00:00+00:00",
+        "snippet": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "source": "anthropic",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      }
+    ],
+    "github": [
+      {
+        "id": "Bndrwe/bob",
+        "title": "Bndrwe/bob",
+        "url": "https://github.com/Bndrwe/bob",
+        "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+        "stars": 764,
+        "language": "Python",
+        "topics": [
+          "3d",
+          "agents",
+          "ai-agents",
+          "cad",
+          "llm-tools",
+          "mcp",
+          "path-tracing",
+          "rattle"
+        ],
+        "created_at": "2026-12-18T20:56:48Z",
+        "score": 11.58,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "igorsyrbu/openboard",
+        "title": "igorsyrbu/openboard",
+        "url": "https://github.com/igorsyrbu/openboard",
+        "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
+        "stars": 703,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-04T00:10:37Z",
+        "score": 10.46,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "hridaya423/kelvin",
+        "title": "hridaya423/kelvin",
+        "url": "https://github.com/hridaya423/kelvin",
+        "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+        "stars": 488,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "autorouter",
+          "claude-code",
+          "eda",
+          "electronics",
+          "kicad",
+          "mcp",
+          "mcp-server"
+        ],
+        "created_at": "2026-12-03T19:02:01Z",
+        "score": 9.93,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Newzil-git/3DWorldBuilding.skill",
+        "title": "Newzil-git/3DWorldBuilding.skill",
+        "url": "https://github.com/Newzil-git/3DWorldBuilding.skill",
+        "description": "Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.",
+        "stars": 72,
+        "language": "Python",
+        "topics": [
+          "3d-worldbuilding",
+          "agent-skills",
+          "ai-agent",
+          "blender",
+          "blender-mcp"
+        ],
+        "created_at": "2026-12-18T05:05:48Z",
+        "score": 9.19,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "DsokeyyV/web-vuln-skills",
+        "title": "DsokeyyV/web-vuln-skills",
+        "url": "https://github.com/DsokeyyV/web-vuln-skills",
+        "description": "Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.",
+        "stars": 67,
+        "language": "Shell",
+        "topics": [
+          "ai-agent",
+          "appsec",
+          "bug-bounty",
+          "claude-skills",
+          "ctf",
+          "ethical-hacking",
+          "opencode-skills",
+          "owasp"
+        ],
+        "created_at": "2026-12-17T12:00:00Z",
+        "score": 8.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "maravillalabs/mazat",
+        "title": "maravillalabs/mazat",
+        "url": "https://github.com/maravillalabs/mazat",
+        "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
+        "stars": 66,
+        "language": "JavaScript",
+        "topics": [
+          "anime",
+          "avatar",
+          "character-editor",
+          "game-development",
+          "mcp",
+          "mtoon",
+          "threejs",
+          "vrm"
+        ],
+        "created_at": "2026-12-17T19:47:13Z",
+        "score": 8.07,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "hekaixin66-sketch/muse-studio",
+        "title": "hekaixin66-sketch/muse-studio",
+        "url": "https://github.com/hekaixin66-sketch/muse-studio",
+        "description": "Local lightweight control plane, 60fps monochrome ACG office dashboard, AI orchestrator & MCP server for managing 50+ Meta Muse (muse.ai) personal AI agents.",
+        "stars": 21,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "linux-do",
+          "mcp-server",
+          "meta-muse",
+          "muse-ai",
+          "react",
+          "sqlite"
+        ],
+        "created_at": "2026-12-18T05:33:07Z",
+        "score": 7.46,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:orchestration"
+        ]
+      },
+      {
+        "id": "Cyclade-ai/cyclade",
+        "title": "Cyclade-ai/cyclade",
+        "url": "https://github.com/Cyclade-ai/cyclade",
+        "description": "Open-source local AI browser engine & MCP server — 28.5M CPU ONNX model (0 cloud screenshots), pixel anti-prompt-injection, Commit Gate & 0-token .webmcp replay",
+        "stars": 20,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "ai-security",
+          "browser-agent",
+          "browser-automation",
+          "cdp",
+          "computer-use",
+          "gui-agent",
+          "headless-chrome"
+        ],
+        "created_at": "2026-12-13T12:12:29Z",
+        "score": 7.39,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+        "title": "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+        "url": "https://github.com/jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide",
+        "description": "在 Meta 准备限制 WhatsApp 第三方通用 AI 机器人接入前夕，热门 AI 智能体 Instinct 率先推出独立手机 App——深度拆解 AI 独立开发者与出海客服自动化团队在搭建独立应用与多渠道接口时，怎么用 CoreGold 虚拟卡 管好全栈账号",
+        "stars": 57,
+        "language": null,
+        "topics": [
+          "ai",
+          "coregold",
+          "meat",
+          "vcc",
+          "whatsapp",
+          "whatsapp-api"
+        ],
+        "created_at": "2026-12-14T08:30:27Z",
+        "score": 6.86,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "WinkLore/ricksclips-style-shorts",
+        "title": "WinkLore/ricksclips-style-shorts",
+        "url": "https://github.com/WinkLore/ricksclips-style-shorts",
+        "description": "Free Claude skill: make Ricks Clips style animated shorts with Claude Code (workflow, prompts, measured numbers, quality gate, starter project, 3 checks)",
+        "stars": 27,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-18T16:26:15Z",
+        "score": 6.81,
+        "signals": [
+          "new",
+          "keyword:workflow",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "taijora/bazi-mcp",
+        "title": "taijora/bazi-mcp",
+        "url": "https://github.com/taijora/bazi-mcp",
+        "description": "Precision BaZi (Four Pillars of Destiny) MCP Server with True Solar Time & 24 Solar Terms calculation for Claude, Cursor, and AI agents.",
+        "stars": 32,
+        "language": "TypeScript",
+        "topics": [
+          "bazi",
+          "chinese-astrology",
+          "four-pillars",
+          "mcp",
+          "mcp-server",
+          "true-solar-time",
+          "typescript"
+        ],
+        "created_at": "2026-12-18T17:42:34Z",
+        "score": 6.04,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "axelandreyrv-dotcom/finanzas",
+        "title": "axelandreyrv-dotcom/finanzas",
+        "url": "https://github.com/axelandreyrv-dotcom/finanzas",
+        "description": "Personal budget, expenses, credit cards, debts, savings goals, and MCP server on Cloudflare Workers + D1",
+        "stars": 20,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-16T02:13:03Z",
+        "score": 5.39,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "MappexAI/mcp",
+        "title": "MappexAI/mcp",
+        "url": "https://github.com/MappexAI/mcp",
+        "description": "Hosted MCP server for Mappex — game design & Steam research toolchain for Claude, Codex, and Cursor",
+        "stars": 18,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-19T10:02:08Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.29393v1",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "url": "https://arxiv.org/abs/2612.29393v1",
+        "authors": [
+          "Boyang Deng",
+          "Carl Vondrick",
+          "Raja Giryes",
+          "Santhosh Kumar Ramakrishnan",
+          "Kevin Chen",
+          "Gordon Wetzstein"
+        ],
+        "snippet": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privilege",
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2026-12-17T18:51:00+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.29390v1",
+        "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+        "url": "https://arxiv.org/abs/2612.29390v1",
+        "authors": [
+          "Akshat Valse",
+          "Mahdi Samani",
+          "Ali Jannesari"
+        ],
+        "snippet": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 ini",
+        "categories": [
+          "cs.LG",
+          "cs.DC",
+          "cs.PF"
+        ],
+        "published": "2026-12-17T18:50:32+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.29384v1",
+        "title": "Self-Induced Livelock in LLM Agent Harnesses",
+        "url": "https://arxiv.org/abs/2612.29384v1",
+        "authors": [
+          "Xin Xu",
+          "Yuxiang Liu",
+          "Yang Liu",
+          "Jiayu Lu"
+        ],
+        "snippet": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files ",
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "published": "2026-12-17T18:49:50+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.29367v1",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "url": "https://arxiv.org/abs/2612.29367v1",
+        "authors": [
+          "Shuhong Zheng",
+          "Sushant Veer",
+          "Thomas Tian",
+          "Han Qi",
+          "Yulong Cao",
+          "Chaowei Xiao"
+        ],
+        "snippet": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld,",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:44:06+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.29341v1",
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "url": "https://arxiv.org/abs/2612.29341v1",
+        "authors": [
+          "Adam Karvonen",
+          "Johannes Treutlein",
+          "Jan Betley",
+          "Jorio Cocola",
+          "Owain Evans"
+        ],
+        "snippet": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-17T18:34:13+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.29323v1",
+        "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+        "url": "https://arxiv.org/abs/2612.29323v1",
+        "authors": [
+          "Guanzheng Wei",
+          "Ziyi Zhao"
+        ],
+        "snippet": "How often does a frozen speech recognizer reproduce an emerging name, and when does an external vocabulary update help? We evaluate eight frozen ASR models across five architectures and four eras (2023-2026)--Whisper-large-v3, SeACo-Paraformer, SenseVoiceSmall, Whisper-v3-turbo, GLM-ASR-Nano-2512, FireRedASR2-AED, and Qwen3-ASR-0.6B/1.7B--on 119 dated review clips (Horizon 49), a 159-clip breadth ",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-17T18:24:14+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:retrieval",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.29308v1",
+        "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+        "url": "https://arxiv.org/abs/2612.29308v1",
+        "authors": [
+          "Xavier A Velez",
+          "Audrey Weigle",
+          "Qichen Li",
+          "Zuzana Koscova",
+          "Haoqi Sun",
+          "Shenghan Wen"
+        ],
+        "snippet": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evalu",
+        "categories": [
+          "q-bio.QM",
+          "cs.LG",
+          "eess.SP"
+        ],
+        "published": "2026-12-17T18:15:51+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:large language model",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.29306v1",
+        "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+        "url": "https://arxiv.org/abs/2612.29306v1",
+        "authors": [
+          "Alan Zhu",
+          "Joseph E. Gonzalez"
+        ],
+        "snippet": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different prefer",
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-17T18:15:06+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.29218v1",
+        "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+        "url": "https://arxiv.org/abs/2612.29218v1",
+        "authors": [
+          "Johan Fredin Haslum",
+          "Alán F. Muñoz",
+          "Cihan Ruan",
+          "Anne E. Carpenter",
+          "Shantanu Singh",
+          "Runxi Shen"
+        ],
+        "snippet": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants, with replicates that separate biological signal from technical variation. We introduce MisLocus, a si",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG",
+          "q-bio.QM",
+          "q-bio.SC"
+        ],
+        "published": "2026-12-17T17:33:38+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.29450v1",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "url": "https://arxiv.org/abs/2612.29450v1",
+        "authors": [
+          "Konstantinos Kalyfommatos",
+          "Andrianos Michail",
+          "Marius Huber",
+          "Bill Psomas",
+          "Simon Clematide",
+          "Juri Opitz"
+        ],
+        "snippet": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding bac",
+        "categories": [
+          "cs.CL",
+          "cs.IR"
+        ],
+        "published": "2026-12-17T18:59:59+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.29447v1",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "url": "https://arxiv.org/abs/2612.29447v1",
+        "authors": [
+          "Shravan Venkatraman",
+          "Abdelrahman Shaker",
+          "Rao Muhammad Anwer",
+          "Salman Khan",
+          "Fahad Khan"
+        ],
+        "snippet": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:59:58+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.29416v1",
+        "title": "Executable annotations of SAE features",
+        "url": "https://arxiv.org/abs/2612.29416v1",
+        "authors": [
+          "Aditya N. Singh"
+        ],
+        "snippet": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent ",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-17T18:56:59+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "2612.29410v1",
+        "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+        "url": "https://arxiv.org/abs/2612.29410v1",
+        "authors": [
+          "Arnav Mantro",
+          "Leslie Barrett"
+        ],
+        "snippet": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA ",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-17T18:55:38+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "2612.29403v1",
+        "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+        "url": "https://arxiv.org/abs/2612.29403v1",
+        "authors": [
+          "Subrata Ashe",
+          "Thomas Rochman",
+          "Naren Nallapareddy",
+          "Adhithya Ravichandran"
+        ],
+        "snippet": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came ",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:53:52+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.29399v1",
+        "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+        "url": "https://arxiv.org/abs/2612.29399v1",
+        "authors": [
+          "Soroosh Tayebi Arasteh",
+          "Andreas Maier",
+          "Daniel Truhn"
+        ],
+        "snippet": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce C",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:52:22+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.29398v1",
+        "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+        "url": "https://arxiv.org/abs/2612.29398v1",
+        "authors": [
+          "Matthew Gombolay"
+        ],
+        "snippet": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can m",
+        "categories": [
+          "cs.AI",
+          "cs.HC",
+          "cs.LG",
+          "cs.MA"
+        ],
+        "published": "2026-12-17T18:52:19+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.29397v1",
+        "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+        "url": "https://arxiv.org/abs/2612.29397v1",
+        "authors": [
+          "Fanzhe Yan",
+          "An Wang",
+          "Hankun Dai",
+          "Ming Hu",
+          "Jiaqi Yu",
+          "Xuanyu Zheng"
+        ],
+        "snippet": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existi",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ],
+        "published": "2026-12-17T18:52:00+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.29391v1",
+        "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "url": "https://arxiv.org/abs/2612.29391v1",
+        "authors": [
+          "Sai T. Reddy",
+          "Evangelos Stamkopoulos",
+          "Théo Schifferli",
+          "Thomas Bikias"
+        ],
+        "snippet": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the ",
+        "categories": [
+          "cs.AI",
+          "q-bio.BM"
+        ],
+        "published": "2026-12-17T18:50:48+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "2612.29373v1",
+        "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+        "url": "https://arxiv.org/abs/2612.29373v1",
+        "authors": [
+          "Xiyuan Wei",
+          "Siqi Guo",
+          "Fahim Ahmed Zaman",
+          "Yuyi Chen",
+          "Xiaodong Wu",
+          "Kan Liu"
+        ],
+        "snippet": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spati",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:47:23+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.29372v1",
+        "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+        "url": "https://arxiv.org/abs/2612.29372v1",
+        "authors": [
+          "Jun Yang"
+        ],
+        "snippet": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Blac",
+        "categories": [
+          "cs.CL",
+          "cs.CR",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:47:03+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.29360v1",
+        "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+        "url": "https://arxiv.org/abs/2612.29360v1",
+        "authors": [
+          "Geewook Kim",
+          "Sangdoo Yun"
+        ],
+        "snippet": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 mi",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "published": "2026-12-17T18:41:32+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.29329v1",
+        "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+        "url": "https://arxiv.org/abs/2612.29329v1",
+        "authors": [
+          "Danica Dillion",
+          "Beth Anne Helgason",
+          "Baihui Wang",
+          "Kurt Gray",
+          "Mirta Galesic"
+        ],
+        "snippet": "Do chatbots predict their users' moral beliefs more accurately when users confide in them more or feel better understood? We surveyed 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States. Across the six samples, 39% to 79% had sought personal advice from a chatbot, and 25% to 56% had told their chatbot something personal they had never told another person. The more",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-17T18:27:59+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.29305v1",
+        "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+        "url": "https://arxiv.org/abs/2612.29305v1",
+        "authors": [
+          "Hao Shi",
+          "Yongxin Guo",
+          "Xingyuan Bu",
+          "Shilong Li",
+          "Hao Zhou",
+          "Kai Fan"
+        ],
+        "snippet": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBran",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-17T18:15:03+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.29291v1",
+        "title": "Coordinating AI Agent Emergency Shutdowns",
+        "url": "https://arxiv.org/abs/2612.29291v1",
+        "authors": [
+          "Leon Staufer",
+          "Sam Boger",
+          "Oskar Galeev",
+          "Mick Yang",
+          "Stephen Casper",
+          "Ze Shen Chin"
+        ],
+        "snippet": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. However, the kill switc",
+        "categories": [
+          "cs.CY",
+          "cs.AI"
+        ],
+        "published": "2026-12-17T18:07:46+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:agent"
+        ]
+      }
+    ]
+  }
+}
