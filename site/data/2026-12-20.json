@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T17:35:33+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "modelflare-ai/AnyModelBot",
+        "title": "modelflare-ai/AnyModelBot",
+        "url": "https://github.com/modelflare-ai/AnyModelBot",
+        "description": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
+        "stars": 5406,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "alternative",
+          "api",
+          "api-relay",
+          "assistant",
+          "chatbot",
+          "claude",
+          "computer-use"
+        ],
+        "created_at": "2026-10-27T08:51:18Z",
+        "score": 15.4,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:assistant"
+        ]
+      },
+      {
+        "id": "chen9965/shift",
+        "title": "chen9965/shift",
+        "url": "https://github.com/chen9965/shift",
+        "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+        "stars": 1319,
+        "language": "JavaScript",
+        "topics": [
+          "agent-harness",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "coding-agent",
+          "deepseek",
+          "developer-tools",
+          "git-worktree"
+        ],
+        "created_at": "2026-11-30T17:27:36Z",
+        "score": 12.37,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "vreauestimare/vreauestimare-mcp",
+        "title": "vreauestimare/vreauestimare-mcp",
+        "url": "https://github.com/vreauestimare/vreauestimare-mcp",
+        "description": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and claim it, or sign up a new business, for a person at that business.",
+        "stars": 72,
+        "language": "TypeScript",
+        "topics": [
+          "cloudflare-workers",
+          "gemini-cli-extension",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "remote-mcp-server",
+          "romania"
+        ],
+        "created_at": "2026-12-19T18:06:15Z",
+        "score": 8.19,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:assistant"
+        ]
+      },
+      {
+        "id": "bizbox-asia/box-adb",
+        "title": "bizbox-asia/box-adb",
+        "url": "https://github.com/bizbox-asia/box-adb",
+        "description": "ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+        "stars": 75,
+        "language": null,
+        "topics": [
+          "adb",
+          "android",
+          "automation",
+          "bizbox",
+          "devtools",
+          "mcp",
+          "rust"
+        ],
+        "created_at": "2026-12-20T03:15:28Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "IanCadle/Gelatin",
+        "title": "IanCadle/Gelatin",
+        "url": "https://github.com/IanCadle/Gelatin",
+        "description": "Zero-dependency WebGPU, WebGL 2, Software & WASM 3D engine for developers and AI agents.",
+        "stars": 71,
+        "language": "JavaScript",
+        "topics": [
+          "3d-engine",
+          "gltf",
+          "mcp",
+          "meshlets",
+          "procedural-generation",
+          "typescript",
+          "wasm",
+          "webgl2"
+        ],
+        "created_at": "2026-12-13T01:49:35Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "saddamalsalfi/document-software-release",
+        "title": "saddamalsalfi/document-software-release",
+        "url": "https://github.com/saddamalsalfi/document-software-release",
+        "description": "Agent skill for writing and auditing READMEs, deployment guides, changelogs, and upgrade notes in English or Arabic using repository evidence. Includes an optional MCP server.",
+        "stars": 17,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "changelog",
+          "claude-code",
+          "codex",
+          "mcp-server",
+          "readme",
+          "release-notes",
+          "software-documentation"
+        ],
+        "created_at": "2026-12-15T00:06:15Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "dev-district/awesome-roblox-skills",
+        "title": "dev-district/awesome-roblox-skills",
+        "url": "https://github.com/dev-district/awesome-roblox-skills",
+        "description": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
+        "stars": 60,
+        "language": null,
+        "topics": [
+          "agent-skills",
+          "awesome-list",
+          "claude-code",
+          "luau",
+          "roblox",
+          "roblox-studio"
+        ],
+        "created_at": "2026-12-17T03:10:45Z",
+        "score": 6.93,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "layer8labs8/beebit",
+        "title": "layer8labs8/beebit",
+        "url": "https://github.com/layer8labs8/beebit",
+        "description": "~1.8 MB single-file pure-Rust GGUF LLM engine (0 external crates) — Desktop App, TUI, OpenAI/Ollama API, MCP server, C DLL & BitNet 1.58-bit",
+        "stars": 24,
+        "language": "Rust",
+        "topics": [
+          "avx2",
+          "bitnet",
+          "gguf",
+          "gguf-models",
+          "gguf-quantization",
+          "inference",
+          "llm",
+          "mcp"
+        ],
+        "created_at": "2026-12-16T00:10:05Z",
+        "score": 6.64,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "usmanmahfooz/claude-3d-animator",
+        "title": "usmanmahfooz/claude-3d-animator",
+        "url": "https://github.com/usmanmahfooz/claude-3d-animator",
+        "description": "Claude skill for AI 3D animation: Claude writes, renders and scores 3D videos in plain C++. No Blender. 30 styles incl. cel shading, claymation, pixel art, low-poly. Shorts, Reels, music in code.",
+        "stars": 15,
+        "language": "C++",
+        "topics": [
+          "3d-animation",
+          "3d-rendering",
+          "agent-skills",
+          "ai-animation",
+          "ai-video",
+          "anthropic",
+          "blender-alternative",
+          "claude"
+        ],
+        "created_at": "2026-12-16T14:03:38Z",
+        "score": 6.0,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "axelandreyrv-dotcom/Finanzas-Dashboard-Web",
+        "title": "axelandreyrv-dotcom/Finanzas-Dashboard-Web",
+        "url": "https://github.com/axelandreyrv-dotcom/Finanzas-Dashboard-Web",
+        "description": "Personal budget, expenses, credit cards, debts, savings goals, and MCP server on Cloudflare Workers + D1",
+        "stars": 29,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-16T02:13:03Z",
+        "score": 5.91,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "PyModel/agy-fast-rs",
+        "title": "PyModel/agy-fast-rs",
+        "url": "https://github.com/PyModel/agy-fast-rs",
+        "description": "Pure-Rust MCP server, CLI accelerator, and Antigravity plugin for Google Antigravity (App, IDE, agy CLI) & Gemini 4 Neon/Carbon — zero Node.js, zero OpenSSL, zero unsafe.",
+        "stars": 29,
+        "language": "Rust",
+        "topics": [
+          "agy",
+          "agy-cli",
+          "antigravity",
+          "antigravity-plugin",
+          "cli",
+          "developer-tools",
+          "gemini",
+          "gemini-4-carbon"
+        ],
+        "created_at": "2026-12-18T15:52:42Z",
+        "score": 5.91,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "bl4ckr0ss3/emu-mcp",
+        "title": "bl4ckr0ss3/emu-mcp",
+        "url": "https://github.com/bl4ckr0ss3/emu-mcp",
+        "description": "Dynamic CPU emulation & tracing MCP server (Unicorn + Capstone + LIEF + IDA Pro bridge) for malware unpacking and reverse engineering",
+        "stars": 27,
+        "language": "Python",
+        "topics": [
+          "capstone",
+          "emulation",
+          "ida-pro",
+          "lief",
+          "malware-analysis",
+          "mcp",
+          "reverse-engineering",
+          "unicorn-engine"
+        ],
+        "created_at": "2026-12-19T03:51:45Z",
+        "score": 5.81,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "DollarAkshay/Windows-Skydive",
+        "title": "DollarAkshay/Windows-Skydive",
+        "url": "https://github.com/DollarAkshay/Windows-Skydive",
+        "description": "A lightweight Windows MCP server built on Windows HCU, that lets AI agents control desktop apps through accessibility controls, screenshots, mouse, and keyboard over Tailscale. Built with Rust and Tauri.",
+        "stars": 20,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-16T12:21:41Z",
+        "score": 5.39,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
