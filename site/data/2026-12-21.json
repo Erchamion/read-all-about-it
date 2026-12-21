@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:25:19+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/voyager",
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "source": "openai",
+        "published": "2026-12-21T14:00:00+00:00",
+        "snippet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/gpt-ada-physics",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "openai",
+        "published": "2026-12-21T06:00:00+00:00",
+        "snippet": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/next-generation-game-development",
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "source": "openai",
+        "published": "2026-12-21T05:44:00+00:00",
+        "snippet": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "source": "openai",
+        "published": "2026-12-21T00:00:00+00:00",
+        "snippet": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "source": "google-ai",
+        "published": "2026-12-21T16:00:00+00:00",
+        "snippet": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "huggingface",
+        "published": "2026-12-21T18:12:39+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "huggingface",
+        "published": "2026-12-21T17:08:49+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://www.anthropic.com/news/updating-claudes-constitution",
+        "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+        "source": "anthropic",
+        "published": null,
+        "snippet": "",
+        "score": 1.0,
+        "signals": [
+          "scraped"
+        ]
+      }
+    ],
+    "github": [
+      {
+        "id": "yaojingang/AIChat",
+        "title": "yaojingang/AIChat",
+        "url": "https://github.com/yaojingang/AIChat",
+        "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
+        "stars": 201,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "aichat",
+          "customer-service",
+          "faq-portal",
+          "fastapi",
+          "live-chat",
+          "nestjs",
+          "pgvector"
+        ],
+        "created_at": "2026-12-21T00:41:51Z",
+        "score": 9.66,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "Hajimi0721owo/HachiMic",
+        "title": "Hajimi0721owo/HachiMic",
+        "url": "https://github.com/Hajimi0721owo/HachiMic",
+        "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+        "stars": 153,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "local-ai",
+          "mlx",
+          "python",
+          "qwen3-tts",
+          "text-to-speech"
+        ],
+        "created_at": "2026-12-20T13:19:50Z",
+        "score": 8.27,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "Motionsites-AI/walk-in-skill",
+        "title": "Motionsites-AI/walk-in-skill",
+        "url": "https://github.com/Motionsites-AI/walk-in-skill",
+        "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+        "stars": 70,
+        "language": null,
+        "topics": [
+          "3d",
+          "agent-skill",
+          "claude-code",
+          "claude-skill",
+          "html",
+          "interactive",
+          "landing-page",
+          "motionsites"
+        ],
+        "created_at": "2026-12-21T04:40:02Z",
+        "score": 8.15,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "aninstein/openskydive",
+        "title": "aninstein/openskydive",
+        "url": "https://github.com/aninstein/openskydive",
+        "description": "Open-source real-time voice assistant for macOS. Guide and automate desktop tasks with local vision models, and connect Codex, Claude Code and other AI agents via CLI/MCP.",
+        "stars": 63,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-17T12:12:26Z",
+        "score": 8.0,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:assistant"
+        ]
+      },
+      {
+        "id": "nasa8x/voice-studio",
+        "title": "nasa8x/voice-studio",
+        "url": "https://github.com/nasa8x/voice-studio",
+        "description": "The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, design personas from text, dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in",
+        "stars": 71,
+        "language": "Rust",
+        "topics": [
+          "audiobook",
+          "audiobook-generator",
+          "dubbing",
+          "dubbing-voice",
+          "huggingface",
+          "kokoro-tts",
+          "omnivoice",
+          "omnivoice-studio"
+        ],
+        "created_at": "2026-12-14T12:24:31Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "minpeter/iosmux",
+        "title": "minpeter/iosmux",
+        "url": "https://github.com/minpeter/iosmux",
+        "description": "Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.",
+        "stars": 35,
+        "language": "Rust",
+        "topics": [
+          "coding-agent",
+          "ios",
+          "ios-simulator",
+          "linux",
+          "mcp",
+          "mcp-server",
+          "mobile-testing",
+          "rust"
+        ],
+        "created_at": "2026-12-20T15:36:03Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "runelay/awesome-agent-mcp",
+        "title": "runelay/awesome-agent-mcp",
+        "url": "https://github.com/runelay/awesome-agent-mcp",
+        "description": "Curated MCP servers that work across coding agents, with copy-paste configs",
+        "stars": 30,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-14T17:56:36Z",
+        "score": 6.95,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "atharva557/teach-me-everything",
+        "title": "atharva557/teach-me-everything",
+        "url": "https://github.com/atharva557/teach-me-everything",
+        "description": "A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.",
+        "stars": 41,
+        "language": "HTML",
+        "topics": [
+          "claude",
+          "claude-skill",
+          "education",
+          "flashcards",
+          "study"
+        ],
+        "created_at": "2026-12-15T06:22:23Z",
+        "score": 6.39,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "0xweird0/ghosthand",
+        "title": "0xweird0/ghosthand",
+        "url": "https://github.com/0xweird0/ghosthand",
+        "description": "A visible cursor for AI agents: read pages as compact text and click, type, drag and draw with real input. Chrome and Firefox, one MCP server, 100% local.",
+        "stars": 34,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "browser-automation",
+          "browser-extension",
+          "chrome-extension",
+          "claude-code",
+          "firefox",
+          "firefox-automation",
+          "mcp"
+        ],
+        "created_at": "2026-12-18T00:19:11Z",
+        "score": 6.13,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "huybndc/prompting-ui-mcp",
+        "title": "huybndc/prompting-ui-mcp",
+        "url": "https://github.com/huybndc/prompting-ui-mcp",
+        "description": "Two local MCP servers for coding agents to find UI patterns and capture pages at desktop, tablet and phone sizes.",
+        "stars": 24,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-20T01:17:55Z",
+        "score": 5.64,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "GeekLuffy/ZeroDrag",
+        "title": "GeekLuffy/ZeroDrag",
+        "url": "https://github.com/GeekLuffy/ZeroDrag",
+        "description": "Open-source Windows alternative to OpenAI Skydive, written in pure Rust (7.3 MB .exe). Pre-JPEG password redaction, MCP server, BYOK & local models.",
+        "stars": 20,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-18T13:41:12Z",
+        "score": 5.39,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kvkenyon/slack-rex",
+        "title": "kvkenyon/slack-rex",
+        "url": "https://github.com/kvkenyon/slack-rex",
+        "description": "Never open Electron Slack again — single-binary Slack TUI, SQLite FTS5 cache & draft-only MCP server for Ghostty, Kitty, WezTerm, tmux, and Rex",
+        "stars": 19,
+        "language": "Go",
+        "topics": [
+          "ai-agents",
+          "bubbletea",
+          "claude-code",
+          "cli",
+          "ghostty",
+          "go",
+          "golang",
+          "kitty-graphics"
+        ],
+        "created_at": "2026-12-17T22:43:46Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "pedrambuilds/job-search-skill",
+        "title": "pedrambuilds/job-search-skill",
+        "url": "https://github.com/pedrambuilds/job-search-skill",
+        "description": "Fifteen Claude skills that run your job search with you. Nothing is sent until you say yes.",
+        "stars": 17,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-14T22:18:18Z",
+        "score": 5.17,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
