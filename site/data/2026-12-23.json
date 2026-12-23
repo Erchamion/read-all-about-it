@@ -1,0 +1,1478 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:26:22+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://openai.com/index/animating-worlds",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "openai",
+        "published": "2026-12-23T00:00:00+00:00",
+        "snippet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "score": 1.0,
+        "signals": []
+      },
+      {
+        "id": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+        "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "source": "apple-ml",
+        "published": "2026-12-22T00:00:00+00:00",
+        "snippet": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. Howev",
+        "score": 1.0,
+        "signals": []
+      }
+    ],
+    "github": [
+      {
+        "id": "Lanqiao-Luca/ai-java-workflow",
+        "title": "Lanqiao-Luca/ai-java-workflow",
+        "url": "https://github.com/Lanqiao-Luca/ai-java-workflow",
+        "description": "☕ 面向 Java / Spring Boot 业务开发的 AI 研发框架（Java AI Workflow）｜AI for Java / AI for Spring，覆盖需求、实现、测试、审查与交付｜Graph、Loop、Workflow、Agent / Skill 和可运行 Spring Boot 案例",
+        "stars": 721,
+        "language": "Python",
+        "topics": [
+          "ai-coding",
+          "ai-workflow",
+          "coding-agent",
+          "developer-tools",
+          "java",
+          "skills",
+          "spring",
+          "spring-boot"
+        ],
+        "created_at": "2026-11-01T16:23:49Z",
+        "score": 12.5,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:workflow",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "thom-heinrich/piratecontextprotocol",
+        "title": "thom-heinrich/piratecontextprotocol",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+        "stars": 457,
+        "language": "Python",
+        "topics": [
+          "agent-to-agent",
+          "ai-agents",
+          "capability-urls",
+          "hypermedia",
+          "llm",
+          "mcp",
+          "model-context-protocol",
+          "multi-agent"
+        ],
+        "created_at": "2026-12-20T12:23:43Z",
+        "score": 11.84,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "GenesysBrainLLD/brain_core",
+        "title": "GenesysBrainLLD/brain_core",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+        "stars": 71,
+        "language": "TypeScript",
+        "topics": [
+          "agent-memory",
+          "ai-agents",
+          "ai-memory",
+          "data-governance",
+          "data-masking",
+          "data-privacy",
+          "enterprise-ai",
+          "knowledge-graph"
+        ],
+        "created_at": "2026-12-21T16:34:15Z",
+        "score": 10.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "masonzhou848/agno-agents",
+        "title": "masonzhou848/agno-agents",
+        "url": "https://github.com/masonzhou848/agno-agents",
+        "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+        "stars": 47,
+        "language": "Rust",
+        "topics": [
+          "a2a",
+          "agents-sdk",
+          "agno",
+          "agno-agents",
+          "agno-agents-advanced-tutorial",
+          "agno-agents-basics",
+          "agno-agents-initial-setup",
+          "agno-agents-installation-guide"
+        ],
+        "created_at": "2026-12-22T22:44:32Z",
+        "score": 9.58,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow",
+          "keyword:orchestration",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "Mervew2003/langgraph",
+        "title": "Mervew2003/langgraph",
+        "url": "https://github.com/Mervew2003/langgraph",
+        "description": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
+        "stars": 38,
+        "language": "Rust",
+        "topics": [
+          "deepagents",
+          "fastapi",
+          "gemini",
+          "harness",
+          "langchain",
+          "langgraph",
+          "langgraph-alternative",
+          "langgraph-comparison"
+        ],
+        "created_at": "2026-12-22T23:30:57Z",
+        "score": 9.29,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:orchestration",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "valvo2999/claude-jailbreak",
+        "title": "valvo2999/claude-jailbreak",
+        "url": "https://github.com/valvo2999/claude-jailbreak",
+        "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+        "stars": 129,
+        "language": null,
+        "topics": [
+          "adversarial-ai",
+          "ai-education",
+          "ai-jailbreak",
+          "ai-jailbreaks",
+          "ai-red-teaming",
+          "ai-safety",
+          "ai-security",
+          "anthropic"
+        ],
+        "created_at": "2026-12-22T18:53:35Z",
+        "score": 9.02,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "imagine-art/CreativeWorkshop-for-Agents",
+        "title": "imagine-art/CreativeWorkshop-for-Agents",
+        "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+        "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+        "stars": 54,
+        "language": "Python",
+        "topics": [
+          "agent-tools",
+          "audio-processing",
+          "background-removal",
+          "claude-code",
+          "claude-code-skills",
+          "creative-tools",
+          "design-tools",
+          "fonts"
+        ],
+        "created_at": "2026-12-18T07:55:31Z",
+        "score": 8.78,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Jennifersoft1/toolhouse-ai",
+        "title": "Jennifersoft1/toolhouse-ai",
+        "url": "https://github.com/Jennifersoft1/toolhouse-ai",
+        "description": "Toolhouse AI; LLM agent platform for the Windows desktop; tool calling, workflow automation and multi-step task execution. Developers and operations teams.",
+        "stars": 49,
+        "language": "Rust",
+        "topics": [
+          "backend-as-a-service",
+          "composio",
+          "cross-platform",
+          "e2b",
+          "golang-package",
+          "groq-api",
+          "jigsawstack",
+          "jsonschema"
+        ],
+        "created_at": "2026-12-22T23:44:19Z",
+        "score": 8.64,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "repodebughub84/pydantic-ai",
+        "title": "repodebughub84/pydantic-ai",
+        "url": "https://github.com/repodebughub84/pydantic-ai",
+        "description": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
+        "stars": 40,
+        "language": "Rust",
+        "topics": [
+          "agent-framework",
+          "fastapi",
+          "gemini",
+          "harness-engineering",
+          "json-schema",
+          "langchain",
+          "pydantic",
+          "pydantic-ai"
+        ],
+        "created_at": "2026-12-22T23:40:11Z",
+        "score": 8.36,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "brooks-fedor61/letta-memgpt",
+        "title": "brooks-fedor61/letta-memgpt",
+        "url": "https://github.com/brooks-fedor61/letta-memgpt",
+        "description": "Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered memory management, self-editing memory blocks and tool calling, with local deployment on Windows.",
+        "stars": 34,
+        "language": "Rust",
+        "topics": [
+          "beginner-letta-memgpt",
+          "codex",
+          "continual-learning",
+          "fastapi",
+          "langchain",
+          "letta",
+          "letta-alternative",
+          "letta-memgpt"
+        ],
+        "created_at": "2026-12-22T23:22:54Z",
+        "score": 8.13,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "MateuszJuszczyk/t3-openbot",
+        "title": "MateuszJuszczyk/t3-openbot",
+        "url": "https://github.com/MateuszJuszczyk/t3-openbot",
+        "description": "Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions.",
+        "stars": 65,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "custom-frontend",
+          "local-first",
+          "macos",
+          "openbot"
+        ],
+        "created_at": "2026-12-21T20:37:14Z",
+        "score": 8.04,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:orchestration"
+        ]
+      },
+      {
+        "id": "Logic4ppRed/smithery-ai",
+        "title": "Logic4ppRed/smithery-ai",
+        "url": "https://github.com/Logic4ppRed/smithery-ai",
+        "description": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.",
+        "stars": 31,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "api",
+          "audio",
+          "claude-desktop",
+          "claude-integration",
+          "developer-tools",
+          "fastmcp",
+          "llms"
+        ],
+        "created_at": "2026-12-22T23:23:11Z",
+        "score": 8.0,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "naled1d07/metagpt",
+        "title": "naled1d07/metagpt",
+        "url": "https://github.com/naled1d07/metagpt",
+        "description": "MetaGPT builds a multi-agent framework for software development teams, where role-based agents turn a one-line requirement into design docs and code, with a Windows workflow guide included.",
+        "stars": 48,
+        "language": "Rust",
+        "topics": [
+          "a2a-protocol",
+          "agilecoder",
+          "autogen",
+          "coze",
+          "crewai",
+          "dify",
+          "langgraph",
+          "metagpt"
+        ],
+        "created_at": "2026-12-22T23:39:42Z",
+        "score": 7.61,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "jok0navarro9/browser-use",
+        "title": "jok0navarro9/browser-use",
+        "url": "https://github.com/jok0navarro9/browser-use",
+        "description": "Browser Use is an open-source Python library from the Browser Use team for driving web browsers with LLM agents, with element extraction and multi-step task execution on Windows.",
+        "stars": 47,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "android",
+          "browser-use",
+          "browser-use-desktop",
+          "browser-use-pc",
+          "browser-use-plugin",
+          "browser-use-pro",
+          "browser-use-review"
+        ],
+        "created_at": "2026-12-22T22:50:19Z",
+        "score": 7.58,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "cachekernel2/openai-agents-sdk",
+        "title": "cachekernel2/openai-agents-sdk",
+        "url": "https://github.com/cachekernel2/openai-agents-sdk",
+        "description": "OpenAI Agents SDK is a developer framework that orchestrates LLM agents, tools, and multi-agent handoffs in Python applications.",
+        "stars": 44,
+        "language": "Rust",
+        "topics": [
+          "agents-sdk",
+          "agents-sdk-basics",
+          "agents-sdk-course",
+          "agents-sdk-guide",
+          "gemini",
+          "langchain",
+          "llms",
+          "ollama"
+        ],
+        "created_at": "2026-12-22T23:33:57Z",
+        "score": 7.49,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "AaronGrity/DFT-Harness",
+        "title": "AaronGrity/DFT-Harness",
+        "url": "https://github.com/AaronGrity/DFT-Harness",
+        "description": "An AI agent harness for chip design-for-test (DFT) with Siemens Tessent. Plan test flows, debug DRC violations, and review ATPG results from the CLI.",
+        "stars": 83,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-16T06:23:40Z",
+        "score": 7.39,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "IwannaYuJie/dorobot",
+        "title": "IwannaYuJie/dorobot",
+        "url": "https://github.com/IwannaYuJie/dorobot",
+        "description": "DoroBot — Open-source AI agent workspace and multi-bot collaboration platform",
+        "stars": 79,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-22T10:56:45Z",
+        "score": 7.32,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "divyajones/zapier-mcp",
+        "title": "divyajones/zapier-mcp",
+        "url": "https://github.com/divyajones/zapier-mcp",
+        "description": "Zapier MCP is an MCP server that lets AI assistants discover and run Zapier actions across thousands of connected apps from a single endpoint.",
+        "stars": 38,
+        "language": "Rust",
+        "topics": [
+          "cli",
+          "codex-plugin",
+          "cursor",
+          "dify",
+          "integrations",
+          "n8n-alternative",
+          "no-code",
+          "sdk"
+        ],
+        "created_at": "2026-12-22T23:35:22Z",
+        "score": 7.29,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "Ekaterina-nikitin/agentgpt",
+        "title": "Ekaterina-nikitin/agentgpt",
+        "url": "https://github.com/Ekaterina-nikitin/agentgpt",
+        "description": "For developers automating browser tasks, AgentGPT is the agent framework that turns natural language goals into autonomous web actions.",
+        "stars": 35,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "agentgpt",
+          "agentgpt-comparison",
+          "agentgpt-desktop",
+          "agentgpt-features",
+          "agentgpt-pc",
+          "agentgpt-portable",
+          "agentgpt-premium"
+        ],
+        "created_at": "2026-12-22T22:44:27Z",
+        "score": 7.17,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:autonomous"
+        ]
+      },
+      {
+        "id": "Ilhamyildiz62/make-mcp",
+        "title": "Ilhamyildiz62/make-mcp",
+        "url": "https://github.com/Ilhamyildiz62/make-mcp",
+        "description": "Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.",
+        "stars": 33,
+        "language": "Rust",
+        "topics": [
+          "agents",
+          "codex",
+          "cursor",
+          "developer-tools",
+          "gemini",
+          "make",
+          "make-mcp",
+          "make-mcp-tutorial"
+        ],
+        "created_at": "2026-12-22T23:28:00Z",
+        "score": 7.09,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "makermate/own_everything",
+        "title": "makermate/own_everything",
+        "url": "https://github.com/makermate/own_everything",
+        "description": "Design the things you want to own with an AI agent: the CAD, the checks and stress tests, the parts list, drawings and an assembly guide. Runs on your own computer.",
+        "stars": 65,
+        "language": "HTML",
+        "topics": [
+          "3d-modeling",
+          "3d-printing",
+          "ai-cad",
+          "cadquery",
+          "claude-code",
+          "mechanical-engineering"
+        ],
+        "created_at": "2026-12-16T15:38:59Z",
+        "score": 7.04,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "biomklfasery/mcp",
+        "title": "biomklfasery/mcp",
+        "url": "https://github.com/biomklfasery/mcp",
+        "description": "Browse an mcp server catalog from a bundled CSV, score entries and generate client config snippets for Claude Desktop, Cursor, VS Code and Cline with the MCP CLI.",
+        "stars": 60,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-tools",
+          "automation",
+          "cli",
+          "developer-tools",
+          "mcp",
+          "open-source",
+          "python"
+        ],
+        "created_at": "2026-12-20T20:59:27Z",
+        "score": 6.93,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "viticci/notesctl",
+        "title": "viticci/notesctl",
+        "url": "https://github.com/viticci/notesctl",
+        "description": "An Apple Notes CLI and MCP server for power users and AI agents. Read, search, and write notes from Terminal, Claude, Codex, Grok Build, and ChatGPT. (Not affiliated with Apple.)",
+        "stars": 47,
+        "language": "Python",
+        "topics": [
+          "apple",
+          "apple-notes",
+          "cli",
+          "macos",
+          "mcp"
+        ],
+        "created_at": "2026-12-19T10:25:23Z",
+        "score": 6.58,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "LiixTT/BeyondDRC",
+        "title": "LiixTT/BeyondDRC",
+        "url": "https://github.com/LiixTT/BeyondDRC",
+        "description": "Benchmarking LLM agents against human experts in analog IC layout across 30 SKY130 circuits and five physical stress tests.",
+        "stars": 44,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-22T13:21:26Z",
+        "score": 6.49,
+        "signals": [
+          "new",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "yiguoyi1/SpanPaw",
+        "title": "yiguoyi1/SpanPaw",
+        "url": "https://github.com/yiguoyi1/SpanPaw",
+        "description": "Local file I/O for AI agents · Rust CLI + MCP server. Trace facts across PDF, Office, CSV/JSON, logs and ZIP. Read within token limits, preview edits and restore backups. 面向智能体的本地文件、目录和标准流工具。按预算读完全文，直接改 ZIP 里的 Excel，先预览再另存。",
+        "stars": 18,
+        "language": "Rust",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "cli",
+          "csv",
+          "docx",
+          "file-io",
+          "image-preview",
+          "jsonl"
+        ],
+        "created_at": "2026-12-23T05:51:22Z",
+        "score": 6.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "alekseevgrigory/mcp-inspector",
+        "title": "alekseevgrigory/mcp-inspector",
+        "url": "https://github.com/alekseevgrigory/mcp-inspector",
+        "description": "Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.",
+        "stars": 36,
+        "language": "Rust",
+        "topics": [
+          "beginner-mcp-inspector",
+          "cli",
+          "cursor",
+          "debugging",
+          "developer-tools",
+          "mcp-inspector",
+          "mcp-inspector-advanced-tutorial",
+          "mcp-inspector-basics"
+        ],
+        "created_at": "2026-12-22T23:28:08Z",
+        "score": 6.21,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "yyexee/ai-agents",
+        "title": "yyexee/ai-agents",
+        "url": "https://github.com/yyexee/ai-agents",
+        "description": "Compare ai agents frameworks on autonomy, tools, memory and cost, and pick a stack for your task. Live ranking table built from the AI Agents bundled CSV snapshot.",
+        "stars": 61,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-tools",
+          "automation",
+          "cli",
+          "developer-tools",
+          "open-source",
+          "python"
+        ],
+        "created_at": "2026-12-20T20:58:34Z",
+        "score": 5.95,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Gloriagroup/prometheus-prompts",
+        "title": "Gloriagroup/prometheus-prompts",
+        "url": "https://github.com/Gloriagroup/prometheus-prompts",
+        "description": "Prometheus Prompts; structured prompt library for AI workflows; versioned templates, variable substitution and reusable chains. Developers and prompt engineers.",
+        "stars": 49,
+        "language": "Rust",
+        "topics": [
+          "alertmanager",
+          "beginner-prometheus-prompts",
+          "fastapi",
+          "go",
+          "grafana",
+          "metrics",
+          "monitoring",
+          "observability"
+        ],
+        "created_at": "2026-12-22T23:39:59Z",
+        "score": 5.64,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Michalogene/cloud-atlas",
+        "title": "Michalogene/cloud-atlas",
+        "url": "https://github.com/Michalogene/cloud-atlas",
+        "description": "Real-time volumetric skies, clouds and ocean in WebGL2: physical atmosphere, Navier-Stokes cloud volumes, linear 360° .hdr export, CLI and MCP server",
+        "stars": 18,
+        "language": "TypeScript",
+        "topics": [
+          "atmospheric-scattering",
+          "blender",
+          "fluid-simulation",
+          "glsl",
+          "hdri",
+          "mcp",
+          "navier-stokes",
+          "ocean"
+        ],
+        "created_at": "2026-12-19T17:27:44Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "paullabs/historias-em-codigo",
+        "title": "paullabs/historias-em-codigo",
+        "url": "https://github.com/paullabs/historias-em-codigo",
+        "description": "Shorts de histórias com personagem 2D em mundo 3D, por código, com o Claude: skill, 15 prompts e gráfico de movimento. Grátis.",
+        "stars": 15,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-22T23:19:15Z",
+        "score": 5.0,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.37651v1",
+        "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+        "url": "https://arxiv.org/abs/2612.37651v1",
+        "authors": [
+          "Yifeng Ding",
+          "Zhe Wang",
+          "Haoyu Zhai",
+          "Xinzhuo Li",
+          "Xiaona Zhou",
+          "Ismini Lourentzou"
+        ],
+        "snippet": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security re",
+        "categories": [
+          "cs.CR",
+          "cs.CL",
+          "cs.LG",
+          "cs.SE"
+        ],
+        "published": "2026-12-22T18:21:19+00:00",
+        "score": 5.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.37361v1",
+        "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+        "url": "https://arxiv.org/abs/2612.37361v1",
+        "authors": [
+          "Chen Zhao",
+          "Mengyuan Yu",
+          "Fan Yang",
+          "Ziren Gong",
+          "Daniele Bonacorsi"
+        ],
+        "snippet": "Autonomous data-center operations require agents to interpret heterogeneous telemetry and manage faults that propagate across physical facilities and the IT stack. In modern operational environments, redundant and fragmented telemetry complicates reasoning while increasing context and computational costs. We propose StateBundle, a hierarchical, cause-centered evidence-selection method that constru",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T16:02:45+00:00",
+        "score": 5.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.36803v1",
+        "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+        "url": "https://arxiv.org/abs/2612.36803v1",
+        "authors": [
+          "Rui Sun",
+          "Elizabeth Lui",
+          "Zehua Cheng",
+          "Jiahao Sun",
+          "Zhipeng Wang"
+        ],
+        "snippet": "Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. We present InsightLeak, a study of insight leakage in Federation over Text (FoT), where a server distills agents' traces into a shared library. Experiments across six agent models and three domains show that low verbatim overlap can coexist with substantial source expo",
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T11:15:53+00:00",
+        "score": 5.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.37607v1",
+        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+        "url": "https://arxiv.org/abs/2612.37607v1",
+        "authors": [
+          "Hung-Chun Lin",
+          "Ching-Lun Tai",
+          "Cheng-Yeh Chen",
+          "Yuan-Hsiang Lu",
+          "Raghupathy Sivakumar"
+        ],
+        "snippet": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "published": "2026-12-22T18:01:23+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:code generation"
+        ]
+      },
+      {
+        "id": "2612.37570v1",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.37570v1",
+        "authors": [
+          "Shengda Fan",
+          "Zihao Tang",
+          "Shengze Huang",
+          "Murong Ma",
+          "Haizhen Huang",
+          "Weiwei Deng"
+        ],
+        "snippet": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific cre",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T17:42:52+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.37536v1",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "url": "https://arxiv.org/abs/2612.37536v1",
+        "authors": [
+          "Heng You",
+          "Jinyi Liu",
+          "Haoran Li",
+          "Yuanliang Zhu",
+          "Hao Wei",
+          "Xiaoyong Chen"
+        ],
+        "snippet": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together wi",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T17:26:59+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:benchmark",
+          "keyword:fine-tuning",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.37194v1",
+        "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+        "url": "https://arxiv.org/abs/2612.37194v1",
+        "authors": [
+          "Yufei Chen",
+          "Yukun Zhao",
+          "Lingyong Yan",
+          "Shuaiqiang Wang",
+          "Dawei Yin",
+          "Pengjie Ren"
+        ],
+        "snippet": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignm",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T14:41:12+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.37097v1",
+        "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+        "url": "https://arxiv.org/abs/2612.37097v1",
+        "authors": [
+          "Zhengyi Lu",
+          "Aswini Sivakumar",
+          "Yao Qiang"
+        ],
+        "snippet": "Multimodal large language models still struggle with spatial reasoning from video, most of all with direction. Existing video-based models typically reprocess frames for each query. Models that read world-frame scene descriptions must transform coordinates into the query's reference frame themselves, often confusing left and right. We propose RayCode, a training-free agent that leverages the repre",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T13:58:37+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.36815v1",
+        "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+        "url": "https://arxiv.org/abs/2612.36815v1",
+        "authors": [
+          "Yu Wang",
+          "Bowen Qin",
+          "Xinle Wu",
+          "Yao Lu",
+          "Jiaheng Lu"
+        ],
+        "snippet": "Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five ",
+        "categories": [
+          "cs.DB",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T11:23:39+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.36721v1",
+        "title": "Removing Shortcuts Is Not Enough: Auditing Graph Reasoning",
+        "url": "https://arxiv.org/abs/2612.36721v1",
+        "authors": [
+          "Farizeh Aldabbas",
+          "Hossam Elsafty",
+          "Rafet Sifa"
+        ],
+        "snippet": "Reasoning benchmark accuracy can overstate intended ability when simpler rules recover the labels. We audit synthetic Controlled Chain-Following (CCF) tasks for task validity, held-out acquisition, and controlled extrapolation, and separately test label sufficiency on an exploratory slice of a published graph benchmark. In original CCF, the target is the only entity occurring once; a parameter-fre",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-22T10:28:11+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.36704v1",
+        "title": "UniColorEdit: Unified Image Color Editing with Task-Routed Experts and Color-Aware Policy Optimization",
+        "url": "https://arxiv.org/abs/2612.36704v1",
+        "authors": [
+          "Zhongyuan Zhang",
+          "Chenxi Xia",
+          "Zeyu Liu",
+          "Yifei Zhao",
+          "Yiwei Xie",
+          "Bahetiyaer Bare"
+        ],
+        "snippet": "Photographic color grading plays a crucial role in visual aesthetics and stylistic expression, yet achieving professional-quality results requires substantial editing expertise. Recent diffusion models have made color editing more accessible through instruction-based color retouching and reference-based color transfer. However, these tasks are typically addressed separately, while naive joint trai",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T10:19:16+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:fine-tuning",
+          "keyword:transformer",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.37744v1",
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "url": "https://arxiv.org/abs/2612.37744v1",
+        "authors": [
+          "Chongjun Tu",
+          "Wei Cheng",
+          "Peng Ye",
+          "Yicheng Rong",
+          "Gang Yu",
+          "Difan Zou"
+        ],
+        "snippet": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at sm",
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ],
+        "published": "2026-12-22T18:59:11+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:multimodal",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.37731v1",
+        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+        "url": "https://arxiv.org/abs/2612.37731v1",
+        "authors": [
+          "Zhiyang Chen",
+          "Fan Long",
+          "Zhendong Su"
+        ],
+        "snippet": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68",
+        "categories": [
+          "cs.PL",
+          "cs.AI",
+          "cs.CR",
+          "cs.SE"
+        ],
+        "published": "2026-12-22T18:56:53+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agentic",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.37670v1",
+        "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+        "url": "https://arxiv.org/abs/2612.37670v1",
+        "authors": [
+          "Lorenzo Benedetti",
+          "Simone Magistri",
+          "Aniello Panariello",
+          "Filippo Rinaldi",
+          "Angelo Porrello",
+          "Simone Calderara"
+        ],
+        "snippet": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that as",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-22T18:35:22+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:fine-tuning",
+          "keyword:transformer",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.37618v1",
+        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+        "url": "https://arxiv.org/abs/2612.37618v1",
+        "authors": [
+          "Ryan Faulkner",
+          "Stanisław Szufa",
+          "Dan Hoyer",
+          "Terry Jingchen Zhang",
+          "Roland Bouffanais",
+          "Joel Z. Leibo"
+        ],
+        "snippet": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electora",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T18:08:57+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.37611v1",
+        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+        "url": "https://arxiv.org/abs/2612.37611v1",
+        "authors": [
+          "Yuanyi Wang",
+          "Xuhuan Li",
+          "Pengkai Wang",
+          "Yifan Yang",
+          "Botao Yang",
+          "Xijun Xiang"
+        ],
+        "snippet": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requiremen",
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T18:06:18+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.37602v1",
+        "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+        "url": "https://arxiv.org/abs/2612.37602v1",
+        "authors": [
+          "Wangyu Feng",
+          "Ziyu Chen",
+          "Zheyuan Yang",
+          "Caiyu Qu",
+          "Justice Ou",
+          "Arman Cohan"
+        ],
+        "snippet": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, eac",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-22T17:58:49+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.37545v1",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545v1",
+        "authors": [
+          "Andrea Miele",
+          "Riccardo Tripodi",
+          "Robin Faro",
+          "Kimon Protopapas",
+          "Aurelien Lucchi",
+          "Ilija Bogunovic"
+        ],
+        "snippet": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-22T17:32:39+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:fine-tuning",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.37520v1",
+        "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+        "url": "https://arxiv.org/abs/2612.37520v1",
+        "authors": [
+          "Benhou Xiang",
+          "Shuangshi Fang",
+          "Beijiang Liu"
+        ],
+        "snippet": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analy",
+        "categories": [
+          "cs.AI",
+          "hep-ex"
+        ],
+        "published": "2026-12-22T17:20:34+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.37408v1",
+        "title": "CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy",
+        "url": "https://arxiv.org/abs/2612.37408v1",
+        "authors": [
+          "Beilei Cui",
+          "Yiming Huang",
+          "Zhiwei Fang",
+          "Zhiqing Tang",
+          "Mingwu Su",
+          "Huxin Gao"
+        ],
+        "snippet": "Three-dimensional reconstruction from endoscopic video supports surgical planning, intraoperative navigation, augmented visualization, and robotic assistance. Yet a reconstruction can be accurate pixel by pixel and still place the instrument tip at the wrong distance from the tissue. Three variants trained with different forms of instrument supervision have nearly identical depth, pose, and recons",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-22T16:24:18+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:fine-tuning",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.37344v1",
+        "title": "Keep the Whole in Mind: Metacognition-guided Visual Evidence Selection for Edge--Cloud Inference",
+        "url": "https://arxiv.org/abs/2612.37344v1",
+        "authors": [
+          "Wenhao Li",
+          "Jiamei Li",
+          "Ruozhao Yang",
+          "Jiangming Shi",
+          "Anran Li",
+          "Ming Hu"
+        ],
+        "snippet": "Edge--cloud collaborative inference supports resource-constrained devices by selecting informative visual features locally and transmitting them to a powerful cloud model for reasoning. Removing unnecessary features reduces communication overhead and cloud-side computation. However, feature selection can concentrate on a few highly attended objects or regions, retaining redundant details while ove",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T15:53:17+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.37338v1",
+        "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+        "url": "https://arxiv.org/abs/2612.37338v1",
+        "authors": [
+          "Yurou Liu",
+          "Mingyang Li",
+          "Kun Fu",
+          "Yunzhi Yao",
+          "Yong He",
+          "Haiyang Bian"
+        ],
+        "snippet": "In LOGOS v1, we introduced an autoregressive scientific modeling paradigm based on a unified scientific grammar, achieving cross-domain generation within a shared discrete space and taking a pioneering step toward general-purpose scientific foundation models. Continuing this paradigm, we present LOGOS v1.5, extending purely scientific-language generation into a unified scientific foundation model ",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-22T15:49:19+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.37273v1",
+        "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+        "url": "https://arxiv.org/abs/2612.37273v1",
+        "authors": [
+          "Yuan Tang",
+          "Kaiwen Zhang",
+          "Chonglin Sun",
+          "Haibo Yang"
+        ],
+        "snippet": "In embodied visual tracking (EVT), robots reason over scenes, target history, and actions to follow a language-specified person amid occlusions and distractors. Textual chain-of-thought (CoT) supports such reasoning at a decoding cost; compact localization or target-selection outputs lack intermediate semantic supervision. We present LatentTrack, a structured latent CoT framework that represents s",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.RO"
+        ],
+        "published": "2026-12-22T15:19:16+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.37228v1",
+        "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+        "url": "https://arxiv.org/abs/2612.37228v1",
+        "authors": [
+          "Ziyi Liu",
+          "Bingrui Gong",
+          "Yizao Tang",
+          "Xuxuan He",
+          "Jingrui Xing",
+          "Baoquan Chen"
+        ],
+        "snippet": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the ca",
+        "categories": [
+          "cs.AI",
+          "cs.GR"
+        ],
+        "published": "2026-12-22T14:58:56+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.37223v1",
+        "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+        "url": "https://arxiv.org/abs/2612.37223v1",
+        "authors": [
+          "Marco Cipriano",
+          "Hannah Gao",
+          "Idan Shenfeld",
+          "Gerard de Melo",
+          "Antonio Torralba",
+          "Yael Vinker"
+        ],
+        "snippet": "Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined. Existing methods focus on individual drawing tasks, leaving open whether AI systems can acquire general-purpose drawing abilities. Building on research in human cognition, w",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T14:57:16+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.37213v1",
+        "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+        "url": "https://arxiv.org/abs/2612.37213v1",
+        "authors": [
+          "Tinghe Zhang",
+          "Yucheng Xiao",
+          "Alex Lamb"
+        ],
+        "snippet": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that de",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-22T14:51:21+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:retrieval",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.37185v1",
+        "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+        "url": "https://arxiv.org/abs/2612.37185v1",
+        "authors": [
+          "Hanwen Zhang",
+          "Dusit Niyato",
+          "Yinqiu Liu",
+          "Wei Zhang"
+        ],
+        "snippet": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new dema",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T14:38:35+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.37124v1",
+        "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+        "url": "https://arxiv.org/abs/2612.37124v1",
+        "authors": [
+          "Dongxu Yang",
+          "Yuyu Luo",
+          "Youmin Chen",
+          "Ying Zhao",
+          "Xiaojian Liao"
+        ],
+        "snippet": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from late",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "published": "2026-12-22T14:09:55+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.37106v1",
+        "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+        "url": "https://arxiv.org/abs/2612.37106v1",
+        "authors": [
+          "Situo Zhang",
+          "Xuanze Lin",
+          "Lu Chen",
+          "Xianyang Zhang",
+          "Zichen Zhu",
+          "Hanqi Li"
+        ],
+        "snippet": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 s",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-22T14:02:07+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.37096v1",
+        "title": "ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization",
+        "url": "https://arxiv.org/abs/2612.37096v1",
+        "authors": [
+          "Ji-Hye Oh",
+          "Hyun Jung Lee",
+          "Eunjung Jo",
+          "Tae-Eui Kam"
+        ],
+        "snippet": "Recent Text-to-Video (T2V) models are highly prompt-sensitive, motivating video prompt optimization. However, video prompt optimization is inherently multi-objective, because optimizing a prompt for one quality dimension can degrade performance on another. Existing methods follow a two-phase pipeline of supervised fine-tuning (SFT) and preference-based alignment, yet neither phase is designed for ",
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2026-12-22T13:58:00+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:fine-tuning",
+          "keyword:alignment",
+          "keyword:prompt"
+        ]
+      }
+    ]
+  }
+}
