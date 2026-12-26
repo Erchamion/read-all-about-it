@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T17:54:29+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "KrisWuli006/k-graph-saas",
+        "title": "KrisWuli006/k-graph-saas",
+        "url": "https://github.com/KrisWuli006/k-graph-saas",
+        "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+        "stars": 946,
+        "language": "Python",
+        "topics": [
+          "document-qa",
+          "entity-extraction",
+          "graph-visualization",
+          "graphrag",
+          "hybrid-search",
+          "knowledge-base",
+          "knowledge-graph",
+          "llm"
+        ],
+        "created_at": "2026-12-10T00:58:14Z",
+        "score": 12.89,
+        "signals": [
+          "rising",
+          "keyword:llm",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "EL4CTEO/shrink-anything",
+        "title": "EL4CTEO/shrink-anything",
+        "url": "https://github.com/EL4CTEO/shrink-anything",
+        "description": "Find dead code, unused dependencies and assets across 25 languages. Review the diff, run your tests on a copy and undo changes from the CLI or your AI coding agent. Includes an MCP server.",
+        "stars": 652,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "bundle-size",
+          "claude-code",
+          "cli",
+          "code-analysis",
+          "code-cleanup",
+          "code-quality",
+          "codex"
+        ],
+        "created_at": "2026-11-23T15:55:48Z",
+        "score": 11.35,
+        "signals": [
+          "rising",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "moysesinsan23/clickup-full-bajaren",
+        "title": "moysesinsan23/clickup-full-bajaren",
+        "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+        "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+        "stars": 132,
+        "language": "HTML",
+        "topics": [
+          "ai",
+          "artificial-intelligence",
+          "claude-code",
+          "claude-duet",
+          "clickup",
+          "clickup-api",
+          "cursor-ai",
+          "grokbot"
+        ],
+        "created_at": "2026-12-25T15:53:48Z",
+        "score": 10.06,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Motionsites-AI/cinematic-scroll",
+        "title": "Motionsites-AI/cinematic-scroll",
+        "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+        "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+        "stars": 256,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skill",
+          "cinematic",
+          "claude-code",
+          "claude-skill",
+          "html",
+          "interactive",
+          "landing-page",
+          "motionsites"
+        ],
+        "created_at": "2026-12-25T04:56:32Z",
+        "score": 10.01,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "farrashaykar/AnywhereMCP",
+        "title": "farrashaykar/AnywhereMCP",
+        "url": "https://github.com/farrashaykar/AnywhereMCP",
+        "description": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
+        "stars": 101,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "ai-tools",
+          "automation",
+          "browser-automation",
+          "desktop-automation",
+          "developer-tools",
+          "human-in-the-loop",
+          "llm"
+        ],
+        "created_at": "2026-12-25T19:17:23Z",
+        "score": 8.67,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "MatinSenPai/senpai-academy",
+        "title": "MatinSenPai/senpai-academy",
+        "url": "https://github.com/MatinSenPai/senpai-academy",
+        "description": "Learn with your own AI agent and keep every course in a linked Markdown vault. Obsidian compatible, with practice, hints and spaced review.",
+        "stars": 146,
+        "language": "Python",
+        "topics": [
+          "agent-native",
+          "ai-agents",
+          "ai-education",
+          "ai-tutor",
+          "claude-code",
+          "hermes-agent",
+          "learning",
+          "markdown"
+        ],
+        "created_at": "2026-12-24T07:53:58Z",
+        "score": 8.2,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "isthisben/clot",
+        "title": "isthisben/clot",
+        "url": "https://github.com/isthisben/clot",
+        "description": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+        "stars": 78,
+        "language": "Objective-C",
+        "topics": [
+          "blood",
+          "bloodlang",
+          "claude-code",
+          "codex",
+          "macos",
+          "mcp",
+          "screen-recorder"
+        ],
+        "created_at": "2026-12-25T13:46:32Z",
+        "score": 7.3,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "corasan/platelet",
+        "title": "corasan/platelet",
+        "url": "https://github.com/corasan/platelet",
+        "description": "Pixel art tool for AI agents. Write a small text file, get sprites, every view and Godot exports. CLI and MCP server, written in Blood.",
+        "stars": 34,
+        "language": "Shell",
+        "topics": [],
+        "created_at": "2026-12-25T17:48:30Z",
+        "score": 6.13,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "lusor-ai/blood-phone",
+        "title": "lusor-ai/blood-phone",
+        "url": "https://github.com/lusor-ai/blood-phone",
+        "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+        "stars": 16,
+        "language": "Shell",
+        "topics": [
+          "adb",
+          "ai-agent",
+          "android",
+          "android-automation",
+          "blood",
+          "claude-code",
+          "cli",
+          "codex"
+        ],
+        "created_at": "2026-12-26T14:32:09Z",
+        "score": 6.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "AndreaGriffiths11/blood-mcp",
+        "title": "AndreaGriffiths11/blood-mcp",
+        "url": "https://github.com/AndreaGriffiths11/blood-mcp",
+        "description": "An MCP server written in Blood",
+        "stars": 19,
+        "language": null,
+        "topics": [
+          "agents",
+          "agents-md",
+          "blood",
+          "mcp",
+          "model-context-protocol"
+        ],
+        "created_at": "2026-12-23T14:23:53Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "bangtutorial/bang-animation-flatink",
+        "title": "bangtutorial/bang-animation-flatink",
+        "url": "https://github.com/bangtutorial/bang-animation-flatink",
+        "description": "Claude skill for narrated 2D shorts in a flat, hand-inked cartoon look, made with AI image and video models. Camera moves come from a colour-coded three.js clay previs used as the video reference. Includes script, image and video prompt templates, captions and a manual production sheet.",
+        "stars": 19,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-19T16:18:22Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.41450v1",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "url": "https://arxiv.org/abs/2612.41450v1",
+        "authors": [
+          "Yuxuan Zhang",
+          "Haoxiang Cao",
+          "Weicheng Gu",
+          "Weichu Xie",
+          "Hao Zhang",
+          "Yiwen Xie"
+        ],
+        "snippet": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? ",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-24T18:59:37+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.41435v1",
+        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "url": "https://arxiv.org/abs/2612.41435v1",
+        "authors": [
+          "Guanlin Mo",
+          "Kangke Cheng",
+          "Hu Ding"
+        ],
+        "snippet": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we pre",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-24T18:57:07+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.41423v1",
+        "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+        "url": "https://arxiv.org/abs/2612.41423v1",
+        "authors": [
+          "Mika Littor",
+          "Aakanksha Naik",
+          "Eric Horvitz",
+          "Tom Hope"
+        ],
+        "snippet": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformul",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.DL"
+        ],
+        "published": "2026-12-24T18:54:27+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.41397v1",
+        "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+        "url": "https://arxiv.org/abs/2612.41397v1",
+        "authors": [
+          "Muchan Deng",
+          "Xiaoyu Zhang",
+          "Shuai Wang",
+          "Chao Shen"
+        ],
+        "snippet": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-24T18:37:23+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.41334v1",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://arxiv.org/abs/2612.41334v1",
+        "authors": [
+          "Xinyuan Xie",
+          "Zheng Yu",
+          "Ruijie Zhang",
+          "Yibo Feng",
+          "Peizheng Yuan",
+          "Yexing Zhang"
+        ],
+        "snippet": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-24T17:56:57+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.41455v1",
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "url": "https://arxiv.org/abs/2612.41455v1",
+        "authors": [
+          "Kiymet Akdemir",
+          "Yusuf Dalva",
+          "Pinar Yanardag"
+        ],
+        "snippet": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-24T18:59:54+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.41454v1",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "url": "https://arxiv.org/abs/2612.41454v1",
+        "authors": [
+          "Ying Wu",
+          "Boxuan Dong",
+          "Heshuai Li",
+          "Xuanchen Liu",
+          "Yuanhao Guo",
+          "Junyi Hu"
+        ],
+        "snippet": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "published": "2026-12-24T18:59:52+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.41447v1",
+        "title": "Strongly Language-Centric Causal World Models",
+        "url": "https://arxiv.org/abs/2612.41447v1",
+        "authors": [
+          "Shengqu Cai",
+          "Jiuhai Chen",
+          "Zhiyang Xu",
+          "Hansheng Chen",
+          "Boyang Deng",
+          "Ceyuan Yang"
+        ],
+        "snippet": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-24T18:59:21+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.41437v1",
+        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.41437v1",
+        "authors": [
+          "Zhexuan Xu",
+          "Yuchen Yan",
+          "Zuojun Li",
+          "Ke Cheng",
+          "Changwei Peng",
+          "Hao Lin"
+        ],
+        "snippet": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "published": "2026-12-24T18:58:11+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.41429v1",
+        "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+        "url": "https://arxiv.org/abs/2612.41429v1",
+        "authors": [
+          "Wanqiong Deng",
+          "Zixiang Xu",
+          "Yue Zhao"
+        ],
+        "snippet": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-24T18:55:20+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "2612.41428v1",
+        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+        "url": "https://arxiv.org/abs/2612.41428v1",
+        "authors": [
+          "Shabnam Hassani",
+          "Amin Nikanjam",
+          "Soroosh Shahtalebi"
+        ],
+        "snippet": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul",
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-24T18:55:17+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.41404v1",
+        "title": "Distance based feature selection for microRNA-cancer classification",
+        "url": "https://arxiv.org/abs/2612.41404v1",
+        "authors": [
+          "Aljosa Marjanovic",
+          "Annika Betken",
+          "Catharina Gerarda Maria Groothuis-Oudshoorn",
+          "Johan de Rooij",
+          "Katharina Proksch"
+        ],
+        "snippet": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control stud",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ],
+        "published": "2026-12-24T18:41:13+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.41392v1",
+        "title": "Waterproof River: An AI Tutor for Waterproof",
+        "url": "https://arxiv.org/abs/2612.41392v1",
+        "authors": [
+          "Dick Arends",
+          "Pim Otte",
+          "Mikołaj Pujanek",
+          "Jim Portegies"
+        ],
+        "snippet": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof synt",
+        "categories": [
+          "cs.AI",
+          "cs.HC"
+        ],
+        "published": "2026-12-24T18:33:29+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "2612.41391v1",
+        "title": "CoreCalc: A Core Sequent Calculus Tool",
+        "url": "https://arxiv.org/abs/2612.41391v1",
+        "authors": [
+          "Jørgen Villadsen"
+        ],
+        "snippet": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+        "categories": [
+          "cs.LO",
+          "cs.AI"
+        ],
+        "published": "2026-12-24T18:33:08+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.41338v1",
+        "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+        "url": "https://arxiv.org/abs/2612.41338v1",
+        "authors": [
+          "Mingzhi Zhang",
+          "Weijian Luo",
+          "Tianyang Hu",
+          "Jun S. Liu"
+        ],
+        "snippet": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence.",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-24T17:59:09+00:00",
+        "score": 1.0,
+        "signals": [
+          "keyword:llm"
+        ]
+      }
+    ]
+  }
+}
