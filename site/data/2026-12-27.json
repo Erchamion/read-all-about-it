@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T18:19:45+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [
+      {
+        "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "source": "deepmind",
+        "published": "2026-12-27T14:50:31+00:00",
+        "snippet": "",
+        "score": 1.0,
+        "signals": []
+      }
+    ],
+    "github": [
+      {
+        "id": "superdesk-one/superdesk",
+        "title": "superdesk-one/superdesk",
+        "url": "https://github.com/superdesk-one/superdesk",
+        "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+        "stars": 1827,
+        "language": null,
+        "topics": [
+          "ai-agents",
+          "aster",
+          "binance",
+          "bybit",
+          "coingecko",
+          "coinmarketcap",
+          "crypto",
+          "crypto-screener"
+        ],
+        "created_at": "2026-12-20T10:29:22Z",
+        "score": 12.84,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "burgermato/metric-guard-agent",
+        "title": "burgermato/metric-guard-agent",
+        "url": "https://github.com/burgermato/metric-guard-agent",
+        "description": "Deterministic statistical guardrails (2σ + Robust MAD, LMDI-I, SQL Period Audit), Agent Skill, MCP Server & 33-case Eval for metric anomaly analysis.",
+        "stars": 44,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "anomaly-detection",
+          "data-analytics",
+          "mcp",
+          "python",
+          "statistics",
+          "streamlit"
+        ],
+        "created_at": "2026-12-26T03:12:41Z",
+        "score": 8.49,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "LagouSage/NoFake",
+        "title": "LagouSage/NoFake",
+        "url": "https://github.com/LagouSage/NoFake",
+        "description": "一套由 AI Agent 驱动的医学文章打假工作流。",
+        "stars": 140,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-21T13:30:51Z",
+        "score": 8.14,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "skydivelight/SkydiveLight",
+        "title": "skydivelight/SkydiveLight",
+        "url": "https://github.com/skydivelight/SkydiveLight",
+        "description": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+        "stars": 114,
+        "language": "Python",
+        "topics": [
+          "computer-use",
+          "computer-use-agents",
+          "deepseek",
+          "desktop-agent",
+          "desktop-automation",
+          "full-duplex",
+          "gui-agent",
+          "multimodal"
+        ],
+        "created_at": "2026-12-26T13:47:37Z",
+        "score": 7.85,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "QiuChenly/how-qiuchenly-works",
+        "title": "QiuChenly/how-qiuchenly-works",
+        "url": "https://github.com/QiuChenly/how-qiuchenly-works",
+        "description": "跟秋城落叶（qiuchenly）协作的沟通方式与思维方式规范，Claude Skill，用户原话摘抄",
+        "stars": 108,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-26T11:38:20Z",
+        "score": 7.77,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Toklove/SelfEvolvingTrader",
+        "title": "Toklove/SelfEvolvingTrader",
+        "url": "https://github.com/Toklove/SelfEvolvingTrader",
+        "description": "Self-evolving AI Price Action trading terminal with LLM experience-card memory, pluggable strategy packs, MCP server, multi-exchange adapters & offline demo.",
+        "stars": 16,
+        "language": "Python",
+        "topics": [
+          "ai-trading",
+          "al-brooks",
+          "algorithmic-trading",
+          "backtesting",
+          "binance-futures",
+          "bybit",
+          "crypto-trading",
+          "fastapi"
+        ],
+        "created_at": "2026-12-23T06:40:16Z",
+        "score": 7.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "HFZL4444/agy-bili",
+        "title": "HFZL4444/agy-bili",
+        "url": "https://github.com/HFZL4444/agy-bili",
+        "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-refresh, cursor-paged subtitles, hot/latest comment radar, and on-demand FFmpeg keyframes/audio/clips.",
+        "stars": 21,
+        "language": "Python",
+        "topics": [
+          "agy-plugin",
+          "ai-agent",
+          "antigravity",
+          "antigravity-plugin",
+          "bilibili",
+          "claude-code",
+          "codex",
+          "ffmpeg"
+        ],
+        "created_at": "2026-12-27T00:37:43Z",
+        "score": 6.46,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "quanbao2603/prompt2aws",
+        "title": "quanbao2603/prompt2aws",
+        "url": "https://github.com/quanbao2603/prompt2aws",
+        "description": "Local-first, AWS-first semantic architecture workbench written in Rust — Local Web Canvas, CLI, and MCP Server for designing, reviewing, pricing, simulating, sandboxing, and exporting AWS architectures.",
+        "stars": 16,
+        "language": "Rust",
+        "topics": [
+          "ai-agent",
+          "architecture-diagram",
+          "aws",
+          "aws-architecture",
+          "cli",
+          "cloud-architecture",
+          "cloudformation",
+          "devops"
+        ],
+        "created_at": "2026-12-24T06:18:32Z",
+        "score": 6.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "no-claude/guard",
+        "title": "no-claude/guard",
+        "url": "https://github.com/no-claude/guard",
+        "description": "All-in-one zero-dependency CLI, MCP server & GitHub Action to block Anthropic crawlers, Claude Code agents, scrub git history safely, and optionally adopt MITNC-1.1 / MITNC-1.0.",
+        "stars": 22,
+        "language": "TypeScript",
+        "topics": [
+          "anthropic",
+          "claude-code",
+          "declaude",
+          "github-action",
+          "mitnc",
+          "no-claude",
+          "open-source",
+          "robots-txt"
+        ],
+        "created_at": "2026-12-20T09:16:26Z",
+        "score": 5.52,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "oXnMe/steamfolio",
+        "title": "oXnMe/steamfolio",
+        "url": "https://github.com/oXnMe/steamfolio",
+        "description": "Native GPU-accelerated Rust desktop app (GPUI) & MCP Server for organizing Steam game libraries",
+        "stars": 21,
+        "language": "Rust",
+        "topics": [],
+        "created_at": "2026-12-23T04:31:27Z",
+        "score": 5.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "techfireco/what-if-story-video",
+        "title": "techfireco/what-if-story-video",
+        "url": "https://github.com/techfireco/what-if-story-video",
+        "description": "Free Claude skill: \"What if you could...?\" animated story videos, drawn in code with HTML canvas + ffmpeg",
+        "stars": 18,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-24T15:29:18Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
