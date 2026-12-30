@@ -1,0 +1,1110 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:46:41+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "DeadInternetStudios/wet-pixels",
+        "title": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "stars": 1780,
+        "language": "Python",
+        "topics": [
+          "2d-graphics",
+          "agent-skills",
+          "ai-agents",
+          "aseprite",
+          "claude-code",
+          "codex",
+          "dynamic-lighting",
+          "game-art"
+        ],
+        "created_at": "2026-12-30T17:21:59Z",
+        "score": 12.8,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Keven-Crick/hardwire",
+        "title": "Keven-Crick/hardwire",
+        "url": "https://github.com/Keven-Crick/hardwire",
+        "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+        "stars": 250,
+        "language": "JavaScript",
+        "topics": [
+          "agent-client-protocol",
+          "ai-agent",
+          "arduino",
+          "breadboard",
+          "electronics",
+          "embedded",
+          "emulator",
+          "esp32"
+        ],
+        "created_at": "2026-12-29T05:40:04Z",
+        "score": 9.97,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "sanskarprajapati/free-heygen-avatar",
+        "title": "sanskarprajapati/free-heygen-avatar",
+        "url": "https://github.com/sanskarprajapati/free-heygen-avatar",
+        "description": "Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to your AI agent. Not affiliated with HeyGen.",
+        "stars": 226,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-25T14:56:35Z",
+        "score": 9.83,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "ghostayame/data-broker-opt-out-skill",
+        "title": "ghostayame/data-broker-opt-out-skill",
+        "url": "https://github.com/ghostayame/data-broker-opt-out-skill",
+        "description": "A Claude skill that finds data brokers and people-search sites exposing your personal information, then helps you opt out. ",
+        "stars": 249,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-29T23:06:48Z",
+        "score": 8.97,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "AgentExams/RSIBench",
+        "title": "AgentExams/RSIBench",
+        "url": "https://github.com/AgentExams/RSIBench",
+        "description": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "stars": 115,
+        "language": "Python",
+        "topics": [
+          "agent-evaluation",
+          "agent-harness",
+          "ai-agents",
+          "benchmark",
+          "coding-agents",
+          "llm-evaluation",
+          "recursive-self-improvement",
+          "software-engineering"
+        ],
+        "created_at": "2026-12-25T10:52:05Z",
+        "score": 8.86,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "vibheksoni/skydive-sdk",
+        "title": "vibheksoni/skydive-sdk",
+        "url": "https://github.com/vibheksoni/skydive-sdk",
+        "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+        "stars": 55,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "ai-tools",
+          "audio-capture",
+          "chatgpt",
+          "computer-use",
+          "computer-use-agent",
+          "desktop-automation",
+          "gui-automation"
+        ],
+        "created_at": "2026-12-29T23:48:47Z",
+        "score": 8.81,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "pasevin/kurowire",
+        "title": "pasevin/kurowire",
+        "url": "https://github.com/pasevin/kurowire",
+        "description": "Break out of threads. An infinite grid for AI agents: a plugin for Pi Roam.",
+        "stars": 96,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "ai-coding",
+          "developer-tools",
+          "git-worktree",
+          "infinite-canvas",
+          "multi-agent",
+          "pi-roam"
+        ],
+        "created_at": "2026-12-24T09:54:13Z",
+        "score": 8.6,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:orchestration"
+        ]
+      },
+      {
+        "id": "raihankhan-rk/bloodwright",
+        "title": "raihankhan-rk/bloodwright",
+        "url": "https://github.com/raihankhan-rk/bloodwright",
+        "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
+        "stars": 289,
+        "language": "JavaScript",
+        "topics": [],
+        "created_at": "2026-12-26T14:12:38Z",
+        "score": 8.18,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "hidsp/dot-agents-mcp",
+        "title": "hidsp/dot-agents-mcp",
+        "url": "https://github.com/hidsp/dot-agents-mcp",
+        "description": "MCP server built on the dot-agents CLI and TypeScript SDK to audit, preview, and safely sync AI coding agent configuration.",
+        "stars": 29,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agents",
+          "claude-code",
+          "cli",
+          "cline",
+          "codex",
+          "cursor",
+          "github-copilot",
+          "mcp"
+        ],
+        "created_at": "2026-12-26T15:45:31Z",
+        "score": 7.91,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:copilot"
+        ]
+      },
+      {
+        "id": "haccer/hacking-lab",
+        "title": "haccer/hacking-lab",
+        "url": "https://github.com/haccer/hacking-lab",
+        "description": "Build your own hacking lab on Ubuntu instead of Kali. 90+ hand-picked tools for bug bounty, pentesting, red teaming, Hack The Box and smart contracts, with setup by an AI agent.",
+        "stars": 107,
+        "language": "HTML",
+        "topics": [
+          "active-directory",
+          "awesome-list",
+          "bug-bounty",
+          "claude-code",
+          "cybersecurity",
+          "ethical-hacking",
+          "hacking",
+          "hacking-lab"
+        ],
+        "created_at": "2026-12-26T06:14:28Z",
+        "score": 7.75,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "toyxyz/Anime-Character-AI-Guide",
+        "title": "toyxyz/Anime-Character-AI-Guide",
+        "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+        "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+        "stars": 195,
+        "language": "HTML",
+        "topics": [],
+        "created_at": "2026-12-30T08:02:13Z",
+        "score": 7.61,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "tonychang04/bloodbox",
+        "title": "tonychang04/bloodbox",
+        "url": "https://github.com/tonychang04/bloodbox",
+        "description": "Self-hosted sandboxes for AI agents: Firecracker microVMs, an API, a website and a CLI. Built in Rust and Blood. Experimental.",
+        "stars": 90,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "firecracker",
+          "microvm",
+          "rust",
+          "sandbox",
+          "self-hosted"
+        ],
+        "created_at": "2026-12-27T14:26:00Z",
+        "score": 6.51,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Thimorrow/bloodwright",
+        "title": "Thimorrow/bloodwright",
+        "url": "https://github.com/Thimorrow/bloodwright",
+        "description": "Experimental browser automation in Blood for AI agents and TypeScript test suites. Native Chromium, Firefox and WebKit drivers with partial Playwright compatibility.",
+        "stars": 90,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "blood",
+          "browser-automation",
+          "chromium",
+          "cli",
+          "firefox",
+          "playwright",
+          "testing"
+        ],
+        "created_at": "2026-12-25T21:24:38Z",
+        "score": 6.51,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "andylow92/skincare-ingredient-checker",
+        "title": "andylow92/skincare-ingredient-checker",
+        "url": "https://github.com/andylow92/skincare-ingredient-checker",
+        "description": "Offline skincare ingredient checker and INCI decoder for AI agents. Compare cosmetics and check labels for fragrance with Codex, Claude Code, Hermes or OpenClaw. Python CLI and local MCP server. No API key.",
+        "stars": 20,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "cosmetics",
+          "fragrance",
+          "hermes-agent",
+          "inci"
+        ],
+        "created_at": "2026-12-29T17:45:59Z",
+        "score": 6.39,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Kinggoz18/armature",
+        "title": "Kinggoz18/armature",
+        "url": "https://github.com/Kinggoz18/armature",
+        "description": "Helps language models build 3D scenes in three.js. It runs the model's program, measures the live scene, says what is wrong and by how much, and isn't done until every check passes. App, command line, MCP server.",
+        "stars": 17,
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "3d-modeling",
+          "ai-agents",
+          "llm",
+          "local-llm",
+          "mcp-server",
+          "model-context-protocol",
+          "ollama"
+        ],
+        "created_at": "2026-12-23T03:45:39Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "VGDXHan/XR-RUA",
+        "title": "VGDXHan/XR-RUA",
+        "url": "https://github.com/VGDXHan/XR-RUA",
+        "description": "XR-RUA: A Full-Duplex Interactive Robot Agent Framework with Real-Time Perception",
+        "stars": 22,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-29T03:21:50Z",
+        "score": 5.52,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "ninehills/gemini-dock",
+        "title": "ninehills/gemini-dock",
+        "url": "https://github.com/ninehills/gemini-dock",
+        "description": "Minimal macOS Gemini.app background CLI, MCP server, and Swarm DAG/Worktree orchestrator",
+        "stars": 21,
+        "language": "Go",
+        "topics": [],
+        "created_at": "2026-12-28T07:29:07Z",
+        "score": 5.46,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Naotsun19B/UnrealCodeGraph",
+        "title": "Naotsun19B/UnrealCodeGraph",
+        "url": "https://github.com/Naotsun19B/UnrealCodeGraph",
+        "description": "Explore Unreal Engine C++ call graphs, compare engine versions, and trace Blueprint references on Windows x64 — via desktop app, browser UI, CLI, or read-only MCP server.",
+        "stars": 16,
+        "language": "Rust",
+        "topics": [
+          "blueprints",
+          "call-graph",
+          "clang",
+          "code-navigation",
+          "cpp",
+          "mcp-server",
+          "rust",
+          "static-analysis"
+        ],
+        "created_at": "2026-12-25T15:55:38Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kenblack322/ai-site-check",
+        "title": "kenblack322/ai-site-check",
+        "url": "https://github.com/kenblack322/ai-site-check",
+        "description": "Free launch check for any website: dead backends, forms that send nothing, exposed keys, AI crawler access, llms.txt, sitemap and Webflow limits. CLI, MCP server and GitHub Action.",
+        "stars": 16,
+        "language": "JavaScript",
+        "topics": [
+          "accessibility",
+          "aeo",
+          "bolt",
+          "claude-code",
+          "claude-code-plugin",
+          "gemini-cli-extension",
+          "json-ld",
+          "llms-txt"
+        ],
+        "created_at": "2026-12-27T12:52:35Z",
+        "score": 5.09,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.46899v1",
+        "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+        "url": "https://arxiv.org/abs/2612.46899v1",
+        "authors": [
+          "Jingxian Shuai",
+          "Xiaobin Tan",
+          "Qirui Chen",
+          "Xufei Su",
+          "Quanxu Zhou",
+          "Dianmo Sheng"
+        ],
+        "snippet": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For ea",
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "published": "2026-12-29T16:31:57+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.46772v1",
+        "title": "A Deep Dive into Privileged Critics for Agentic RL",
+        "url": "https://arxiv.org/abs/2612.46772v1",
+        "authors": [
+          "Xintong Zhang",
+          "Yingqi Peng",
+          "Zicheng Liu",
+          "Wenhui Chen",
+          "Shuyi Ouyang",
+          "Zijian Zou"
+        ],
+        "snippet": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T15:11:17+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.46670v1",
+        "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+        "url": "https://arxiv.org/abs/2612.46670v1",
+        "authors": [
+          "Jiayuan Zhang",
+          "Zhangcheng Wang",
+          "Kaiquan Chen",
+          "Juncheng Hu",
+          "Zhenji Li",
+          "Guotao Liang"
+        ],
+        "snippet": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Obje",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T14:22:38+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.46643v1",
+        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "url": "https://arxiv.org/abs/2612.46643v1",
+        "authors": [
+          "Zhengyuan Lin",
+          "Xiaojie Xu",
+          "Zhen Li",
+          "Yufei Zheng",
+          "Runyi Li",
+          "Yonghao Yu"
+        ],
+        "snippet": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining ",
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.GR"
+        ],
+        "published": "2026-12-29T14:04:40+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:multimodal",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.46468v1",
+        "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+        "url": "https://arxiv.org/abs/2612.46468v1",
+        "authors": [
+          "Muzammil Behzad"
+        ],
+        "snippet": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T12:05:00+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:tool use"
+        ]
+      },
+      {
+        "id": "2612.46216v1",
+        "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+        "url": "https://arxiv.org/abs/2612.46216v1",
+        "authors": [
+          "Chenyang Wang",
+          "Niyati Jawariya",
+          "Joseph Isaac",
+          "Sujoy Roychowdhury"
+        ],
+        "snippet": "Structured diagrams such as UML sequence diagrams are a key medium for representing process logic in technical and telecom documentation, with diagram retrieval from large corpora a recurring industrial task. Modern multi-vector vision-language retrievers achieve strong performance on document benchmarks but exhibit a specific failure on sequence diagrams: they are dominated by node-label text and",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T08:45:10+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:fine-tuning",
+          "keyword:retrieval",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.47121v1",
+        "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+        "url": "https://arxiv.org/abs/2612.47121v1",
+        "authors": [
+          "Akshit Srivastava",
+          "Pin-Yu Chen"
+        ],
+        "snippet": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privac",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T18:27:29+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.47103v1",
+        "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+        "url": "https://arxiv.org/abs/2612.47103v1",
+        "authors": [
+          "Yu Geng",
+          "Li Liu",
+          "William K. Cheung"
+        ],
+        "snippet": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowled",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-29T18:18:09+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.47085v1",
+        "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+        "url": "https://arxiv.org/abs/2612.47085v1",
+        "authors": [
+          "Xianquan Yan",
+          "Kehan Liu",
+          "Hakan Akgün",
+          "Kenji Kawaguchi",
+          "Ching Hua Lee"
+        ],
+        "snippet": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step ",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T18:09:46+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:transformer",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.47059v1",
+        "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.47059v1",
+        "authors": [
+          "Jikai Wang",
+          "Mingliang Zhang",
+          "Haolin Chu",
+          "Zixv Jiang",
+          "Tianyu Liu",
+          "Jiacheng Li"
+        ],
+        "snippet": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU req",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-29T17:56:38+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.46915v1",
+        "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+        "url": "https://arxiv.org/abs/2612.46915v1",
+        "authors": [
+          "Jiwei Fang",
+          "Zhirui Fang",
+          "Xiu Li"
+        ],
+        "snippet": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rathe",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG"
+        ],
+        "published": "2026-12-29T16:44:55+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:retrieval",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.46914v1",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "url": "https://arxiv.org/abs/2612.46914v1",
+        "authors": [
+          "Aditya Jain",
+          "Anmol Pandey",
+          "Liang Chen"
+        ],
+        "snippet": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: ",
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T16:43:44+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.46852v1",
+        "title": "Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations",
+        "url": "https://arxiv.org/abs/2612.46852v1",
+        "authors": [
+          "Riccardo Lunardi",
+          "Stefano Civelli",
+          "Kevin Roitero",
+          "Gianluca Demartini"
+        ],
+        "snippet": "Large language models (LLMs) have been shown to encode information about the difficulty of the problems they process. However, it remains unclear whether these representations capture the difficulty of the underlying problem or are sensitive to how that problem is formulated. In this work, we investigate the robustness of difficulty representations in LLMs under meaning-preserving paraphrases. Usi",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T16:01:27+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:benchmark",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.46810v1",
+        "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+        "url": "https://arxiv.org/abs/2612.46810v1",
+        "authors": [
+          "Yiwen Zhu",
+          "Shuo Liu",
+          "Jinyi Liu",
+          "Haonan Ye",
+          "Shuang Liu",
+          "Jing-Wen Yang"
+        ],
+        "snippet": "How should a supervised readout aggregate frozen video tokens to recognize the same behavior when the manipulated object changes? Standard readouts either pool spatial patches before temporal modeling or mix verb and noun supervision in one vector, weakening cross-noun retrieval -- ranking same-verb clips after excluding candidates sharing the query object (CN-mAP). We propose Structured Slot Read",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "published": "2026-12-29T15:38:00+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:fine-tuning",
+          "keyword:retrieval",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.46789v1",
+        "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+        "url": "https://arxiv.org/abs/2612.46789v1",
+        "authors": [
+          "Jiujiu Chen",
+          "Yazheng Liu",
+          "Sihong Xie",
+          "Hui Xiong"
+        ],
+        "snippet": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation c",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T15:24:14+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.46785v1",
+        "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+        "url": "https://arxiv.org/abs/2612.46785v1",
+        "authors": [
+          "Yang Liu",
+          "Junhao Hu",
+          "Hongyan Chen",
+          "Huayi Jin",
+          "Canhui Chen",
+          "Guanjie Chen"
+        ],
+        "snippet": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outp",
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "published": "2026-12-29T15:20:04+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.46770v1",
+        "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+        "url": "https://arxiv.org/abs/2612.46770v1",
+        "authors": [
+          "Sangzin Ahn"
+        ],
+        "snippet": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T15:09:42+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:alignment",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.46738v1",
+        "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+        "url": "https://arxiv.org/abs/2612.46738v1",
+        "authors": [
+          "Shengtian Yang",
+          "Yaxuan Wang",
+          "Zichun Wu",
+          "Chenghao Li",
+          "Kaibing Yang",
+          "Bingli Wang"
+        ],
+        "snippet": "Multi-agent systems (MAS) increasingly tackle long-horizon tasks in the real world, dividing labor to accomplish complex goals more efficiently. However, existing benchmarks are often short, synthetic, and simple, so they rarely reveal when dividing labor actually helps a team. To address this gap, we propose MAS-World, a long-horizon benchmark for collaborative construction in a shared Minecraft ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T14:55:36+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.46667v1",
+        "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+        "url": "https://arxiv.org/abs/2612.46667v1",
+        "authors": [
+          "Sebastian Erhardt"
+        ],
+        "snippet": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and",
+        "categories": [
+          "cs.IR",
+          "cs.CL",
+          "q-fin.CP",
+          "q-fin.GN"
+        ],
+        "published": "2026-12-29T14:21:36+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:fine-tuning",
+          "keyword:retrieval",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.46493v1",
+        "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+        "url": "https://arxiv.org/abs/2612.46493v1",
+        "authors": [
+          "Xinpei Gao"
+        ],
+        "snippet": "Looped language models scale effective depth and latent reasoning by reusing shared Transformer blocks, but sequential per-token recurrence severely bottlenecks autoregressive decoding. Self-speculative decoding pipelines candidate tokens across positions and depths; however, indiscriminately expanding execution batches wastes compute on rejected branches and inflates per-step latency. We propose ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T12:22:34+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:retrieval",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.46430v1",
+        "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+        "url": "https://arxiv.org/abs/2612.46430v1",
+        "authors": [
+          "Kuang Wang",
+          "Yunxin Li",
+          "Zhaokai Sun",
+          "Zhenyu Liu",
+          "Yitian Rong",
+          "Longteng Zhao"
+        ],
+        "snippet": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate",
+        "categories": [
+          "cs.CV",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T11:35:10+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:multimodal",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.46406v1",
+        "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+        "url": "https://arxiv.org/abs/2612.46406v1",
+        "authors": [
+          "Zidan Zhu"
+        ],
+        "snippet": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models. We present SPOF-Bench, an open deterministic underwriting benchmark over hidden two- and",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T11:16:52+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:reasoning",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.46389v1",
+        "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+        "url": "https://arxiv.org/abs/2612.46389v1",
+        "authors": [
+          "Weixian Deng",
+          "Zhiwei Xu",
+          "Xiaolin Peng",
+          "Tian Qiu",
+          "Jiabao Gao",
+          "Zirui Li"
+        ],
+        "snippet": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitize",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T11:05:28+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.46279v1",
+        "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+        "url": "https://arxiv.org/abs/2612.46279v1",
+        "authors": [
+          "Yulin Song",
+          "Chenxi Sun",
+          "Jianwei Huang"
+        ],
+        "snippet": "Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting. We find that one-shot selection and the order of input candidates fo",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-29T09:26:56+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.47187v1",
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "url": "https://arxiv.org/abs/2612.47187v1",
+        "authors": [
+          "Yuxuan Wu",
+          "Gus Xia"
+        ],
+        "snippet": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive function",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T18:59:37+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:multimodal",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.47157v1",
+        "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+        "url": "https://arxiv.org/abs/2612.47157v1",
+        "authors": [
+          "Deepti Gupta",
+          "Lulu Xie",
+          "Akshay Mhatre",
+          "Noujoud Nader",
+          "Lavanya Elluria",
+          "Jia Zou"
+        ],
+        "snippet": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically b",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-29T18:48:09+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.47153v1",
+        "title": "Trojan Workers in Decentralized LLM Inference",
+        "url": "https://arxiv.org/abs/2612.47153v1",
+        "authors": [
+          "Niccolò Ronchetti"
+        ],
+        "snippet": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easi",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CR"
+        ],
+        "published": "2026-12-29T18:47:22+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model"
+        ]
+      },
+      {
+        "id": "2612.47136v1",
+        "title": "Grounding Video Understanding in 4D Motion Evidence",
+        "url": "https://arxiv.org/abs/2612.47136v1",
+        "authors": [
+          "Xuejun Zhang",
+          "Jiateng Liu",
+          "Jeonghwan Kim",
+          "Cheng Qian",
+          "Jiarui Yao",
+          "Hui Ren"
+        ],
+        "snippet": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T18:35:23+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.47105v1",
+        "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+        "url": "https://arxiv.org/abs/2612.47105v1",
+        "authors": [
+          "Xiangru Jian",
+          "Zhiang Wu",
+          "Lingwei Gu",
+          "Wei Pang",
+          "Jimmy Lin",
+          "Hong Zhang"
+        ],
+        "snippet": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to ac",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-29T18:18:49+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.47086v1",
+        "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+        "url": "https://arxiv.org/abs/2612.47086v1",
+        "authors": [
+          "Zida Liang",
+          "Wencai Ye",
+          "Wenjin Wu",
+          "Peng Jiang"
+        ],
+        "snippet": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static af",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-29T18:10:01+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:alignment"
+        ]
+      }
+    ]
+  }
+}
