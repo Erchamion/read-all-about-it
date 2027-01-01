@@ -1,0 +1,883 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:39:08+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "lutfur-rahman-build/ai-talking-head-reel-editor",
+        "title": "lutfur-rahman-build/ai-talking-head-reel-editor",
+        "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+        "description": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+        "stars": 166,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent-skill",
+          "ai-reel-editing-skill",
+          "ai-reel-editor",
+          "bangla-caption",
+          "claude-code-skill",
+          "claude-code-skills",
+          "claude-skills"
+        ],
+        "created_at": "2026-12-29T18:41:30Z",
+        "score": 9.38,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "melonlee/NeoHub",
+        "title": "melonlee/NeoHub",
+        "url": "https://github.com/melonlee/NeoHub",
+        "description": "A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building.",
+        "stars": 157,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "ai-native",
+          "coding-agent",
+          "collaboration",
+          "electron",
+          "group-chat",
+          "image-generation",
+          "knowledge-base"
+        ],
+        "created_at": "2026-12-30T01:33:53Z",
+        "score": 9.3,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "unicodef1wn/aiskilltree",
+        "title": "unicodef1wn/aiskilltree",
+        "url": "https://github.com/unicodef1wn/aiskilltree",
+        "description": "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+        "stars": 167,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "ai-resources",
+          "artificial-intelligence",
+          "generative-ai",
+          "learning-roadmap",
+          "llm",
+          "machine-learning",
+          "prompt-engineering"
+        ],
+        "created_at": "2026-12-30T19:40:55Z",
+        "score": 8.39,
+        "signals": [
+          "new",
+          "keyword:llm"
+        ]
+      },
+      {
+        "id": "rolldot/rolldot",
+        "title": "rolldot/rolldot",
+        "url": "https://github.com/rolldot/rolldot",
+        "description": "Remotion component library and free video templates for product demos, launch films and release videos in React. shadcn registry, MCP server and agent skill. MIT.",
+        "stars": 33,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "animation",
+          "claude-code-plugin",
+          "demo-video",
+          "launch-video",
+          "mcp",
+          "motion-graphics",
+          "product-video"
+        ],
+        "created_at": "2026-12-27T20:59:33Z",
+        "score": 8.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "hyp3rclaw/crayon-humans",
+        "title": "hyp3rclaw/crayon-humans",
+        "url": "https://github.com/hyp3rclaw/crayon-humans",
+        "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blender, Unity, Unreal, Godot & Three.js.",
+        "stars": 147,
+        "language": "JavaScript",
+        "topics": [
+          "3d",
+          "ai-agents",
+          "animation",
+          "avatar-creator",
+          "blender",
+          "character-creator",
+          "character-editor",
+          "cloth-simulation"
+        ],
+        "created_at": "2027-01-01T03:15:14Z",
+        "score": 7.21,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Ataraxy-Labs/bloodykernel",
+        "title": "Ataraxy-Labs/bloodykernel",
+        "url": "https://github.com/Ataraxy-Labs/bloodykernel",
+        "description": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
+        "stars": 105,
+        "language": "Python",
+        "topics": [
+          "ai-agents",
+          "blood",
+          "firecracker",
+          "kernel",
+          "microvm",
+          "operating-system"
+        ],
+        "created_at": "2026-12-29T10:38:30Z",
+        "score": 6.73,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "open-webui/portal",
+        "title": "open-webui/portal",
+        "url": "https://github.com/open-webui/portal",
+        "description": "Turn any device into a physical interface for your AI agents.",
+        "stars": 98,
+        "language": "Python",
+        "topics": [
+          "open-webui"
+        ],
+        "created_at": "2026-12-26T22:21:02Z",
+        "score": 6.63,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "jackspiluttini/film-river",
+        "title": "jackspiluttini/film-river",
+        "url": "https://github.com/jackspiluttini/film-river",
+        "description": "Claude skill and scripts for realistic river water on one graphics card: NVIDIA Warp simulation, foam, and a Blender render.",
+        "stars": 18,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-29T20:10:45Z",
+        "score": 5.25,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      }
+    ],
+    "research": [
+      {
+        "id": "2612.50332v1",
+        "title": "Ontology World Models",
+        "url": "https://arxiv.org/abs/2612.50332v1",
+        "authors": [
+          "Jingyuan Wang",
+          "Dayan Pan",
+          "Lin William Cong",
+          "Xiaojian Wang"
+        ],
+        "snippet": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving t",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-31T12:04:20+00:00",
+        "score": 6.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:retrieval",
+          "keyword:tool use"
+        ]
+      },
+      {
+        "id": "2612.50677v1",
+        "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+        "url": "https://arxiv.org/abs/2612.50677v1",
+        "authors": [
+          "Satanu Ghosh",
+          "Collin Holgate",
+          "Neal R. Brodnik",
+          "Doug Downey",
+          "Samantha Daly",
+          "Tresa M. Pollock"
+        ],
+        "snippet": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in ",
+        "categories": [
+          "cs.LG",
+          "cond-mat.mtrl-sci",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-31T15:16:52+00:00",
+        "score": 5.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.51130v1",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "url": "https://arxiv.org/abs/2612.51130v1",
+        "authors": [
+          "Oliver Zahn"
+        ],
+        "snippet": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records whic",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T18:45:25+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:benchmark",
+          "keyword:retrieval",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.51117v1",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "url": "https://arxiv.org/abs/2612.51117v1",
+        "authors": [
+          "Zixiang Xu",
+          "Yuyang Peng",
+          "Chenxiao Yu",
+          "Jiate Li",
+          "Yue Zhao"
+        ],
+        "snippet": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "published": "2026-12-31T18:41:19+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:large language model",
+          "keyword:reasoning",
+          "keyword:multimodal",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.51000v1",
+        "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+        "url": "https://arxiv.org/abs/2612.51000v1",
+        "authors": [
+          "Haoran Luo",
+          "Yifan Zhu",
+          "Mohan Zhu",
+          "Kaiwen Xue",
+          "Fangyu Hao",
+          "Yu Feng"
+        ],
+        "snippet": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse ",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-31T17:52:14+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.50644v1",
+        "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+        "url": "https://arxiv.org/abs/2612.50644v1",
+        "authors": [
+          "Hadi Al Khansa",
+          "Chaymaa Abbas",
+          "Mariette Awad"
+        ],
+        "snippet": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmark",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.CY"
+        ],
+        "published": "2026-12-31T15:01:39+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agentic",
+          "keyword:reasoning",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.50633v1",
+        "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+        "url": "https://arxiv.org/abs/2612.50633v1",
+        "authors": [
+          "Beichen Huang",
+          "Zongxi Li",
+          "Haoran Xie"
+        ],
+        "snippet": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 c",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.IR"
+        ],
+        "published": "2026-12-31T14:58:05+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:reasoning",
+          "keyword:retrieval",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.50504v1",
+        "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+        "url": "https://arxiv.org/abs/2612.50504v1",
+        "authors": [
+          "Congwen Liang",
+          "Quan Zhou",
+          "Yaoyu Jiang",
+          "Zijun Long"
+        ],
+        "snippet": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures h",
+        "categories": [
+          "cs.CL",
+          "cs.CV",
+          "cs.IR",
+          "cs.LG"
+        ],
+        "published": "2026-12-31T13:48:58+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:reasoning",
+          "keyword:multimodal",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.50420v1",
+        "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+        "url": "https://arxiv.org/abs/2612.50420v1",
+        "authors": [
+          "Zhangcheng Qiang"
+        ],
+        "snippet": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM ado",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.IR"
+        ],
+        "published": "2026-12-31T12:58:28+00:00",
+        "score": 4.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:alignment"
+        ]
+      },
+      {
+        "id": "2612.51096v1",
+        "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+        "url": "https://arxiv.org/abs/2612.51096v1",
+        "authors": [
+          "Shivesh Rane"
+        ],
+        "snippet": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (T",
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ],
+        "published": "2026-12-31T18:32:32+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:transformer",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.51084v1",
+        "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+        "url": "https://arxiv.org/abs/2612.51084v1",
+        "authors": [
+          "Zhenyu Wang",
+          "Shahriar Nirjon"
+        ],
+        "snippet": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T18:28:11+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.50992v1",
+        "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.50992v1",
+        "authors": [
+          "Haoran Luo",
+          "Shangyang Wu",
+          "Ziyue Zhu",
+          "Qika Lin",
+          "Jiapu Wang",
+          "Siqiang Luo"
+        ],
+        "snippet": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, e",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T17:49:27+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:agentic",
+          "keyword:multimodal"
+        ]
+      },
+      {
+        "id": "2612.50941v1",
+        "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+        "url": "https://arxiv.org/abs/2612.50941v1",
+        "authors": [
+          "Dingjie Song",
+          "Yaoyao Qian",
+          "Lichao Sun",
+          "Tianyu Shi",
+          "Eric Yang"
+        ],
+        "snippet": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and a",
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ],
+        "published": "2026-12-31T17:19:14+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:benchmark",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.50913v1",
+        "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+        "url": "https://arxiv.org/abs/2612.50913v1",
+        "authors": [
+          "Gaole He",
+          "Yifan Zhang",
+          "Tianle Ren",
+          "Ying Huang",
+          "Brian Y. Lim"
+        ],
+        "snippet": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under episte",
+        "categories": [
+          "cs.HC",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T17:06:29+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:agentic"
+        ]
+      },
+      {
+        "id": "2612.50885v1",
+        "title": "Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant",
+        "url": "https://arxiv.org/abs/2612.50885v1",
+        "authors": [
+          "Ch ASV Raghavendra Rao",
+          "Yashwanth Devavarapu",
+          "Rakshitha Ireddi"
+        ],
+        "snippet": "A user tells a computer, \"Lock the screen, wait, no don't\", and it locks anyway. Another asks, \"How do I turn on Bluetooth?\", and instead of explaining, the assistant switches Bluetooth on. In both cases the assistant understood which feature was being talked about. What it missed is that nobody was asking for it. As assistants move from answering questions to controlling computers, this small mis",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-31T16:54:25+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.50873v1",
+        "title": "CulturalScenes: Do Image Generators Respect Local Cultural Norms?",
+        "url": "https://arxiv.org/abs/2612.50873v1",
+        "authors": [
+          "Omar Abdelnasser",
+          "Abdullah Ayman",
+          "Mohammed E. Fouda"
+        ],
+        "snippet": "While safety alignment aims to prevent image generators from producing harmful content, culturally inappropriate depictions may fall outside conventional safety policies. Whether image generators account for local cultural norms when responding to user requests remains an open question. We introduce CulturalScenes, a benchmark of 1,290 matched prompt pairs across seven countries designed to evalua",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T16:50:38+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:alignment",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.50755v1",
+        "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+        "url": "https://arxiv.org/abs/2612.50755v1",
+        "authors": [
+          "Loris Bergeron",
+          "Jérôme François",
+          "Radu State",
+          "Jean Hilger"
+        ],
+        "snippet": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrie",
+        "categories": [
+          "cs.CL"
+        ],
+        "published": "2026-12-31T15:54:11+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.50728v1",
+        "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+        "url": "https://arxiv.org/abs/2612.50728v1",
+        "authors": [
+          "Yoshihiro Sato",
+          "Sunhwi Kang",
+          "Katsushi Ikeuchi"
+        ],
+        "snippet": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder requi",
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T15:43:03+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.50434v1",
+        "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+        "url": "https://arxiv.org/abs/2612.50434v1",
+        "authors": [
+          "Alfonso Amayuelas",
+          "Andy Xu",
+          "Shuyi Jia",
+          "Stephen D. Wilson",
+          "William Yang Wang"
+        ],
+        "snippet": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T13:05:57+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.50396v1",
+        "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+        "url": "https://arxiv.org/abs/2612.50396v1",
+        "authors": [
+          "Yuanpeng Gao",
+          "Chengpeng Hu",
+          "Calvin Yu-Chian Chen"
+        ],
+        "snippet": "Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent advances in predicting transcriptional responses, modeling how cytokine signals propagate and induce changes a",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-31T12:44:16+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:agent",
+          "keyword:multimodal",
+          "keyword:transformer"
+        ]
+      },
+      {
+        "id": "2612.50345v1",
+        "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+        "url": "https://arxiv.org/abs/2612.50345v1",
+        "authors": [
+          "Jonah McFadden",
+          "Lianqi Yuan",
+          "Stanislav Ponomarev",
+          "Bishal Thapa",
+          "Christopher Brinton"
+        ],
+        "snippet": "Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner. Existing task planners typically assume complete knowledge of the mission or reliable communication, whereas agents based on large language models (LLMs) plan unreliably and coordinate through ve",
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T12:13:25+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:reasoning"
+        ]
+      },
+      {
+        "id": "2612.50281v1",
+        "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+        "url": "https://arxiv.org/abs/2612.50281v1",
+        "authors": [
+          "Reshabh K Sharma",
+          "Gaurav Mittal",
+          "Yu Hu"
+        ],
+        "snippet": "Computer-use and web agents act on the user interface of a desktop or a browser through clicks, scrolls, keystrokes, and other native input events. They are evaluated almost entirely by task success through a hand-written predicate over the final state of the environment or an LLM judge that reads the agent's trace. The resulting pass-or-fail bit hides how two passing agents or two failing agents ",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.SE"
+        ],
+        "published": "2026-12-31T11:30:46+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent",
+          "keyword:benchmark"
+        ]
+      },
+      {
+        "id": "2612.50226v1",
+        "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+        "url": "https://arxiv.org/abs/2612.50226v1",
+        "authors": [
+          "Beichen Huang",
+          "Zongxi Li",
+          "Haoran Xie"
+        ],
+        "snippet": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although lat",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ],
+        "published": "2026-12-31T10:50:03+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:benchmark",
+          "keyword:retrieval"
+        ]
+      },
+      {
+        "id": "2612.50211v1",
+        "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+        "url": "https://arxiv.org/abs/2612.50211v1",
+        "authors": [
+          "Chao Pan"
+        ],
+        "snippet": "Large Reasoning Models (LRMs) solve complex problems through extended chains of thought. However, variable-length decoding exposes serving systems to Reasoning Denial-of-Service (Reasoning-DoS) attacks, where prompt-only inputs inflate token usage and stall concurrent batches. Existing mitigations span six paradigms, including early-exit monitors, pre-reasoning routing and prompt auditing, externa",
+        "categories": [
+          "cs.CR",
+          "cs.CL"
+        ],
+        "published": "2026-12-31T10:41:20+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:alignment",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.50197v1",
+        "title": "MAGE: Matrix-Weighted Attention Graph Energies for LLM Family Fingerprinting",
+        "url": "https://arxiv.org/abs/2612.50197v1",
+        "authors": [
+          "Taekyun Lee",
+          "Chanyeong Jeong",
+          "Younho Jin",
+          "Hyo-Sung Ahn"
+        ],
+        "snippet": "Limited transparency in large language model (LLM) development motivates provenance analysis to distinguish independently developed models from derivatives. We introduce Matrix-weighted Attention Graph Energies (MAGE), a framework for extracting attention metrics that can be used as model fingerprints. MAGE represents self-attention as a matrix-weighted graph, with tokens as nodes and attention-we",
+        "categories": [
+          "cs.LG"
+        ],
+        "published": "2026-12-31T10:25:44+00:00",
+        "score": 3.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:large language model",
+          "keyword:fine-tuning"
+        ]
+      },
+      {
+        "id": "2612.51184v1",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "url": "https://arxiv.org/abs/2612.51184v1",
+        "authors": [
+          "Samarth Raina",
+          "Vidhi Bhutani",
+          "Raj Milind Taware",
+          "Kartik Garg",
+          "Amit Dhanda",
+          "Vinija Jain"
+        ],
+        "snippet": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixe",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-31T18:57:20+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.51113v1",
+        "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+        "url": "https://arxiv.org/abs/2612.51113v1",
+        "authors": [
+          "Ziyang Xu",
+          "Haitian Zhong",
+          "Hao Zhou",
+          "Hao Qin",
+          "Chenhan Jin",
+          "Shengze Xu"
+        ],
+        "snippet": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Th",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "published": "2026-12-31T18:39:34+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:reasoning",
+          "keyword:prompt"
+        ]
+      },
+      {
+        "id": "2612.51095v1",
+        "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+        "url": "https://arxiv.org/abs/2612.51095v1",
+        "authors": [
+          "Qingxiang Zhu",
+          "Junjie Lu",
+          "Chuheng Zhang",
+          "Yaowei Zheng",
+          "Chonghan Liu",
+          "Ge Zhang"
+        ],
+        "snippet": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded vi",
+        "categories": [
+          "cs.RO",
+          "cs.CL"
+        ],
+        "published": "2026-12-31T18:32:10+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.51092v1",
+        "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+        "url": "https://arxiv.org/abs/2612.51092v1",
+        "authors": [
+          "Haozheng Du",
+          "Emily Lu",
+          "Hangfeng He"
+        ],
+        "snippet": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workf",
+        "categories": [
+          "cs.AI"
+        ],
+        "published": "2026-12-31T18:31:18+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:llm",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "2612.51073v1",
+        "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+        "url": "https://arxiv.org/abs/2612.51073v1",
+        "authors": [
+          "Zheng Jiang",
+          "Fang Niu",
+          "Deyao Hong",
+          "Yong Yan",
+          "Houde Qian",
+          "Bo Peng"
+        ],
+        "snippet": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal wor",
+        "categories": [
+          "cs.CL",
+          "cs.CV"
+        ],
+        "published": "2026-12-31T18:23:48+00:00",
+        "score": 2.0,
+        "signals": [
+          "keyword:benchmark",
+          "keyword:multimodal"
+        ]
+      }
+    ]
+  }
+}
