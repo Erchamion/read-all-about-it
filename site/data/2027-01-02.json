@@ -1,0 +1,434 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T18:50:00+00:00",
+  "errors": [],
+  "categories": {
+    "announcements": [],
+    "github": [
+      {
+        "id": "openindo/openindo.com",
+        "title": "openindo/openindo.com",
+        "url": "https://github.com/openindo/openindo.com",
+        "description": "Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains.",
+        "stars": 1469,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agents",
+          "awesome-list",
+          "catalog",
+          "developer-domain",
+          "developer-tools",
+          "domain-registration",
+          "domains",
+          "free-domain"
+        ],
+        "created_at": "2026-12-12T14:36:19Z",
+        "score": 11.52,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "Fanglei-Liu/Sash",
+        "title": "Fanglei-Liu/Sash",
+        "url": "https://github.com/Fanglei-Liu/Sash",
+        "description": "High-performance, Windows-native tools for AI coding agents. Accelerate command execution, code search and edit verification with reliable argument handling, reusable command output and encoding-aware search. Built in Rust, with a native CLI and read-only MCP server.",
+        "stars": 523,
+        "language": "Rust",
+        "topics": [
+          "cli",
+          "code-search",
+          "coding-agents",
+          "developer-tools",
+          "log-analysis",
+          "mcp-server",
+          "powershell",
+          "refactoring"
+        ],
+        "created_at": "2026-12-13T12:39:13Z",
+        "score": 10.03,
+        "signals": [
+          "rising",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "ogentoai/bloodseo",
+        "title": "ogentoai/bloodseo",
+        "url": "https://github.com/ogentoai/bloodseo",
+        "description": "The open source alternative to Semrush and Ahrefs: one program, a 3 MB download, for you and your AI agent. OpenSEO, rebuilt in Blood.",
+        "stars": 200,
+        "language": "CSS",
+        "topics": [
+          "ai-visibility",
+          "backlinks",
+          "blood-lang",
+          "keyword-research",
+          "local-seo",
+          "mcp",
+          "openseo",
+          "rank-tracker"
+        ],
+        "created_at": "2026-12-31T19:02:34Z",
+        "score": 9.65,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "LingJingMaster/CS329Z_CN",
+        "title": "LingJingMaster/CS329Z_CN",
+        "url": "https://github.com/LingJingMaster/CS329Z_CN",
+        "description": "斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读",
+        "stars": 78,
+        "language": "HTML",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "chinese",
+          "cs329z",
+          "llm",
+          "mcp",
+          "rag",
+          "stanford"
+        ],
+        "created_at": "2026-12-26T15:11:19Z",
+        "score": 9.3,
+        "signals": [
+          "new",
+          "keyword:llm",
+          "keyword:mcp",
+          "keyword:rag"
+        ]
+      },
+      {
+        "id": "AI2ROOT/ai2root-mcp",
+        "title": "AI2ROOT/ai2root-mcp",
+        "url": "https://github.com/AI2ROOT/ai2root-mcp",
+        "description": "CVE MCP server for AI-stack components: CISA KEV, EPSS, patch state and component mapping. Read-only, no API key, works in Claude, Cursor and VS Code.",
+        "stars": 67,
+        "language": "JavaScript",
+        "topics": [
+          "agent-security",
+          "ai-agents",
+          "ai-infrastructure",
+          "ai-security",
+          "ai-stack",
+          "cisa-kev",
+          "claude-code",
+          "cursor"
+        ],
+        "created_at": "2027-01-01T21:36:04Z",
+        "score": 9.09,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:llm",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "MarcelinoBudiman/make-disney-animation",
+        "title": "MarcelinoBudiman/make-disney-animation",
+        "url": "https://github.com/MarcelinoBudiman/make-disney-animation",
+        "description": "AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js",
+        "stars": 130,
+        "language": "HTML",
+        "topics": [],
+        "created_at": "2026-12-28T03:03:13Z",
+        "score": 9.03,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "Nebulaiestimate/mcp-claude-desktop-bridge",
+        "title": "Nebulaiestimate/mcp-claude-desktop-bridge",
+        "url": "https://github.com/Nebulaiestimate/mcp-claude-desktop-bridge",
+        "description": "Custom MCP Server Transports, JSON-RPC Schemas & Claude Code Workflows — production Agent Skills (mcp-kit, mcp-server, mcp, claude-code, claude-agent-kit) with zero-dependency Node.js workspace baseline diagnostics.",
+        "stars": 27,
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-video-gen-kit",
+          "claude",
+          "claude-agent-kit",
+          "claude-code",
+          "claude-skills",
+          "clawhub"
+        ],
+        "created_at": "2026-12-31T18:50:08Z",
+        "score": 7.81,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "PestoPost/claude-marketing-skills",
+        "title": "PestoPost/claude-marketing-skills",
+        "url": "https://github.com/PestoPost/claude-marketing-skills",
+        "description": "Free Claude skills for social media: audit, report, humanizer, hooks, repurposing, profile and content plan",
+        "stars": 95,
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "content-marketing",
+          "humanizer",
+          "instagram",
+          "linkedin"
+        ],
+        "created_at": "2027-01-02T00:06:41Z",
+        "score": 7.58,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "RSI-3D/RSI-3D",
+        "title": "RSI-3D/RSI-3D",
+        "url": "https://github.com/RSI-3D/RSI-3D",
+        "description": "How far can AI agents advance 3D vision? An open research project for human–AI collaboration, autonomous algorithm improvement, and reproducible evaluation.",
+        "stars": 87,
+        "language": "Python",
+        "topics": [
+          "3d-vision",
+          "ai-agents",
+          "recursive-self-improvement"
+        ],
+        "created_at": "2026-12-29T11:50:54Z",
+        "score": 7.46,
+        "signals": [
+          "new",
+          "keyword:autonomous"
+        ]
+      },
+      {
+        "id": "iskandarputra/agents_office",
+        "title": "iskandarputra/agents_office",
+        "url": "https://github.com/iskandarputra/agents_office",
+        "description": "A live 3D virtual office where your Claude Code, Antigravity & Codex AI agents work at real desks, wave when they need approval, and get coffee from a humanoid robot.",
+        "stars": 82,
+        "language": "JavaScript",
+        "topics": [
+          "3d",
+          "ai-agents",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "local-first",
+          "multi-agent"
+        ],
+        "created_at": "2026-12-28T01:56:34Z",
+        "score": 7.38,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "heska99999-ai/LiquidNotch",
+        "title": "heska99999-ai/LiquidNotch",
+        "url": "https://github.com/heska99999-ai/LiquidNotch",
+        "description": "A liquid glass notch for Windows 11: temperatures, media, notifications, clipboard and AI agent usage at the top of your screen",
+        "stars": 81,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "desktop",
+          "direct2d",
+          "dynamic-island",
+          "liquid-glass",
+          "notch",
+          "productivity",
+          "rust"
+        ],
+        "created_at": "2026-12-29T08:28:01Z",
+        "score": 7.36,
+        "signals": [
+          "new",
+          "keyword:agent"
+        ]
+      },
+      {
+        "id": "QuantumBisonDominate/claude-mcp-agent-skills",
+        "title": "QuantumBisonDominate/claude-mcp-agent-skills",
+        "url": "https://github.com/QuantumBisonDominate/claude-mcp-agent-skills",
+        "description": "Model Context Protocol (MCP) Servers & Claude Tooling Patterns — AI Agent Skills (SKILL.md) for Claude Code, Cursor, Codex & Windsurf",
+        "stars": 18,
+        "language": "JavaScript",
+        "topics": [
+          "agent",
+          "agent-skills",
+          "ai-agents",
+          "anthropic",
+          "claude",
+          "claude-agent-kit",
+          "claude-code",
+          "claude-skills"
+        ],
+        "created_at": "2026-12-31T18:54:01Z",
+        "score": 7.25,
+        "signals": [
+          "new",
+          "keyword:agent",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "yassardaffa1427-ai/workflow-uiux",
+        "title": "yassardaffa1427-ai/workflow-uiux",
+        "url": "https://github.com/yassardaffa1427-ai/workflow-uiux",
+        "description": "UI/UX workflows for AI agents. Create responsive interfaces, refactor Figma layouts, reuse components, and validate design quality.",
+        "stars": 72,
+        "language": "TypeScript",
+        "topics": [],
+        "created_at": "2026-12-29T03:42:19Z",
+        "score": 7.19,
+        "signals": [
+          "new",
+          "keyword:workflow"
+        ]
+      },
+      {
+        "id": "gnh1201/speedwagon-fedi",
+        "title": "gnh1201/speedwagon-fedi",
+        "url": "https://github.com/gnh1201/speedwagon-fedi",
+        "description": "Messaging server for AI agents with ActivityPub federation.",
+        "stars": 74,
+        "language": "TypeScript",
+        "topics": [
+          "activitypub",
+          "ai-agents"
+        ],
+        "created_at": "2026-12-29T15:28:20Z",
+        "score": 6.23,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "chuang44-tiff/optivibe-optiland",
+        "title": "chuang44-tiff/optivibe-optiland",
+        "url": "https://github.com/chuang44-tiff/optivibe-optiland",
+        "description": "Unofficial MCP server, design skill and live window for Optiland",
+        "stars": 17,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-26T16:14:25Z",
+        "score": 6.17,
+        "signals": [
+          "new",
+          "keyword:mcp",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "maverickmaltin/day-trader-skill",
+        "title": "maverickmaltin/day-trader-skill",
+        "url": "https://github.com/maverickmaltin/day-trader-skill",
+        "description": "11 free Claude skills that research the stock market for you: a morning scan of 500+ charts, what politicians just reported buying, and any trade played out 10,000 times. Research and practice only, never places a trade. Free, MIT.",
+        "stars": 34,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-26T23:19:30Z",
+        "score": 6.13,
+        "signals": [
+          "new",
+          "keyword:skill"
+        ]
+      },
+      {
+        "id": "LuLuTech-AI/orange-remote",
+        "title": "LuLuTech-AI/orange-remote",
+        "url": "https://github.com/LuLuTech-AI/orange-remote",
+        "description": "One-time, single-window browser handoff MCP server for AI coding agents (Claude Code, Codex, Cursor, Happy) blocked on login, 2FA, or CAPTCHA. Burns to HTTP 410 on Done.",
+        "stars": 19,
+        "language": "TypeScript",
+        "topics": [
+          "2fa",
+          "ai-agents",
+          "captcha",
+          "claude-code",
+          "codex",
+          "cursor",
+          "human-in-the-loop",
+          "macos"
+        ],
+        "created_at": "2026-12-29T06:42:34Z",
+        "score": 5.32,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "kukuvm/kukuvm",
+        "title": "kukuvm/kukuvm",
+        "url": "https://github.com/kukuvm/kukuvm",
+        "description": "Open-source Apple Silicon native 144 Hz zero-copy Metal Android 12-16 virtualization engine, multi-instance synchronizer & 96-tool AI MCP server",
+        "stars": 17,
+        "language": "Rust",
+        "topics": [
+          "agplv3",
+          "android",
+          "apple-silicon",
+          "macos",
+          "mcp",
+          "metal",
+          "rust",
+          "tauri"
+        ],
+        "created_at": "2027-01-02T09:43:38Z",
+        "score": 5.17,
+        "signals": [
+          "new",
+          "keyword:mcp"
+        ]
+      },
+      {
+        "id": "co-labs-builds/Skills",
+        "title": "co-labs-builds/Skills",
+        "url": "https://github.com/co-labs-builds/Skills",
+        "description": "Free Claude skills for founders who are still the only one selling their product",
+        "stars": 16,
+        "language": null,
+        "topics": [],
+        "created_at": "2026-12-30T16:57:59Z",
+        "score": 4.09,
+        "signals": [
+          "new"
+        ]
+      },
+      {
+        "id": "Jakeschincariol/five-claude-skills",
+        "title": "Jakeschincariol/five-claude-skills",
+        "url": "https://github.com/Jakeschincariol/five-claude-skills",
+        "description": "Five Claude skills for entrepreneurs: simulate customers, reverse engineer a competitor, run social, find leads and handle support.",
+        "stars": 15,
+        "language": "Python",
+        "topics": [],
+        "created_at": "2026-12-29T17:01:59Z",
+        "score": 4.0,
+        "signals": [
+          "new"
+        ]
+      }
+    ],
+    "research": []
+  }
+}
